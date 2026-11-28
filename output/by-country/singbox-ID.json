@@ -5,15 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo",
-      "server": "v2new.nimbaha9.ir",
-      "server_port": 8080,
-      "uuid": "b1758b10-8da1-4791-a1b3-44a77deea1ed",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - myhuo",
+      "server": "110.232.84.214",
+      "server_port": 443,
+      "uuid": "c3d91e48-6d7c-406d-aea3-b99c575dcd80",
+      "tls": {
+        "enabled": true,
+        "server_name": "id1vpn.jagoanip.my.id",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/XDS45",
+        "path": "/vless",
         "headers": {
-          "Host": "v2new.nimbaha9.ir"
+          "Host": "id1vpn.jagoanip.my.id"
         }
       }
     },
@@ -22,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo"
+        "🇮🇩 印尼 (Indonesia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo"
+        "🇮🇩 印尼 (Indonesia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

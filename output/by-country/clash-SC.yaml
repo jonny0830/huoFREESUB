@@ -5,6 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
+  server: 201.4.100.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  server: 45.86.158.111
+  port: 443
+  udp: true
+  type: vless
+  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4
+    short-id: aaf5efcafe9a1b1e
+  servername: c3f5cb9e.fi23.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
   server: 46.29.255.123
   port: 59539
   udp: true
@@ -22,11 +48,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
 rules:
 - MATCH,PROXIES

@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  server: v2new.nimbaha9.ir
-  port: 8080
+- name: 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
+  server: platform128.golnamakcert.top
+  port: 80
   udp: true
   type: vless
-  uuid: b1758b10-8da1-4791-a1b3-44a77deea1ed
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
   network: ws
   ws-opts:
-    path: /XDS45
+    path: /platform128
     headers:
-      Host: v2new.nimbaha9.ir
+      Host: platform128.halalkhor.info
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 rules:
 - MATCH,PROXIES
