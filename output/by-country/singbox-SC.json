@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - myhuo",
-      "server": "45.207.207.25",
-      "server_port": 443,
-      "method": "aes-256-gcm",
-      "password": "gj1+XKulKV0nmw6IThckOkkJh5DSM7+C"
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - myhuo",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -30,6 +22,26 @@
           "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
           "short_id": "29ec2393169cc890"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
+      "server": "136.234.179.41",
+      "server_port": 443,
+      "uuid": "af74ebba-45ac-42de-93ad-795239baa870",
+      "tls": {
+        "enabled": true,
+        "server_name": "v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws"
       }
     },
     {
@@ -54,25 +66,12 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - myhuo",
-      "server": "45.86.158.111",
+      "server": "45.207.207.25",
       "server_port": 443,
-      "uuid": "018cc321-b683-400c-84df-9f94fc14e44f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "c3f5cb9e.fi23.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
-          "short_id": "aaf5efcafe9a1b1e"
-        }
-      }
+      "method": "aes-256-gcm",
+      "password": "gj1+XKulKV0nmw6IThckOkkJh5DSM7+C"
     },
     {
       "type": "selector",

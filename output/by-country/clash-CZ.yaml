@@ -18,21 +18,6 @@ proxies:
   servername: gateway.icloud.com
   client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 02 - myhuo
-  server: 103.200.28.8
-  port: 25812
-  udp: true
-  type: vless
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
-  tls: true
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-  servername: cz2.jetstoreapp.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 03 - myhuo
   server: 153.52.69.249
   port: 443
   udp: true
@@ -52,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - myhuo
   - 🇨🇿 捷克 (Czech) 02 - myhuo
-  - 🇨🇿 捷克 (Czech) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - myhuo
   - 🇨🇿 捷克 (Czech) 02 - myhuo
-  - 🇨🇿 捷克 (Czech) 03 - myhuo
 rules:
 - MATCH,PROXIES

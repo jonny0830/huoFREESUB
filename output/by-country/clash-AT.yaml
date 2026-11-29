@@ -37,13 +37,6 @@ proxies:
     path: /
     headers:
       Host: ancient-haze-d203.vpnetwork3567.workers.dev
-- name: 🇦🇹 奥地利 (Austria) 04 - myhuo
-  server: 152.53.1.57
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +45,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - myhuo
   - 🇦🇹 奥地利 (Austria) 02 - myhuo
   - 🇦🇹 奥地利 (Austria) 03 - myhuo
-  - 🇦🇹 奥地利 (Austria) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +53,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - myhuo
   - 🇦🇹 奥地利 (Austria) 02 - myhuo
   - 🇦🇹 奥地利 (Austria) 03 - myhuo
-  - 🇦🇹 奥地利 (Austria) 04 - myhuo
 rules:
 - MATCH,PROXIES
