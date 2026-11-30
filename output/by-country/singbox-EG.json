@@ -4,26 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 (Singapore) 01 (家宽) - myhuo",
-      "server": "195.133.135.238",
-      "server_port": 10086,
-      "uuid": "b831381d-6324-4d53-ad4f-8cda48b30811",
-      "security": "auto"
+      "type": "shadowsocks",
+      "tag": "🇪🇬 埃及 (Egypt) 01 - myhuo",
+      "server": "38.54.59.78",
+      "server_port": 16676,
+      "method": "aes-128-gcm",
+      "password": "v83vO30WdrVRbuvuF2AzSreF5T2FPq9n"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇬 新加坡 (Singapore) 01 (家宽) - myhuo"
+        "🇪🇬 埃及 (Egypt) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇬 新加坡 (Singapore) 01 (家宽) - myhuo"
+        "🇪🇬 埃及 (Egypt) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

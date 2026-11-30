@@ -4,31 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 - myhuo
-  server: 110.232.84.214
+- name: 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
+  server: bitter-math-4364.vpnetwork3567.workers.dev
   port: 443
   udp: true
-  type: vless
-  uuid: c3d91e48-6d7c-406d-aea3-b99c575dcd80
-  tls: true
-  servername: id1vpn.jagoanip.my.id
+  type: trojan
+  password: 963A4918-A630-29DA-A873-093CDF8AD784
+  sni: bitter-math-4364.vpnetwork3567.workers.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: id1vpn.jagoanip.my.id
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
 rules:
 - MATCH,PROXIES
