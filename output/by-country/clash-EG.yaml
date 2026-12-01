@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇬 埃及 (Egypt) 01 - myhuo
+  server: 38.54.59.102
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+- name: 🇪🇬 埃及 (Egypt) 02 - myhuo
   server: 38.54.59.78
   port: 16676
   udp: true
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇬 埃及 (Egypt) 01 - myhuo
+  - 🇪🇬 埃及 (Egypt) 02 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇬 埃及 (Egypt) 01 - myhuo
+  - 🇪🇬 埃及 (Egypt) 02 - myhuo
 rules:
 - MATCH,PROXIES

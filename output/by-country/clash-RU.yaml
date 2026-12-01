@@ -5,41 +5,54 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
+  server: 188.114.97.3
+  port: 2083
+  udp: true
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  servername: newwk1.f1w.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: newwk1.f1w.de5.net
+- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
+  server: 164.37.224.51
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   server: 194.87.69.12
   port: 18443
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
+- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
   server: 185.22.152.168
   port: 18443
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-- name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 136.148.83.69
-  port: 443
-  udp: true
-  type: vless
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
-  server: 194.26.229.207
-  port: 2200
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
+- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
   server: 194.26.229.207
   port: 4100
   udp: true
@@ -50,33 +63,28 @@ proxies:
     path: /v1
     headers:
       Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
 - name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  server: 201.34.129.176
+  server: 136.148.83.69
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
+  sni: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 08 - myhuo
+  server: 212.233.90.78
   port: 443
   udp: true
   type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  flow: xtls-rprx-vision
   tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+  servername: birch-ledger.justext.space
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 08 - myhuo
+- name: 🇷🇺 俄罗斯 (Russia) 09 - myhuo
   server: 200.169.179.233
   port: 443
   udp: true
@@ -89,8 +97,16 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 09 - myhuo
-  server: 147.45.175.81
+- name: 🇷🇺 俄罗斯 (Russia) 10 - myhuo
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 11 - myhuo
+  server: xssite.webredirect.org
   port: 443
   udp: true
   type: vless
@@ -98,32 +114,162 @@ proxies:
   tls: true
   servername: xssite.webredirect.org
   skip-cert-verify: false
-  client-fingerprint: random
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 10 - myhuo
-  server: 79.182.39.135
+- name: 🇷🇺 俄罗斯 (Russia) 12 - myhuo
+  server: 159.194.197.39
+  port: 8443
+  udp: true
+  type: vless
+  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+  tls: true
+  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 13 - myhuo
+  server: 201.34.129.176
   port: 443
   udp: true
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
   tls: true
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
+  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 14 - myhuo
+  server: 201.34.129.176
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+  tls: true
+  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 15 - myhuo
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 16 - myhuo
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 17 - myhuo
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 18 - myhuo
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 19 - myhuo
+  server: 45.80.69.225
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
+  tls: true
+  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇷🇺 俄罗斯 (Russia) 20 - myhuo
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- name: 🇷🇺 俄罗斯 (Russia) 11 - myhuo
-  server: 130.49.189.158
-  port: 43558
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 21 - myhuo
+  server: 194.156.117.6
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 22 - myhuo
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 🇷🇺 俄罗斯 (Russia) 23 - myhuo
+  server: 194.156.117.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+  tls: true
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -140,6 +286,18 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 09 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 10 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 11 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 12 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 13 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 14 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 15 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 16 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 17 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 18 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 19 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 20 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 21 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 22 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 23 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -156,5 +314,17 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 09 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 10 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 11 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 12 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 13 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 14 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 15 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 16 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 17 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 18 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 19 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 20 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 21 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 22 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 23 - myhuo
 rules:
 - MATCH,PROXIES

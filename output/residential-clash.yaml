@@ -4,22 +4,45 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+- name: 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
+  server: 172.64.88.98
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: 🇨🇾 塞浦路斯 (Cyprus) 03 (家宽) - myhuo
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    headers:
+      Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - myhuo
+  server: 8.209.80.17
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - myhuo
+  server: 188.132.174.62
+  port: 42238
+  udp: true
+  type: vless
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
+- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - myhuo
+  server: 211.233.33.228
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+- name: 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - myhuo
   server: 94.183.234.245
   port: 443
   udp: true
@@ -32,50 +55,82 @@ proxies:
     short-id: 7f1e29593aa94ad1
   servername: www.bing.com
   client-fingerprint: qq
-- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - myhuo
-  server: 8.209.80.17
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
-  server: 188.132.174.62
-  port: 42238
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - myhuo
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇹🇭 泰国 (Thailand) 09 (家宽) - myhuo
+  server: 188.114.97.1
+  port: 443
   udp: true
   type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  tls: true
+  servername: orc.a56.me
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /websocket
-- name: 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
-  server: 211.233.33.228
-  port: 8388
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- name: 🇸🇬 新加坡 (Singapore) 10 (家宽) - myhuo
+  server: 195.133.135.238
+  port: 10086
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+  type: vmess
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇨🇾 塞浦路斯 (Cyprus) 03 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - myhuo
-  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - myhuo
+  - 🇹🇭 泰国 (Thailand) 09 (家宽) - myhuo
+  - 🇸🇬 新加坡 (Singapore) 10 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇨🇾 塞浦路斯 (Cyprus) 03 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 04 (移动家宽) - myhuo
-  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 04 (家宽) - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - myhuo
+  - 🇹🇭 泰国 (Thailand) 09 (家宽) - myhuo
+  - 🇸🇬 新加坡 (Singapore) 10 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

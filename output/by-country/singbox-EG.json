@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇬 埃及 (Egypt) 01 - myhuo",
+      "server": "38.54.59.102",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇬 埃及 (Egypt) 02 - myhuo",
       "server": "38.54.59.78",
       "server_port": 16676,
       "method": "aes-128-gcm",
@@ -16,14 +24,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇬 埃及 (Egypt) 01 - myhuo"
+        "🇪🇬 埃及 (Egypt) 01 - myhuo",
+        "🇪🇬 埃及 (Egypt) 02 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇬 埃及 (Egypt) 01 - myhuo"
+        "🇪🇬 埃及 (Egypt) 01 - myhuo",
+        "🇪🇬 埃及 (Egypt) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

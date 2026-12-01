@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - myhuo
   server: 5.188.181.201
-  port: 9019
+  port: 9025
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
+  password: XPtzA9sCug3SPR4c
 - name: 🇪🇸 西班牙 (Spain) 02 - myhuo
   server: 5.188.181.201
   port: 9014
@@ -20,94 +20,63 @@ proxies:
   password: KnJGad3FqTvjqbaX
 - name: 🇪🇸 西班牙 (Spain) 03 - myhuo
   server: 5.188.181.201
-  port: 9005
+  port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇪🇸 西班牙 (Spain) 04 - myhuo
-  server: 5.188.181.201
-  port: 9001
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇪🇸 西班牙 (Spain) 05 - myhuo
   server: 5.188.181.201
   port: 9000
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 05 - myhuo
+  server: 213.182.201.136
+  port: 3090
+  udp: true
+  type: vless
+  uuid: 97a70fd1-6a78-4671-a0e2-736f7f82e6bf
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless
 - name: 🇪🇸 西班牙 (Spain) 06 - myhuo
-  server: 5.188.181.201
-  port: 9042
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸 西班牙 (Spain) 07 - myhuo
-  server: 5.188.181.201
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇪🇸 西班牙 (Spain) 08 - myhuo
-  server: 5.188.181.201
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇪🇸 西班牙 (Spain) 09 - myhuo
   server: 5.188.181.201
   port: 9027
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸 西班牙 (Spain) 07 - myhuo
+  server: 5.188.181.201
+  port: 9003
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+- name: 🇪🇸 西班牙 (Spain) 08 - myhuo
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 西班牙 (Spain) 09 - myhuo
+  server: 5.188.181.201
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
 - name: 🇪🇸 西班牙 (Spain) 10 - myhuo
-  server: 108.181.121.178
-  port: 443
+  server: 5.188.181.201
+  port: 9031
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
 - name: 🇪🇸 西班牙 (Spain) 11 - myhuo
-  server: 108.181.71.154
-  port: 15996
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
-- name: 🇪🇸 西班牙 (Spain) 12 - myhuo
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 13 - myhuo
-  server: 212.227.235.66
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  tls: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-    short-id: 385366c80310403d
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 14 - myhuo
-  server: 85.155.226.213
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
-- name: 🇪🇸 西班牙 (Spain) 15 - myhuo
   server: 83.147.18.3
   port: 443
   udp: true
@@ -120,8 +89,77 @@ proxies:
     short-id: fd8cf7e1173f0edb
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 12 - myhuo
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 13 - myhuo
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 14 - myhuo
+  server: 194.87.45.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7937f0f7-a291-4947-82fc-8b2a8e279667
+  tls: true
+  reality-opts:
+    public-key: ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY
+    short-id: 4861a62f39181e33
+  servername: 4ad17eg.es17.h1clayd.shop
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7232d6f110bc
+- name: 🇪🇸 西班牙 (Spain) 15 - myhuo
+  server: 212.227.235.66
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  tls: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+    short-id: 385366c80310403d
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇪🇸 西班牙 (Spain) 16 - myhuo
-  server: 196.245.153.114
+  server: 46.28.71.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 17 - myhuo
+  server: 194.58.60.228
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  tls: true
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
+  servername: node43.lmdscdn.ru
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: livestreamcontent
+- name: 🇪🇸 西班牙 (Spain) 18 - myhuo
+  server: 196.196.149.80
   port: 443
   udp: true
   type: vless
@@ -131,8 +169,8 @@ proxies:
   reality-opts:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: 42426c882c5fcd41
-  servername: 7aa271t.es9.h1clayd.click
-  client-fingerprint: random
+  servername: 7aa271t.es1.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -154,6 +192,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - myhuo
   - 🇪🇸 西班牙 (Spain) 15 - myhuo
   - 🇪🇸 西班牙 (Spain) 16 - myhuo
+  - 🇪🇸 西班牙 (Spain) 17 - myhuo
+  - 🇪🇸 西班牙 (Spain) 18 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -175,5 +215,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - myhuo
   - 🇪🇸 西班牙 (Spain) 15 - myhuo
   - 🇪🇸 西班牙 (Spain) 16 - myhuo
+  - 🇪🇸 西班牙 (Spain) 17 - myhuo
+  - 🇪🇸 西班牙 (Spain) 18 - myhuo
 rules:
 - MATCH,PROXIES

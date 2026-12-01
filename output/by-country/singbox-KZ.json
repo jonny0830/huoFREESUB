@@ -6,6 +6,59 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
+      "server": "91.219.23.76",
+      "server_port": 443,
+      "uuid": "c9b1161c-d30c-0002-821e-9e42942b45db",
+      "tls": {
+        "enabled": true,
+        "server_name": "cataloguebroker.comparecarprices.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+      "server": "83.229.15.59",
+      "server_port": 59873,
+      "uuid": "7548b727-a9fc-43d1-95b5-524f3aa4c546",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+      "server": "n51.neproxy.net",
+      "server_port": 443,
+      "password": "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k",
+      "tls": {
+        "enabled": true,
+        "server_name": "n51.neproxy.net",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
       "server": "109.248.170.119",
       "server_port": 13447,
       "uuid": "b573cefb-7bc7-4a42-b407-b8b534e66773",
@@ -24,18 +77,68 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo",
+      "server": "45.8.98.88",
+      "server_port": 443,
+      "uuid": "403eb770-0355-4406-be4a-4f73ffc83b71",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "stats.vk-portal.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc",
+          "short_id": "e76f536369f582ce"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

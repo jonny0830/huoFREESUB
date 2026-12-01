@@ -7,29 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - myhuo",
       "server": "213.183.63.60",
-      "server_port": 9066,
+      "server_port": 9054,
       "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
+      "password": "VcFuyXvND2yQWSFY"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - myhuo",
       "server": "213.183.63.60",
-      "server_port": 9029,
+      "server_port": 9085,
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
+      "password": "9ej82EKe2gq7gLAM"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - myhuo",
-      "server": "213.183.63.60",
-      "server_port": 9049,
-      "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - myhuo",
       "server": "213.183.63.60",
       "server_port": 9061,
       "method": "aes-256-cfb",
@@ -37,11 +29,19 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - myhuo",
+      "server": "213.183.63.60",
+      "server_port": 9049,
+      "method": "aes-256-cfb",
+      "password": "PRBf4BS2HvJqtWxY"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - myhuo",
       "server": "213.183.63.60",
-      "server_port": 9028,
+      "server_port": 9066,
       "method": "aes-256-cfb",
-      "password": "9eeJ2fwnZA5Fxgz8"
+      "password": "2KUaE2a8NWTvuCZ3"
     },
     {
       "type": "shadowsocks",
@@ -55,17 +55,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - myhuo",
       "server": "213.183.63.60",
-      "server_port": 9085,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "9ej82EKe2gq7gLAM"
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - myhuo",
       "server": "213.183.63.60",
-      "server_port": 9064,
+      "server_port": 9028,
       "method": "aes-256-cfb",
-      "password": "cp8pRSUAyLhTfVWH"
+      "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "vless",
@@ -89,6 +89,67 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 10 - myhuo",
+      "server": "170.168.43.28",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 11 - myhuo",
+      "server": "213.183.45.22",
+      "server_port": 8565,
+      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0",
+          "short_id": "82721ffd"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 - myhuo",
+      "server": "213.183.53.49",
+      "server_port": 8465,
+      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
+      "tls": {
+        "enabled": true,
+        "server_name": "packs.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -101,7 +162,10 @@
         "🇧🇬 保加利亚 (Bulgaria) 06 - myhuo",
         "🇧🇬 保加利亚 (Bulgaria) 07 - myhuo",
         "🇧🇬 保加利亚 (Bulgaria) 08 - myhuo",
-        "🇧🇬 保加利亚 (Bulgaria) 09 - myhuo"
+        "🇧🇬 保加利亚 (Bulgaria) 09 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 10 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 11 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 12 - myhuo"
       ]
     },
     {
@@ -116,7 +180,10 @@
         "🇧🇬 保加利亚 (Bulgaria) 06 - myhuo",
         "🇧🇬 保加利亚 (Bulgaria) 07 - myhuo",
         "🇧🇬 保加利亚 (Bulgaria) 08 - myhuo",
-        "🇧🇬 保加利亚 (Bulgaria) 09 - myhuo"
+        "🇧🇬 保加利亚 (Bulgaria) 09 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 10 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 11 - myhuo",
+        "🇧🇬 保加利亚 (Bulgaria) 12 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
