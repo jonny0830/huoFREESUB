@@ -4,19 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 - myhuo",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "351a6c8f-82cd-4f0e-a91b-d94a03878d3e",
+      "type": "trojan",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - myhuo",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20047,
+      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
+        "server_name": "hk.catxstar.com",
         "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
       }
     },
     {
@@ -24,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

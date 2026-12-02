@@ -4,27 +4,47 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - myhuo",
-      "server": "vpn-tw-002.fastervpn.world",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1",
-        "insecure": true
+      "server": "156.245.236.104",
+      "server_port": 59317,
+      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
+      "transport": {
+        "type": "ws",
+        "path": "/adac6223"
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
-      "server": "103.115.109.49",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/wangcai2🇨🇳",
+        "server_name": "127.0.0.1",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - myhuo",
+      "server": "vl-x1.qz10086.top",
+      "server_port": 38006,
+      "uuid": "d235ad20-8f30-441e-871e-ee2695e4c430",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "42OVsEgJaBSQelo5v7QuTmtc8gU1qYLIUV0_q6zMdG8",
+          "short_id": "c8ec6ffb"
+        }
       }
     },
     {
@@ -33,7 +53,8 @@
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 02 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 03 - myhuo"
       ]
     },
     {
@@ -41,7 +62,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 02 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

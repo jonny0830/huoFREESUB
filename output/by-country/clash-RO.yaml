@@ -17,9 +17,22 @@ proxies:
   udp: true
   type: hysteria2
   password: gf1:gfhysteria2024
-  sni: 185.156.44.99
+  sni: google.com
   skip-cert-verify: true
 - name: 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
+  server: 168.113.253.145
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2765f87d-9245-4109-9b29-b3750c8dce49
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  servername: pawuk.belka.tv
+  client-fingerprint: firefox
+- name: 🇷🇴 罗马尼亚 (Romania) 04 - myhuo
   server: 46.28.67.55
   port: 443
   udp: true
@@ -32,19 +45,32 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 (Romania) 04 - myhuo
-  server: 5.188.159.216
+- name: 🇷🇴 罗马尼亚 (Romania) 05 - myhuo
+  server: 195.137.226.81
+  port: 2087
+  udp: true
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
+- name: 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
+  server: 104.21.26.207
   port: 443
   udp: true
   type: vless
-  uuid: c7ed6b2d-7496-474d-8814-2959ff256d80
-  flow: xtls-rprx-vision
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
   tls: true
-  reality-opts:
-    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
-    short-id: a9dc98a7dc87a7dc
-  servername: pawuk.belka.tv
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
+    headers:
+      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +80,8 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 04 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 05 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,5 +91,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 04 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 05 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
 rules:
 - MATCH,PROXIES
