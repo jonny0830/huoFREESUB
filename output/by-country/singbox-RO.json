@@ -4,49 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - myhuo",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - myhuo",
-      "server": "185.156.44.99",
-      "server_port": 443,
-      "password": "gf1:gfhysteria2024",
-      "tls": {
-        "enabled": true,
-        "server_name": "google.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
-      "server": "168.113.253.145",
-      "server_port": 443,
-      "uuid": "2765f87d-9245-4109-9b29-b3750c8dce49",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pawuk.belka.tv",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ",
-          "short_id": "a9dc98a7dc87a7dc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - myhuo",
       "server": "46.28.67.55",
       "server_port": 443,
       "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
@@ -66,53 +25,24 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - myhuo",
-      "server": "195.137.226.81",
-      "server_port": 2087,
-      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - myhuo",
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "gtavi.xelviro.ir",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wss",
-        "headers": {
-          "Host": "gtavi.xelviro.ir"
-        }
+        "server_name": "google.com",
+        "insecure": true
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - myhuo",
-      "server": "104.21.26.207",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
-      "tls": {
-        "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
-        "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "selector",
@@ -121,10 +51,7 @@
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 02 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 04 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 05 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 06 - myhuo"
+        "🇷🇴 罗马尼亚 (Romania) 03 - myhuo"
       ]
     },
     {
@@ -133,10 +60,7 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 02 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 04 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 05 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 06 - myhuo"
+        "🇷🇴 罗马尼亚 (Romania) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

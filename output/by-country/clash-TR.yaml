@@ -5,23 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  server: 37.221.76.117
-  port: 2093
+  server: 185.71.216.94
+  port: 2195
   udp: true
   type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
+  uuid: 9654f1a9-8dbc-4897-85ea-c077a52b3857
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
+    public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
+    short-id: 3869d49a9a79e06a
   servername: www.apple.com
   client-fingerprint: chrome
 proxy-groups:
@@ -30,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 - myhuo
 rules:
 - MATCH,PROXIES

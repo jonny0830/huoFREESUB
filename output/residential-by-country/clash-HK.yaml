@@ -5,14 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
-  server: 116.48.34.227
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
-  sni: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
   server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
@@ -20,29 +12,17 @@ proxies:
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

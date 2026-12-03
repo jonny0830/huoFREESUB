@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 瑞士 (Switzerland) 01 - myhuo
-  server: 79.127.184.104
+  server: 23.166.88.127
   port: 19999
   udp: true
   type: ss
@@ -19,34 +19,46 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 03 - myhuo
-  server: 23.166.88.189
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭 瑞士 (Switzerland) 04 - myhuo
-  server: 208.69.78.133
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-- name: 🇨🇭 瑞士 (Switzerland) 05 - myhuo
   server: 186.190.215.251
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇭 瑞士 (Switzerland) 04 - myhuo
+  server: leviko-ch0671.shopingggg.ir
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+- name: 🇨🇭 瑞士 (Switzerland) 05 - myhuo
+  server: 23.166.88.189
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 06 - myhuo
-  server: 23.166.88.127
+  server: 79.127.184.104
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇭 瑞士 (Switzerland) 07 - myhuo
+  server: 208.69.78.217
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  tls: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  servername: www.apple.com
+  client-fingerprint: ios
+- name: 🇨🇭 瑞士 (Switzerland) 08 - myhuo
   server: 186.190.215.12
   port: 52014
   udp: true
@@ -59,7 +71,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: safari
-- name: 🇨🇭 瑞士 (Switzerland) 08 - myhuo
+- name: 🇨🇭 瑞士 (Switzerland) 09 - myhuo
+  server: 45.90.59.15
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: 19253fae84102271
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇭 瑞士 (Switzerland) 10 - myhuo
   server: 186.190.215.47
   port: 52014
   udp: true
@@ -72,19 +97,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇭 瑞士 (Switzerland) 09 - myhuo
-  server: 208.69.78.217
-  port: 2053
-  udp: true
-  type: vless
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  tls: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: e5bf7369f94cab43
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇨🇭 瑞士 (Switzerland) 10 - myhuo
+- name: 🇨🇭 瑞士 (Switzerland) 11 - myhuo
   server: 23.166.88.229
   port: 52014
   udp: true
@@ -97,7 +110,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇨🇭 瑞士 (Switzerland) 11 - myhuo
+- name: 🇨🇭 瑞士 (Switzerland) 12 - myhuo
+  server: 140.238.213.114
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 84a506ca5aca505696a454d828420b3f
+  sni: 140.238.213.114
+  skip-cert-verify: true
+- name: 🇨🇭 瑞士 (Switzerland) 13 - myhuo
   server: 134.195.199.16
   port: 52014
   udp: true
@@ -109,8 +130,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇭 瑞士 (Switzerland) 12 - myhuo
+  client-fingerprint: edge
+- name: 🇨🇭 瑞士 (Switzerland) 14 - myhuo
   server: 186.190.215.4
   port: 1270
   udp: true
@@ -121,16 +142,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 13 - myhuo
-  server: hauloffset.dramatorg.net
-  port: 443
-  udp: true
-  type: hysteria2
-  password: b1490307-d693-4392-8f32-a3f7cc139202
-  sni: hauloffset.dramatorg.net
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 (Switzerland) 14 - myhuo
-  server: 83.141.95.172
+- name: 🇨🇭 瑞士 (Switzerland) 15 - myhuo
+  server: 94.26.35.79
   port: 443
   udp: true
   type: vless
@@ -141,19 +154,6 @@ proxies:
     public-key: kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA
     short-id: 72e12fcf01e0bd79
   servername: da5d47t.ch5.h1clayd.click
-  client-fingerprint: edge
-- name: 🇨🇭 瑞士 (Switzerland) 15 - myhuo
-  server: 45.90.59.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  servername: www.cloudflare.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES

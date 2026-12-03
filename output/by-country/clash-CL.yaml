@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01 - myhuo
-  server: 108.138.26.63
-  port: 80
+- name: 🇨🇱 智利 (Chile) 01 - myhuo
+  server: 170.239.86.176
+  port: 40708
   udp: true
-  type: vless
-  uuid: 05f53797-bd04-4006-8a78-41c071e67837
+  type: vmess
+  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /tikvpn2/
-    headers:
-      Host: d27g7kjkk3cw22.cloudfront.net
+    path: /arki
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01 - myhuo
+  - 🇨🇱 智利 (Chile) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01 - myhuo
+  - 🇨🇱 智利 (Chile) 01 - myhuo
 rules:
 - MATCH,PROXIES

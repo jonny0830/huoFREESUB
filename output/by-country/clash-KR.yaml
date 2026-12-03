@@ -13,21 +13,6 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 02 - myhuo
-  server: 218.237.185.234
-  port: 4652
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
-- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
-  server: 146.56.112.110
-  port: 8888
-  udp: true
-  type: vmess
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
   server: 132.145.80.230
   port: 80
   udp: true
@@ -38,32 +23,17 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
-  server: 129.154.61.196
-  port: 800
-  udp: true
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+    headers:
+      Host: kr02.a0a.xyz
+- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: 152.70.237.123
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
   server: 132.226.226.189
   port: 50160
   udp: true
@@ -71,7 +41,15 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152-67-200-82.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -82,8 +60,17 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 10 - myhuo
+  client-fingerprint: ios
+- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 08 - myhuo
   server: 131.186.22.95
   port: 8443
   udp: true
@@ -98,15 +85,7 @@ proxies:
     path: /flow=
     headers:
       Host: senflarelink-node-il65vh.pages.dev
-- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: t.me
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 12 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
   server: saas.sin.fan
   port: 443
   udp: true
@@ -120,7 +99,22 @@ proxies:
     path: /vl-0e0582c8
     headers:
       Host: realistic-artist-settled-ladder.trycloudflare.com
-- name: 🇰🇷 韩国 (South Korea) 13 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 10 - myhuo
+  server: 218.237.185.234
+  port: 4652
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 12 - myhuo
   server: 8.220.198.29
   port: 443
   udp: true
@@ -132,19 +126,6 @@ proxies:
     public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
     short-id: ad9e6079
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 14 - myhuo
-  server: 43.155.208.90
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
-  servername: w.fugui.us
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -163,8 +144,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 10 - myhuo
   - 🇰🇷 韩国 (South Korea) 11 - myhuo
   - 🇰🇷 韩国 (South Korea) 12 - myhuo
-  - 🇰🇷 韩国 (South Korea) 13 - myhuo
-  - 🇰🇷 韩国 (South Korea) 14 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -182,7 +161,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 10 - myhuo
   - 🇰🇷 韩国 (South Korea) 11 - myhuo
   - 🇰🇷 韩国 (South Korea) 12 - myhuo
-  - 🇰🇷 韩国 (South Korea) 13 - myhuo
-  - 🇰🇷 韩国 (South Korea) 14 - myhuo
 rules:
 - MATCH,PROXIES
