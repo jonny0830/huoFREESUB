@@ -6,25 +6,25 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - myhuo
   server: 185.135.86.175
-  port: 9036
+  port: 9034
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
+  password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - myhuo
   server: 185.135.86.175
-  port: 9033
+  port: 9007
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
+  password: kSPmvwdFzGMMW5pY
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - myhuo
   server: 185.135.86.175
-  port: 9094
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   server: 185.135.86.175
   port: 9086
@@ -34,40 +34,19 @@ proxies:
   password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   server: 185.135.86.175
-  port: 9017
+  port: 9036
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
+  password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   server: 185.135.86.175
-  port: 9068
+  port: 9033
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: UTJA57ypk2XKQpnm
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
-  server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  server: 185.135.86.175
-  port: 9034
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
-- name: 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
   server: 195.123.213.28
   port: 443
   udp: true
@@ -79,7 +58,7 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,9 +71,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -107,8 +83,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
 rules:
 - MATCH,PROXIES

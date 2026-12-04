@@ -5,25 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 - myhuo",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d65fb384-5029-4edf-bdc7-0f5960600e3d",
+      "tag": "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo",
+      "server": "88.218.94.135",
+      "server_port": 2053,
+      "uuid": "65e6ce01-105c-4c53-b93e-2a3a9b7ab631",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs",
+          "short_id": "35f7730dd4269c5d"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
+        "type": "grpc",
+        "service_name": "eclipse"
       }
     },
     {
@@ -31,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

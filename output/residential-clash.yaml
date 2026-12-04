@@ -11,8 +11,31 @@ proxies:
   type: trojan
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  server: 172.64.88.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  tls: true
+  servername: 1v5vp5jsq611a5dsm.pages.dev
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    headers:
+      Host: 1v5vp5jsq611a5dsm.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  server: ddrr1.tube-cat.com
+  port: 24977
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.kr2.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
   server: ibsdsf.df6h451rh.xin
   port: 443
   udp: true
@@ -26,13 +49,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

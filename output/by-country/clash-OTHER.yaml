@@ -5,47 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - myhuo
-  server: cf.0sm.com
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - myhuo
-  server: cf.0sm.com
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - myhuo
-  server: 172.64.229.21
+  server: 172.67.172.155
   port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 419032d7-2247-49c9-85c8-cc454b7c11d6
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: tiffany-capability-very-apartments.trycloudflare.com
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /vl-419032d7
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: tiffany-capability-very-apartments.trycloudflare.com
+- name: 🌐 其他地区 (Other) 02 - myhuo
+  server: 172.67.172.155
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3de5a94c-aadc-4e40-ba1a-7d4b6545f8a3
+  tls: true
+  servername: oooyo.bi8bo.cyou
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: oooyo.bi8bo.cyou
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - myhuo
   - 🌐 其他地区 (Other) 02 - myhuo
-  - 🌐 其他地区 (Other) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - myhuo
   - 🌐 其他地区 (Other) 02 - myhuo
-  - 🌐 其他地区 (Other) 03 - myhuo
 rules:
 - MATCH,PROXIES

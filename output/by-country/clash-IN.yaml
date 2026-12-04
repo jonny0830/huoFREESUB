@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - myhuo
-  server: 187.127.191.9
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: ftp.debian.org
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ftp.debian.org
-- name: 🇮🇳 印度 (India) 02 - myhuo
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -30,7 +16,7 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - myhuo
+- name: 🇮🇳 印度 (India) 02 - myhuo
   server: 178.212.35.198
   port: 443
   udp: true
@@ -41,8 +27,8 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - myhuo
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 03 - myhuo
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -53,8 +39,8 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 05 - myhuo
-  server: 13.140.74.242
+- name: 🇮🇳 印度 (India) 04 - myhuo
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
   port: 443
   udp: true
   type: vless
@@ -62,12 +48,20 @@ proxies:
   tls: true
   servername: xray-dmr3b3hy-calm-maple-7.cloady.io
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
+- name: 🇮🇳 印度 (India) 05 - myhuo
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
