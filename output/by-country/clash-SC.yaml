@@ -18,6 +18,19 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  server: 45.145.56.45
+  port: 443
+  udp: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  tls: true
+  servername: 45.145.56.78
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
   server: 45.145.56.134
   port: 443
   udp: true
@@ -26,10 +39,22 @@ proxies:
   tls: true
   servername: de5.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
+  server: ea22e7t.es4.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
+    short-id: efe2b02155fac1e4
+  servername: ea22e7t.es4.nodegate.club
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +62,8 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +71,7 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
 rules:
 - MATCH,PROXIES

@@ -4,62 +4,35 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  server: 12.217.32.106
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
+  server: 203.198.86.142
   port: 443
   udp: true
-  type: trojan
-  password: 5DBEA857D0AAD6AF2D056DC38500E67E
-  sni: a7x2a06a22.boredgamings.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
-  server: 172.64.88.98
-  port: 443
-  udp: true
-  type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
-  tls: true
-  servername: 1v5vp5jsq611a5dsm.pages.dev
+  type: hysteria2
+  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
+  sni: 903a2ce6-tpneo0-u3xqxa-1q91p.nw4.hyhuawei.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5vp5jsq611a5dsm.pages.dev
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  server: ddrr1.tube-cat.com
-  port: 24977
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.kr2.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
-  server: ibsdsf.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+  server: 119.236.249.180
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
+  type: hysteria2
+  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
+  sni: 47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
