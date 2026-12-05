@@ -4,22 +4,19 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇧🇿 BZ 01 - myhuo",
-      "server": "104.21.26.207",
+      "type": "hysteria2",
+      "tag": "🇦🇺 澳大利亚 (Australia) 01 - myhuo",
+      "server": "152.67.115.203",
       "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
+      "password": "633bc3be486b646190661ac2387c150a",
       "tls": {
         "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false
+        "server_name": "www.bing.com",
+        "insecure": true
       },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
-        "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
-        }
+      "obfs": {
+        "type": "salamander",
+        "password": "850a3fb1cd33a28f12d837578ae1a2e7"
       }
     },
     {
@@ -27,14 +24,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇿 BZ 01 - myhuo"
+        "🇦🇺 澳大利亚 (Australia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇿 BZ 01 - myhuo"
+        "🇦🇺 澳大利亚 (Australia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
