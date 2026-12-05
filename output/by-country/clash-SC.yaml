@@ -16,7 +16,7 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
   server: 45.145.56.45
   port: 443
@@ -31,6 +31,19 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
+  server: 1cdc5at.es4.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
+    short-id: d0507e0658fdb450
+  servername: 1cdc5at.es4.nodegate.club
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
   server: 45.145.56.134
   port: 443
   udp: true
@@ -43,18 +56,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
-  server: ea22e7t.es4.nodegate.club
-  port: 443
-  udp: true
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  tls: true
-  reality-opts:
-    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
-    short-id: efe2b02155fac1e4
-  servername: ea22e7t.es4.nodegate.club
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

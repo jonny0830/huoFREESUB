@@ -5,16 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - myhuo
-  server: 648bddt.fi6.hopnode.icu
+  server: 114d31t.nl22.nodegate.club
   port: 443
   udp: true
   type: vless
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   tls: true
   reality-opts:
-    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
-    short-id: 2ded94f2e874a146
-  servername: 648bddt.fi6.hopnode.icu
+    public-key: -2jkLw8uM8Nw3L4yHz-dWy_Bw91zUVX4XkH0uzV6M0k
+    short-id: d9add3056687e26c
+  servername: 114d31t.nl22.nodegate.club
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 02 - myhuo
+  server: 6a51dft.fi15.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7789434d-eaf7-46f6-9105-0875980204b6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MyAn98YQU4hrxxDWZfdmgqlpidVHSdkPPqNME6sIeFE
+    short-id: 6a4db4376b11b723
+  servername: 6a51dft.fi15.nodegate.club
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 03 - myhuo
+  server: 185.255.115.31
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: 371542a1abe2b9f7
+  servername: df1fa7t.fi6.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -22,11 +48,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - myhuo
+  - 🇨🇾 塞浦路斯 (Cyprus) 03 - myhuo
 rules:
 - MATCH,PROXIES
