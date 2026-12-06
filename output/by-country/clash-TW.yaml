@@ -5,15 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 103.246.219.152
+  server: sky1.tw.fastline0927.com
   port: 443
   udp: true
   type: vless
@@ -25,14 +17,45 @@ proxies:
     short-id: 5524f861c3b5d537
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'https:'
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
+  sni: css.rbxcdn.com
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  server: tww.cf.877774.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  tls: true
+  servername: tw1.bbusxxxh.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: tw1.bbusxxxh.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +64,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -49,5 +74,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
 rules:
 - MATCH,PROXIES

@@ -4,8 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "wrmelmwxlf.gktevlrqznwpqozy.fabpfs6fgizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
       "server": "185.224.210.89",
       "server_port": 443,
       "uuid": "9f8eb995-e392-41e8-94c4-ba8d84c96030",
@@ -14,7 +29,7 @@
         "server_name": "google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -25,7 +40,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
       "server": "109.248.170.119",
       "server_port": 13447,
       "uuid": "b573cefb-7bc7-4a42-b407-b8b534e66773",
@@ -34,7 +49,7 @@
         "server_name": "yahoo.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -49,7 +64,8 @@
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
       ]
     },
     {
@@ -57,7 +73,8 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
