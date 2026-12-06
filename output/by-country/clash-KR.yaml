@@ -20,44 +20,6 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 03 - myhuo
-  server: 27.102.129.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  servername: erp.earsheen.com
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
-  server: 152-69-231-175.liao.kdns.fr
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
   server: 132.145.80.230
   port: 80
   udp: true
@@ -69,8 +31,57 @@ proxies:
   ws-opts:
     path: /cctv13.m3u8
     headers:
-      Host: kr02.a0a.xyz
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
+  server: 27.102.129.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  servername: erp.earsheen.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 08 - myhuo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -81,24 +92,29 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
-  skip-cert-verify: true
+  client-fingerprint: edge
 - name: 🇰🇷 韩国 (South Korea) 10 - myhuo
-  server: 132.226.226.189
+  server: se1.kr.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: eae565feb749662c
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
+  server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 'off'
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 12 - myhuo
   server: 8.220.198.29
   port: 443
   udp: true
@@ -110,6 +126,19 @@ proxies:
     public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
     short-id: ad9e6079
   servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 13 - myhuo
+  server: 47.80.19.173
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms
+    short-id: 3c4041d3
+  servername: gateway.icloud.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -127,6 +156,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - myhuo
   - 🇰🇷 韩国 (South Korea) 10 - myhuo
   - 🇰🇷 韩国 (South Korea) 11 - myhuo
+  - 🇰🇷 韩国 (South Korea) 12 - myhuo
+  - 🇰🇷 韩国 (South Korea) 13 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -143,5 +174,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - myhuo
   - 🇰🇷 韩国 (South Korea) 10 - myhuo
   - 🇰🇷 韩国 (South Korea) 11 - myhuo
+  - 🇰🇷 韩国 (South Korea) 12 - myhuo
+  - 🇰🇷 韩国 (South Korea) 13 - myhuo
 rules:
 - MATCH,PROXIES

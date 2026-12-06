@@ -5,6 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - myhuo
+  server: 91.199.147.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  tls: true
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+- name: 🇨🇿 捷克 (Czech) 02 - myhuo
   server: 187.52.45.179
   port: 34812
   udp: true
@@ -19,17 +34,29 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
+- name: 🇨🇿 捷克 (Czech) 03 - myhuo
+  server: 185.193.90.31
+  port: 443
+  udp: true
+  type: hysteria2
+  password: deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9
+  sni: vpn.line.sdcsduhsdhfgsdf.ru
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - myhuo
+  - 🇨🇿 捷克 (Czech) 02 - myhuo
+  - 🇨🇿 捷克 (Czech) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - myhuo
+  - 🇨🇿 捷克 (Czech) 02 - myhuo
+  - 🇨🇿 捷克 (Czech) 03 - myhuo
 rules:
 - MATCH,PROXIES

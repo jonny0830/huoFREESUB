@@ -20,12 +20,52 @@
       "password": "amazonskr05"
     },
     {
+      "type": "trojan",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - myhuo",
+      "server": "172.234.89.153",
+      "server_port": 443,
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "44-ml-2.ccc4vortex.top",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "44-ml-2.ccc4vortex.top"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - myhuo",
+      "server": "62.171.141.237",
+      "server_port": 2053,
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
+      "tls": {
+        "enabled": true,
+        "server_name": "44-ml-2.ccc4vortex.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "44-ml-2.ccc4vortex.top"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇲🇾 马来西亚 (Malaysia) 01 - myhuo",
-        "🇲🇾 马来西亚 (Malaysia) 02 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 02 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 03 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 04 - myhuo"
       ]
     },
     {
@@ -33,7 +73,9 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 马来西亚 (Malaysia) 01 - myhuo",
-        "🇲🇾 马来西亚 (Malaysia) 02 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 02 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 03 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
