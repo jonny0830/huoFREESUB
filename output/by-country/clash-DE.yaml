@@ -5,60 +5,67 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - myhuo
+  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  port: 443
+  udp: true
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 (Germany) 02 - myhuo
   server: 193.108.116.98
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 02 - myhuo
+- name: 🇩🇪 德国 (Germany) 03 - myhuo
   server: 185.176.204.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 03 - myhuo
-  server: 107.151.141.238
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
 - name: 🇩🇪 德国 (Germany) 04 - myhuo
-  server: 159.195.207.238
-  port: 49313
+  server: 136.176.66.193
+  port: 443
   udp: true
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
 - name: 🇩🇪 德国 (Germany) 05 - myhuo
-  server: 8.209.100.119
+  server: 18.170.97.53
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - name: 🇩🇪 德国 (Germany) 06 - myhuo
-  server: 8.209.73.203
+  server: 54.247.232.41
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 07 - myhuo
-  server: 47.254.149.88
-  port: 443
+  server: 213.202.208.199
+  port: 5000
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
 - name: 🇩🇪 德国 (Germany) 08 - myhuo
-  server: 47.254.148.169
+  server: 18.132.194.203
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
 - name: 🇩🇪 德国 (Germany) 09 - myhuo
   server: 146.70.20.147
   port: 8080
@@ -67,71 +74,102 @@ proxies:
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇩🇪 德国 (Germany) 10 - myhuo
-  server: 107.151.141.5
+  server: 8.209.106.54
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 11 - myhuo
+  server: 3.8.154.124
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 12 - myhuo
+  server: 8.220.83.202
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 13 - myhuo
+  server: 47.254.171.1
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 14 - myhuo
+  server: 54.171.135.129
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 15 - myhuo
+  server: 89.127.3.124
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-- name: 🇩🇪 德国 (Germany) 11 - myhuo
-  server: 37.46.199.138
+- name: 🇩🇪 德国 (Germany) 16 - myhuo
+  server: 8.209.119.127
   port: 443
   udp: true
-  type: vless
-  uuid: 792adb6f-cf3d-0004-92a7-018295ec24e6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: brointelengence.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 12 - myhuo
-  server: 9.247.23.209
-  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 17 - myhuo
+  server: 159.195.207.238
+  port: 49313
   udp: true
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 13 - myhuo
-  server: 163.245.42.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 14 - myhuo
-  server: 216.106.187.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 15 - myhuo
-  server: 193.108.119.87
-  port: 1270
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪 德国 (Germany) 18 - myhuo
+  server: 178.105.180.142
+  port: 4443
   udp: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
   alterId: 0
   cipher: auto
+- name: 🇩🇪 德国 (Germany) 19 - myhuo
+  server: 57.129.113.16
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 (Germany) 20 - myhuo
+  server: 138.201.189.65
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇩🇪 德国 (Germany) 21 - myhuo
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 22 - myhuo
+  server: 93.123.101.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 16 - myhuo
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+  servername: de14-r.bankai.party
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 23 - myhuo
   server: 109.106.15.99
   port: 443
   udp: true
@@ -144,60 +182,61 @@ proxies:
     short-id: 1c3e8241a8743df9
   servername: key-master-saver.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 17 - myhuo
+- name: 🇩🇪 德国 (Germany) 24 - myhuo
+  server: 57.129.41.216
+  port: 80
+  udp: true
+  type: vless
+  uuid: 3cfa0d9b-6279-4b73-8533-09ad84e49c80
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇩🇪 德国 (Germany) 25 - myhuo
   server: 37.46.199.138
   port: 443
   udp: true
   type: vless
-  uuid: 14185c26-c66d-0004-ac76-8718af263464
+  uuid: 792adb6f-cf3d-0004-92a7-018295ec24e6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
+  servername: brointelengence.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 18 - myhuo
-  server: 169.150.210.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 19 - myhuo
-  server: 57.129.41.216
-  port: 80
+- name: 🇩🇪 德国 (Germany) 26 - myhuo
+  server: 9.247.23.209
+  port: 443
   udp: true
   type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇩🇪 德国 (Germany) 20 - myhuo
-  server: 185.177.229.95
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 21 - myhuo
-  server: 178.104.236.189
-  port: 8455
-  udp: true
-  type: vless
-  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
-    short-id: 802d309a6102f126
-  servername: ads.x5.ru
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 22 - myhuo
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 27 - myhuo
+  server: 31.58.118.183
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 28 - myhuo
+  server: 163.245.42.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 29 - myhuo
   server: 172.104.240.130
   port: 8080
   udp: true
@@ -210,7 +249,76 @@ proxies:
     path: /vmess
     headers:
       Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 23 - myhuo
+- name: 🇩🇪 德国 (Germany) 30 - myhuo
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 31 - myhuo
+  server: 144.31.125.60
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  servername: www.intel.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 32 - myhuo
+  server: 193.108.117.61
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 33 - myhuo
+  server: 185.177.229.95
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 34 - myhuo
+  server: 48.103.230.16
+  port: 443
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks
+    short-id: 03aa1508a969c267
+  servername: 691fd6t.de15.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 35 - myhuo
+  server: 2.27.41.111
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 36 - myhuo
   server: 152.53.182.222
   port: 8443
   udp: true
@@ -222,8 +330,55 @@ proxies:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
   servername: www.github.com
-  client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 24 - myhuo
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 37 - myhuo
+  server: 193.168.200.67
+  port: 443
+  udp: true
+  type: vless
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ba3xYhPfXzT1HOHrbCka-pGaBIJGDouCg1MbdlRzklE
+    short-id: 5a7c3dab8d267f
+  servername: yunohost.org
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 38 - myhuo
+  server: 169.150.210.233
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 39 - myhuo
+  server: 185.255.115.237
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
+    short-id: 9e2a54a22596a95d
+  servername: fdd919g.de40.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ef359a01db50
+- name: 🇩🇪 德国 (Germany) 40 - myhuo
+  server: 153.56.229.218
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 41 - myhuo
   server: 82.118.19.153
   port: 443
   udp: true
@@ -235,30 +390,56 @@ proxies:
     public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
     short-id: 670ed9f350bd8ee0
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 25 - myhuo
-  server: 111.235.151.68
-  port: 9443
+  client-fingerprint: ''
+- name: 🇩🇪 德国 (Germany) 42 - myhuo
+  server: 37.46.199.138
+  port: 443
   udp: true
   type: vless
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  uuid: 14185c26-c66d-0004-ac76-8718af263464
   flow: xtls-rprx-vision
   tls: true
-  servername: demsn.welnax.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 26 - myhuo
-  server: 193.108.117.61
-  port: 1270
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: key-master-saver.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 43 - myhuo
+  server: 177.3.221.167
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 44 - myhuo
+  server: 104.24.181.93
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
   tls: true
-  servername: xmfhlpy.com
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 27 - myhuo
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579eefp=unsafe
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: 🇩🇪 德国 (Germany) 45 - myhuo
+  server: 178.104.236.189
+  port: 8455
+  udp: true
+  type: vless
+  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 46 - myhuo
   server: 91.107.169.224
   port: 80
   udp: true
@@ -267,9 +448,47 @@ proxies:
   alterId: 0
   cipher: auto
   network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 28 - myhuo
-  server: 185.246.223.36
+- name: 🇩🇪 德国 (Germany) 47 - myhuo
+  server: 185.255.115.118
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 48 - myhuo
+  server: 91.107.147.164
   port: 8443
+  udp: true
+  type: vless
+  uuid: b1cd5134-68fd-16b5-e134-b74a0c892c76
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XTl6i-FwdWvTPMdMlnMCw8UpwnT7Si-sMhkaGs5yClg
+    short-id: 3f0821a8da
+  servername: www.aparat.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 49 - myhuo
+  server: 91.107.185.86
+  port: 16893
+  udp: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  tls: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 50 - myhuo
+  server: 177.3.216.57
+  port: 443
   udp: true
   type: vless
   uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
@@ -279,17 +498,44 @@ proxies:
     public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
     short-id: 8f3c6e2a1b5d4f09
   servername: tradingview.com
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 29 - myhuo
-  server: 31.58.118.183
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 51 - myhuo
+  server: 01zhuweyungs.foxvpn551144.workers.dev
   port: 443
   udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-94f3a9eb1425
+  tls: true
+  servername: 01zhuweyungs.foxvpn551144.workers.dev
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 30 - myhuo
-  server: vlesse.fsonwon.tech
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/94f3a9eb1425
+    headers:
+      Host: 01zhuweyungs.foxvpn551144.workers.dev
+- name: 🇩🇪 德国 (Germany) 52 - myhuo
+  server: 172.64.229.129
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🇩🇪 德国 (Germany) 53 - myhuo
+  server: 49.12.106.247
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  sni: 49.12.106.247
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+- name: 🇩🇪 德国 (Germany) 54 - myhuo
+  server: 172.104.240.130
   port: 443
   udp: true
   type: vmess
@@ -304,21 +550,46 @@ proxies:
     path: /vmess
     headers:
       Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 (Germany) 31 - myhuo
-  server: leviko-de7255.shopingggg.ir
+- name: 🇩🇪 德国 (Germany) 55 - myhuo
+  server: 191.217.215.228
+  port: 2096
+  udp: true
+  type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  servername: st3b6e5.rumedia-cdn.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 56 - myhuo
+  server: c3c488t.de27.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  flow: xtls-rprx-vision
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 57 - myhuo
+  server: demsn.welnax.ir
+  port: 9443
+  udp: true
+  type: vless
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  flow: xtls-rprx-vision
+  tls: true
+  servername: demsn.welnax.ir
+  skip-cert-verify: true
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 32 - myhuo
-  server: 91.107.188.129
+- name: 🇩🇪 德国 (Germany) 58 - myhuo
+  server: 104.17.145.145
   port: 2083
   udp: true
   type: vless
@@ -330,120 +601,19 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇩🇪 德国 (Germany) 33 - myhuo
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 59 - myhuo
+  server: 46.62.152.237
+  port: 8009
   udp: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   tls: true
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- name: 🇩🇪 德国 (Germany) 34 - myhuo
-  server: 195.206.235.72
-  port: 443
-  udp: true
-  type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 35 - myhuo
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 36 - myhuo
-  server: 49.12.106.247
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  sni: 49.12.106.247
+  servername: hy.cksurge.ir
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-- name: 🇩🇪 德国 (Germany) 37 - myhuo
-  server: 185.255.115.103
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 38 - myhuo
-  server: 177.3.221.167
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 39 - myhuo
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: fdbffe99-2c3f-4e6e-8f95-b630986fba22
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 40 - myhuo
-  server: 46.149.68.20
-  port: 8457
-  udp: true
-  type: vless
-  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
-    short-id: 802d309a6102f126
-  servername: ads.x5.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 41 - myhuo
-  server: 178.162.254.38
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇩🇪 德国 (Germany) 42 - myhuo
-  server: ov-germany1.09vpn.com
-  port: 80
-  udp: true
-  type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇩🇪 德国 (Germany) 43 - myhuo
+- name: 🇩🇪 德国 (Germany) 60 - myhuo
   server: 82.39.171.12
   port: 443
   udp: true
@@ -456,81 +626,105 @@ proxies:
     short-id: c39cc7310a
   servername: yahoo.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 44 - myhuo
-  server: 46.62.152.237
-  port: 8009
+- name: 🇩🇪 德国 (Germany) 61 - myhuo
+  server: 49.13.31.189
+  port: 8443
   udp: true
   type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   tls: true
-  servername: hy.cksurge.ir
+  servername: senflarelink-node-c43.pages.dev
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-c43.pages.dev
+- name: 🇩🇪 德国 (Germany) 62 - myhuo
+  server: 212.115.55.88
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+  tls: true
+  servername: lesnoy-cherdak.duckdns.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+- name: 🇩🇪 德国 (Germany) 63 - myhuo
+  server: 46.149.68.20
+  port: 8457
+  udp: true
+  type: vless
+  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA
+    short-id: 802d309a6102f126
+  servername: ads.x5.ru
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 45 - myhuo
-  server: sclass-c2.catcat321.com
+- name: 🇩🇪 德国 (Germany) 64 - myhuo
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 65 - myhuo
+  server: 157.254.38.210
   port: 20003
   udp: true
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 46 - myhuo
-  server: leviko-de6719.shopingggg.ir
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-- name: 🇩🇪 德国 (Germany) 47 - myhuo
-  server: 191.217.215.228
-  port: 2096
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  servername: st3b6e5.rumedia-cdn.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 48 - myhuo
-  server: 178.105.180.142
-  port: 4443
+- name: 🇩🇪 德国 (Germany) 66 - myhuo
+  server: 216.106.187.137
+  port: 443
   udp: true
   type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
   cipher: auto
-- name: 🇩🇪 德国 (Germany) 49 - myhuo
-  server: 8.209.72.224
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 50 - myhuo
-  server: 104.25.0.1
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  tls: true
+  servername: avgobeat.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /linkvws
     headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 51 - myhuo
-  server: 80.253.251.2
-  port: 1080
+      Host: avgobeat.org
+- name: 🇩🇪 德国 (Germany) 67 - myhuo
+  server: vde.b.qaz.it.com
+  port: 9543
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
-- name: 🇩🇪 德国 (Germany) 52 - myhuo
-  server: 179.254.127.195
+  type: vless
+  uuid: 8c0690fc-6fc2-45fd-b41d-60ec999eb70f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 68 - myhuo
+  server: 94.184.18.132
+  port: 44580
+  udp: true
+  type: vmess
+  uuid: 1b4eea04-b2cd-44c2-b274-fff60b74a6d7
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 69 - myhuo
+  server: a8083et.de28.hopnode.icu
   port: 443
   udp: true
   type: vless
@@ -541,132 +735,34 @@ proxies:
     short-id: 39496c3904d5ab31
   servername: a8083et.de28.hopnode.icu
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 53 - myhuo
-  server: 104.26.0.1
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 54 - myhuo
-  server: 45.129.242.56
+- name: 🇩🇪 德国 (Germany) 70 - myhuo
+  server: 83.219.97.75
   port: 443
   udp: true
   type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇩🇪 德国 (Germany) 71 - myhuo
+  server: cloud-de04.dynv6.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 55 - myhuo
-  server: 104.19.45.195
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🇩🇪 德国 (Germany) 56 - myhuo
-  server: 193.168.200.67
-  port: 443
-  udp: true
-  type: vless
-  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ba3xYhPfXzT1HOHrbCka-pGaBIJGDouCg1MbdlRzklE
-    short-id: 5a7c3dab8d267f
-  servername: yunohost.org
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 57 - myhuo
-  server: fdd919g.de40.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  tls: true
-  reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-  servername: fdd919g.de40.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 🇩🇪 德国 (Germany) 58 - myhuo
-  server: 8.211.56.132
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 59 - myhuo
-  server: 8.209.80.18
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 60 - myhuo
-  server: 47.245.174.186
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 61 - myhuo
-  server: 47.245.174.186
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 62 - myhuo
-  server: 8.211.8.225
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 63 - myhuo
-  server: 8.211.8.225
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 64 - myhuo
-  server: 8.220.83.202
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 65 - myhuo
-  server: 47.254.174.203
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 66 - myhuo
-  server: 8.209.96.89
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -738,6 +834,11 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 64 - myhuo
   - 🇩🇪 德国 (Germany) 65 - myhuo
   - 🇩🇪 德国 (Germany) 66 - myhuo
+  - 🇩🇪 德国 (Germany) 67 - myhuo
+  - 🇩🇪 德国 (Germany) 68 - myhuo
+  - 🇩🇪 德国 (Germany) 69 - myhuo
+  - 🇩🇪 德国 (Germany) 70 - myhuo
+  - 🇩🇪 德国 (Germany) 71 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -809,5 +910,10 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 64 - myhuo
   - 🇩🇪 德国 (Germany) 65 - myhuo
   - 🇩🇪 德国 (Germany) 66 - myhuo
+  - 🇩🇪 德国 (Germany) 67 - myhuo
+  - 🇩🇪 德国 (Germany) 68 - myhuo
+  - 🇩🇪 德国 (Germany) 69 - myhuo
+  - 🇩🇪 德国 (Germany) 70 - myhuo
+  - 🇩🇪 德国 (Germany) 71 - myhuo
 rules:
 - MATCH,PROXIES

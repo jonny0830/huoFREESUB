@@ -24,7 +24,7 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - myhuo
-  server: in.smrtai.top
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
@@ -34,8 +34,44 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 04 - myhuo
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇮🇳 印度 (India) 05 - myhuo
+  server: wallweb-f078.shipzo.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  tls: true
+  servername: wallweb-f078.shipzo.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-f078.shipzo.tech
+- name: 🇮🇳 印度 (India) 06 - myhuo
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  udp: true
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+- name: 🇮🇳 印度 (India) 07 - myhuo
   server: img2.plumstatic.com
   port: 443
   udp: true
@@ -44,21 +80,24 @@ proxies:
   tls: true
   servername: img2.plumstatic.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-- name: 🇮🇳 印度 (India) 05 - myhuo
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+- name: 🇮🇳 印度 (India) 08 - myhuo
+  server: 104.21.75.4
   port: 443
   udp: true
   type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
   tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /0175469f14317d82
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +108,9 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - myhuo
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
+  - 🇮🇳 印度 (India) 06 - myhuo
+  - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,5 +121,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - myhuo
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
+  - 🇮🇳 印度 (India) 06 - myhuo
+  - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
 rules:
 - MATCH,PROXIES

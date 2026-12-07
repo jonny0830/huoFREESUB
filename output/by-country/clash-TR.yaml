@@ -11,25 +11,12 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  server: 37.221.76.116
-  port: 2092
-  udp: true
-  type: vless
-  uuid: ca21222b-caf1-4418-b404-345ea713daa4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-    short-id: 716b7eba38125f3a
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
-  server: tr.subscriptionservice.ir
-  port: 2089
+  server: 194.87.41.228
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  password: JU2q16VbzePsdasZEbPXWT
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,7 +24,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,6 +31,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 03 - myhuo
 rules:
 - MATCH,PROXIES

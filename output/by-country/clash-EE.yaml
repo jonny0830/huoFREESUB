@@ -31,13 +31,28 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
-  server: 31.56.187.52
+  server: 196.198.111.197
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
+  server: 984dfbt.ee3.hopnode.icu
   port: 443
   udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: ex.physics.rest
-  skip-cert-verify: true
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4
+    short-id: 1d09b10dadc05748
+  servername: 984dfbt.ee3.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,6 +61,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,5 +70,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
 rules:
 - MATCH,PROXIES

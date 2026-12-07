@@ -14,6 +14,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - myhuo",
+      "server": "89.125.151.127",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - myhuo",
       "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,7 +29,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - myhuo",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - myhuo",
       "server": "217.60.147.54",
       "server_port": 443,
       "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
@@ -29,6 +37,9 @@
         "enabled": true,
         "server_name": "217.60.147.54",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
@@ -40,7 +51,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - myhuo",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - myhuo",
       "server": "144.31.130.140",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -61,25 +72,69 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - myhuo",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - myhuo",
+      "server": "151.245.140.223",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.FI.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - myhuo",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 08 - myhuo",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
       "transport": {
         "type": "ws",
-        "path": "/vless"
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - myhuo",
+      "tag": "🇦🇪 阿联酋 (UAE) 09 - myhuo",
       "server": "blob.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
         "server_name": "blob.plumstatic.com",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -88,7 +143,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - myhuo",
+      "tag": "🇦🇪 阿联酋 (UAE) 10 - myhuo",
       "server": "static.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -107,20 +162,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 08 - myhuo",
-      "server": "84.235.244.108",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -132,7 +173,9 @@
         "🇦🇪 阿联酋 (UAE) 05 - myhuo",
         "🇦🇪 阿联酋 (UAE) 06 - myhuo",
         "🇦🇪 阿联酋 (UAE) 07 - myhuo",
-        "🇦🇪 阿联酋 (UAE) 08 - myhuo"
+        "🇦🇪 阿联酋 (UAE) 08 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 09 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 10 - myhuo"
       ]
     },
     {
@@ -146,7 +189,9 @@
         "🇦🇪 阿联酋 (UAE) 05 - myhuo",
         "🇦🇪 阿联酋 (UAE) 06 - myhuo",
         "🇦🇪 阿联酋 (UAE) 07 - myhuo",
-        "🇦🇪 阿联酋 (UAE) 08 - myhuo"
+        "🇦🇪 阿联酋 (UAE) 08 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 09 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 10 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

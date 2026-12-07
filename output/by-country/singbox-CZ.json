@@ -6,6 +6,27 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - myhuo",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 02 - myhuo",
       "server": "187.52.45.179",
       "server_port": 34812,
       "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
@@ -32,14 +53,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇨🇿 捷克 (Czech) 01 - myhuo",
+        "🇨🇿 捷克 (Czech) 02 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - myhuo"
+        "🇨🇿 捷克 (Czech) 01 - myhuo",
+        "🇨🇿 捷克 (Czech) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

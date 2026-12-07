@@ -6,22 +6,34 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 01 - myhuo",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 02 - myhuo",
       "server": "82.110.60.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 02 - myhuo",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
+      "type": "hysteria2",
       "tag": "🇦🇹 奥地利 (Austria) 03 - myhuo",
+      "server": "at.alderfield.apruxdomain.xyz",
+      "server_port": 443,
+      "password": "26a4d668-904e-4fe9-874c-66860c593549",
+      "tls": {
+        "enabled": true,
+        "server_name": "at.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 04 - myhuo",
       "server": "13.143.137.15",
       "server_port": 31010,
       "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
@@ -47,7 +59,8 @@
         "auto",
         "🇦🇹 奥地利 (Austria) 01 - myhuo",
         "🇦🇹 奥地利 (Austria) 02 - myhuo",
-        "🇦🇹 奥地利 (Austria) 03 - myhuo"
+        "🇦🇹 奥地利 (Austria) 03 - myhuo",
+        "🇦🇹 奥地利 (Austria) 04 - myhuo"
       ]
     },
     {
@@ -56,7 +69,8 @@
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01 - myhuo",
         "🇦🇹 奥地利 (Austria) 02 - myhuo",
-        "🇦🇹 奥地利 (Austria) 03 - myhuo"
+        "🇦🇹 奥地利 (Austria) 03 - myhuo",
+        "🇦🇹 奥地利 (Austria) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
