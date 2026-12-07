@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
-  server: 37.235.217.232
+  server: 37.235.217.114
   port: 443
   udp: true
   type: vless
@@ -15,9 +15,9 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  server: 37.235.217.114
+  server: 37.235.217.232
   port: 443
   udp: true
   type: vless
@@ -46,17 +46,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  server: 176.114.83.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: ybozcecwygfzwnshos.fcloudservices.site
-  skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -64,8 +55,22 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 - name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  server: 13.141.36.10
+  server: 79.182.70.232
   port: 443
   udp: true
   type: vless

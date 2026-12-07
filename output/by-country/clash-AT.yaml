@@ -5,28 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01 - myhuo
-  server: 82.110.60.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 02 - myhuo
   server: 152.53.1.57
   port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: 🇦🇹 奥地利 (Austria) 03 - myhuo
-  server: at.alderfield.apruxdomain.xyz
-  port: 443
+- name: 🇦🇹 奥地利 (Austria) 02 - myhuo
+  server: 82.110.60.9
+  port: 19999
   udp: true
-  type: hysteria2
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  sni: at.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 奥地利 (Austria) 03 - myhuo
   server: 13.143.137.15
   port: 31010
   udp: true
@@ -38,7 +30,7 @@ proxies:
     public-key: KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E
     short-id: 2fb1f0c5f355bb10
   servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
-  client-fingerprint: firefox
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,7 +39,6 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - myhuo
   - 🇦🇹 奥地利 (Austria) 02 - myhuo
   - 🇦🇹 奥地利 (Austria) 03 - myhuo
-  - 🇦🇹 奥地利 (Austria) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,6 +47,5 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 01 - myhuo
   - 🇦🇹 奥地利 (Austria) 02 - myhuo
   - 🇦🇹 奥地利 (Austria) 03 - myhuo
-  - 🇦🇹 奥地利 (Austria) 04 - myhuo
 rules:
 - MATCH,PROXIES

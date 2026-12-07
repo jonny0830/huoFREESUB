@@ -18,27 +18,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: random
 - name: 🇮🇱 以色列 (Israel) 02 - myhuo
-  server: 196.242.10.64
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
-    short-id: f29a40c384d08fe7
-  servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇮🇱 以色列 (Israel) 03 - myhuo
-  server: 129.159.156.109
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f25f19f29ce3fb53a35bf1b35b452a43
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇮🇱 以色列 (Israel) 04 - myhuo
   server: 170.168.12.18
   port: 8443
   udp: true
@@ -58,8 +37,6 @@ proxy-groups:
   - AUTO
   - 🇮🇱 以色列 (Israel) 01 - myhuo
   - 🇮🇱 以色列 (Israel) 02 - myhuo
-  - 🇮🇱 以色列 (Israel) 03 - myhuo
-  - 🇮🇱 以色列 (Israel) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,7 +44,5 @@ proxy-groups:
   proxies:
   - 🇮🇱 以色列 (Israel) 01 - myhuo
   - 🇮🇱 以色列 (Israel) 02 - myhuo
-  - 🇮🇱 以色列 (Israel) 03 - myhuo
-  - 🇮🇱 以色列 (Israel) 04 - myhuo
 rules:
 - MATCH,PROXIES

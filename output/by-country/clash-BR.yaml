@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - myhuo
-  server: 103.14.27.207
+  server: 103.88.232.55
   port: 1270
   udp: true
   type: vmess
@@ -16,13 +16,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇷 巴西 (Brazil) 02 - myhuo
-  server: starlink-br.251313.xyz
-  port: 443
+  server: 103.14.27.207
+  port: 1270
   udp: true
-  type: hysteria2
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  sni: www.cloudflare.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

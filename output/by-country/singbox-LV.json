@@ -4,16 +4,40 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - myhuo",
-      "server": "185.135.86.175",
-      "server_port": 9017,
-      "method": "aes-256-cfb",
-      "password": "HAVAdE3nXhqA5nHp"
+      "server": "144.31.18.183",
+      "server_port": 8443,
+      "uuid": "868f8edb-1dad-4ce5-bb3a-57eee507650b",
+      "tls": {
+        "enabled": true,
+        "server_name": "lv1front.alexdevtool.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8",
+          "short_id": "a7c29e15f40b8d63"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - myhuo",
+      "server": "185.135.86.175",
+      "server_port": 9034,
+      "method": "aes-256-cfb",
+      "password": "Yg4MbdXFQ9HFFVY6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - myhuo",
       "server": "185.135.86.175",
       "server_port": 9036,
       "method": "aes-256-cfb",
@@ -21,15 +45,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9082,
+      "server_port": 9094,
       "method": "aes-256-cfb",
-      "password": "45xgMgm386pjWjTx"
+      "password": "rpgbNnU9rDDU4aWZ"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - myhuo",
       "server": "185.135.86.175",
       "server_port": 9033,
       "method": "aes-256-cfb",
@@ -37,15 +61,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9068,
+      "server_port": 9086,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - myhuo",
+      "server": "185.135.86.175",
+      "server_port": 9082,
+      "method": "aes-256-cfb",
+      "password": "45xgMgm386pjWjTx"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - myhuo",
       "server": "185.135.86.175",
       "server_port": 9007,
       "method": "aes-256-cfb",
@@ -53,15 +85,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9034,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "Yg4MbdXFQ9HFFVY6"
+      "password": "mwgRg9hRq3b4Qnwb"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
+      "server": "185.135.86.175",
+      "server_port": 9017,
+      "method": "aes-256-cfb",
+      "password": "HAVAdE3nXhqA5nHp"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -82,179 +122,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - myhuo",
-      "server": "45.9.18.119",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
-      "server": "31.59.41.193",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
-      "server": "31.56.206.215",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
-      "server": "217.177.34.98",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo",
-      "server": "85.31.102.163",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 14 - myhuo",
-      "server": "31.57.27.38",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 15 - myhuo",
-      "server": "31.59.41.159",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 16 - myhuo",
       "server": "s3.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
         "server_name": "s3.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -263,7 +138,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 17 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo",
       "server": "dl.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -294,11 +169,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 14 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 15 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 16 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 17 - myhuo"
+        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo"
       ]
     },
     {
@@ -317,11 +188,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 14 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 15 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 16 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 17 - myhuo"
+        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

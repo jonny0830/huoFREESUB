@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 01 - myhuo",
-      "server": "162.159.160.131",
-      "server_port": 2087,
-      "uuid": "50414e45-4c5f-5a45-5553-e5e81d100220",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo",
+      "server": "81.208.170.142",
+      "server_port": 1500,
+      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
       "tls": {
         "enabled": true,
-        "server_name": "g6zw28emu0as.pages.dev",
-        "insecure": false,
+        "server_name": "www.ebay.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
+          "short_id": "775eb6408888248e"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/e5e81d100220",
-        "headers": {
-          "Host": "g6zw28emu0as.pages.dev"
-        }
+        "type": "grpc"
       }
     },
     {
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 (Ireland) 01 - myhuo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 爱尔兰 (Ireland) 01 - myhuo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
