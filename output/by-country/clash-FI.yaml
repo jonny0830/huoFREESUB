@@ -5,6 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - myhuo
+  server: 45.14.201.96
+  port: 443
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE
+    short-id: 470f6bb244a06faa
+  servername: c3b9d8t.fi7.nodegate.club
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -16,66 +40,7 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 85.192.48.101
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 - myhuo
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
-  server: 104.17.148.22
-  port: 80
-  udp: true
-  type: vless
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-1.vn-3465d4b6.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
-  server: 2.27.122.255
-  port: 443
-  udp: true
-  type: vless
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-  servername: sun9-37.userapi.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -88,7 +53,295 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
+  server: fi3.nucu4ka.space
+  port: 4443
+  udp: true
+  type: vless
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  servername: bobaibiba.site
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
+  server: fin1.nfnpx.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+  server: fi-hel-1.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
 - name: 🇫🇮 芬兰 (Finland) 08 - myhuo
+  server: 196.196.204.138
+  port: 25353
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
+  server: 5.222.50.86
+  port: 443
+  udp: true
+  type: trojan
+  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
+  sni: 5.222.50.86
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /connect/c793b4d749868ce5ebc23da06570f20e
+- name: 🇫🇮 芬兰 (Finland) 10 - myhuo
+  server: 82.25.185.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 11 - myhuo
+  server: 185.230.190.148
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 12 - myhuo
+  server: 185.242.107.169
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 13 - myhuo
+  server: 87.239.251.254
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 14 - myhuo
+  server: 65.108.157.84
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 15 - myhuo
+  server: 185.104.250.9
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 16 - myhuo
+  server: 138.124.75.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 17 - myhuo
+  server: 91.186.222.76
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 18 - myhuo
+  server: 201.24.125.191
+  port: 25570
+  udp: true
+  type: vless
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 19 - myhuo
+  server: 91.107.139.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 20 - myhuo
+  server: 89.125.92.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 21 - myhuo
+  server: 82.25.174.66
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 22 - myhuo
+  server: 91.217.76.192
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 23 - myhuo
+  server: 185.42.163.194
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 24 - myhuo
+  server: 62.60.186.93
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 25 - myhuo
   server: docs.plumstatic.com
   port: 443
   udp: true
@@ -100,31 +353,36 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
-  server: 648bddt.fi25.nodegate.club
+- name: 🇫🇮 芬兰 (Finland) 26 - myhuo
+  server: 138.124.25.223
   port: 443
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   tls: true
-  reality-opts:
-    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
-    short-id: 2ded94f2e874a146
-  servername: 648bddt.fi25.nodegate.club
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 10 - myhuo
-  server: 85.198.86.112
-  port: 8451
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 27 - myhuo
+  server: 78.17.216.65
+  port: 443
   udp: true
   type: vless
-  uuid: 31d2db60-05d1-4665-9b5c-e1cf85c8ea62
-  flow: xtls-rprx-vision
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   tls: true
-  reality-opts:
-    public-key: WjXdoSq4gzIUpdThbjfhoP9AkMidUSWCcDE77CdPrxM
-    short-id: 596f5b94
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -140,6 +398,23 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
   - 🇫🇮 芬兰 (Finland) 09 - myhuo
   - 🇫🇮 芬兰 (Finland) 10 - myhuo
+  - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
+  - 🇫🇮 芬兰 (Finland) 13 - myhuo
+  - 🇫🇮 芬兰 (Finland) 14 - myhuo
+  - 🇫🇮 芬兰 (Finland) 15 - myhuo
+  - 🇫🇮 芬兰 (Finland) 16 - myhuo
+  - 🇫🇮 芬兰 (Finland) 17 - myhuo
+  - 🇫🇮 芬兰 (Finland) 18 - myhuo
+  - 🇫🇮 芬兰 (Finland) 19 - myhuo
+  - 🇫🇮 芬兰 (Finland) 20 - myhuo
+  - 🇫🇮 芬兰 (Finland) 21 - myhuo
+  - 🇫🇮 芬兰 (Finland) 22 - myhuo
+  - 🇫🇮 芬兰 (Finland) 23 - myhuo
+  - 🇫🇮 芬兰 (Finland) 24 - myhuo
+  - 🇫🇮 芬兰 (Finland) 25 - myhuo
+  - 🇫🇮 芬兰 (Finland) 26 - myhuo
+  - 🇫🇮 芬兰 (Finland) 27 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -155,5 +430,22 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
   - 🇫🇮 芬兰 (Finland) 09 - myhuo
   - 🇫🇮 芬兰 (Finland) 10 - myhuo
+  - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
+  - 🇫🇮 芬兰 (Finland) 13 - myhuo
+  - 🇫🇮 芬兰 (Finland) 14 - myhuo
+  - 🇫🇮 芬兰 (Finland) 15 - myhuo
+  - 🇫🇮 芬兰 (Finland) 16 - myhuo
+  - 🇫🇮 芬兰 (Finland) 17 - myhuo
+  - 🇫🇮 芬兰 (Finland) 18 - myhuo
+  - 🇫🇮 芬兰 (Finland) 19 - myhuo
+  - 🇫🇮 芬兰 (Finland) 20 - myhuo
+  - 🇫🇮 芬兰 (Finland) 21 - myhuo
+  - 🇫🇮 芬兰 (Finland) 22 - myhuo
+  - 🇫🇮 芬兰 (Finland) 23 - myhuo
+  - 🇫🇮 芬兰 (Finland) 24 - myhuo
+  - 🇫🇮 芬兰 (Finland) 25 - myhuo
+  - 🇫🇮 芬兰 (Finland) 26 - myhuo
+  - 🇫🇮 芬兰 (Finland) 27 - myhuo
 rules:
 - MATCH,PROXIES

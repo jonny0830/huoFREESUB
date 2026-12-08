@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - myhuo
-  server: 178.212.35.198
-  port: 443
+  server: 13.140.56.100
+  port: 14430
   udp: true
   type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - myhuo
   server: 194.61.31.126
   port: 2053
@@ -27,19 +26,34 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 03 - myhuo
-  server: 13.140.56.100
-  port: 14430
+  server: in.smrtai.top
+  port: 443
   udp: true
   type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 04 - myhuo
+  server: 40.80.94.58
+  port: 443
+  udp: true
+  type: vless
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  tls: true
+  servername: wallweb-f078.shipzo.tech
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 04 - myhuo
+      Host: wallweb-f078.shipzo.tech
+- name: 🇮🇳 印度 (India) 05 - myhuo
   server: img2.plumstatic.com
   port: 443
   udp: true
@@ -48,25 +62,38 @@ proxies:
   tls: true
   servername: img2.plumstatic.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-- name: 🇮🇳 印度 (India) 05 - myhuo
-  server: 172.67.209.246
+- name: 🇮🇳 印度 (India) 06 - myhuo
+  server: 93.152.217.175
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: insightfailover.ratethatrestaurant.org
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇮🇳 印度 (India) 06 - myhuo
-  server: 13.140.74.242
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 07 - myhuo
+  server: insightfailover.ratethatrestaurant.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 08 - myhuo
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
   port: 443
   udp: true
   type: vless
@@ -80,6 +107,17 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇮🇳 印度 (India) 09 - myhuo
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,6 +129,9 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
+  - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
+  - 🇮🇳 印度 (India) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -102,5 +143,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
+  - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
+  - 🇮🇳 印度 (India) 09 - myhuo
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇱 智利 (Chile) 01 - myhuo",
-      "server": "155.181.43.62",
-      "server_port": 60702,
-      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo",
+      "server": "184.107.141.234",
+      "server_port": 443,
+      "uuid": "34828cb8-369c-4aae-8814-24c2e4e60559",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "wallweb-3482-web-9ec8daf9.hosted.cumin.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "wallweb-3482-web-9ec8daf9.hosted.cumin.dev"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 - myhuo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 - myhuo"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

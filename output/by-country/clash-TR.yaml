@@ -11,19 +11,24 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  server: 194.87.41.228
+  server: 188.132.174.237
+  port: 55164
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
+  server: 144.31.130.96
   port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
-- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
-  server: netherlandemg.zeromusix.top
-  port: 6464
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: tr1.nfnpx.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

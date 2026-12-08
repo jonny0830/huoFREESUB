@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - myhuo
-  server: 172.64.147.22
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo
+  server: 184.107.141.234
   port: 443
   udp: true
   type: vless
-  uuid: 13682b28-a4d6-409b-95d3-d703b87e5111
+  uuid: 34828cb8-369c-4aae-8814-24c2e4e60559
   tls: true
-  servername: working.prodarsalan808.workers.dev
+  servername: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /?ed=2048
+    path: /vless
     headers:
-      Host: working.prodarsalan808.workers.dev
+      Host: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - myhuo
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - myhuo
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
