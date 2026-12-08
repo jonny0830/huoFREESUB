@@ -31,62 +31,18 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
-  server: 5.175.236.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
-  server: ec5a2bg.es2.hopnode.icu
+  server: da1c91t.es2.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  tls: true
-  reality-opts:
-    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
-    short-id: 5bdc33e6167b1475
-  servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: fbff9296e4c2
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - myhuo
-  server: 46.249.103.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇸🇨 塞舌尔 (Seychelles) 06 - myhuo
-  server: 45.158.185.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: e0491fdb-aa3f-4b6b-b96e-f2f91aa5a38f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,9 +51,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,8 +59,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - myhuo
-  - 🇸🇨 塞舌尔 (Seychelles) 06 - myhuo
 rules:
 - MATCH,PROXIES

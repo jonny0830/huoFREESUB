@@ -5,119 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
-  server: 222.167.237.236
+  server: 187.55.172.172
   port: 443
   udp: true
   type: vless
-  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: tansy-crest.cdn.cachefleet.com
+  servername: news.cityguide.site
   skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  server: 130.49.189.158
-  port: 43558
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   server: 103.88.243.142
   port: 11592
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
+  sni: srv-17e124
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
-  server: 185.178.208.167
+  server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 7a321b5c-521a-0001-a902-32716218a804
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: d39eefdc-8e5a-0001-8bde-b333b1f03519
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: trx.tools
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  server: 45.10.43.219
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: xzhridtnihtmtgdoic.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: xzhridtnihtmtgdoic.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 08 - myhuo
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: b525921f-1902-0001-9b18-34aa847f5b57
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 09 - myhuo
-  server: 79.182.70.220
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: ''
+- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -128,10 +68,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -142,9 +78,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 09 - myhuo
 rules:
 - MATCH,PROXIES

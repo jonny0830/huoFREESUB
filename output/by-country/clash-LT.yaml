@@ -6,49 +6,13 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - myhuo
   server: 195.238.126.20
-  port: 9068
+  port: 9012
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - myhuo
-  server: 195.238.126.20
-  port: 9001
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - myhuo
-  server: 195.238.126.20
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - myhuo
-  server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - myhuo
-  server: 194.58.34.139
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.LV.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - myhuo
-  server: bdc5a0t.lt4.h1clayd.click
+  server: 45.15.179.54
   port: 443
   udp: true
   type: vless
@@ -58,7 +22,7 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,10 +30,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - myhuo
   - 🇱🇹 立陶宛 (Lithuania) 02 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 04 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 05 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,9 +37,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - myhuo
   - 🇱🇹 立陶宛 (Lithuania) 02 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 03 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 04 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 05 - myhuo
-  - 🇱🇹 立陶宛 (Lithuania) 06 - myhuo
 rules:
 - MATCH,PROXIES
