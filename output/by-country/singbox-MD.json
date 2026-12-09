@@ -4,19 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - myhuo",
+      "server": "194.180.174.129",
+      "server_port": 8477,
+      "password": "ref633dCCNY_fb78e1c4:fb78e1c4-4d3d-4750-b73a-3c125511e1c8",
+      "tls": {
+        "enabled": true,
+        "server_name": "svoboda17.bystriynet.online",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 02 - myhuo",
       "server": "89.35.14.41",
       "server_port": 443,
       "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
       "tls": {
         "enabled": true,
         "server_name": "feeds-k8uw.sagereef.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -28,14 +36,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - myhuo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - myhuo",
+        "🇲🇩 摩尔多瓦 (Moldova) 02 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - myhuo"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - myhuo",
+        "🇲🇩 摩尔多瓦 (Moldova) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

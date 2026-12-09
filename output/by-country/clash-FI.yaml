@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - myhuo
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
   server: 85.192.48.101
   port: 443
   udp: true
@@ -29,42 +17,19 @@ proxies:
     short-id: c47eebaddf019503
   servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 45.144.234.157
-  port: 14430
+- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   tls: true
   reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
-  server: 201.24.125.191
-  port: 25570
-  udp: true
-  type: vless
-  uuid: 4411b617-20d4-4cae-a7d9-15012bfa847b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
   server: 201.24.125.191
   port: 25570
   udp: true
@@ -77,7 +42,20 @@ proxies:
     short-id: 43dcff53849b81e6
   servername: kookas.fi
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+  server: 84.75.64.127
+  port: 25353
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -100,8 +78,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - myhuo
   - 🇫🇮 芬兰 (Finland) 04 - myhuo
   - 🇫🇮 芬兰 (Finland) 05 - myhuo
-  - 🇫🇮 芬兰 (Finland) 06 - myhuo
-  - 🇫🇮 芬兰 (Finland) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -112,7 +88,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - myhuo
   - 🇫🇮 芬兰 (Finland) 04 - myhuo
   - 🇫🇮 芬兰 (Finland) 05 - myhuo
-  - 🇫🇮 芬兰 (Finland) 06 - myhuo
-  - 🇫🇮 芬兰 (Finland) 07 - myhuo
 rules:
 - MATCH,PROXIES

@@ -4,21 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
-  server: 172.64.88.98
+- name: 🇺🇸 美国 (United States) 01 (家宽) - myhuo
+  server: 204.138.145.163
   port: 443
   udp: true
   type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
   tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
-  skip-cert-verify: false
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  servername: www.microsoft.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
-    headers:
-      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
 - name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
   server: 188.132.174.106
   port: 443
@@ -32,34 +29,34 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
-  server: wwzgtysbrdrhflgjddmhxc.jiedddym.com
+- name: 🇺🇸 美国 (United States) 03 (家宽) - myhuo
+  server: 186.244.245.117
   port: 443
   udp: true
   type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
+  uuid: 996e64f3-33f4-4cf1-8c0b-34221c2660a2
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: wZWWm4s3AKl0Taz_7E49wM_N5orGcsERB9YXqiqngU0
-    short-id: b0953dfd509de692
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 03 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 03 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

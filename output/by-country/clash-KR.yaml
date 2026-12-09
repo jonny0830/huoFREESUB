@@ -5,35 +5,43 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - myhuo
-  server: 13.124.183.182
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 02 - myhuo
   server: 3.36.122.11
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
-  server: 129.154.61.196
-  port: 800
+- name: 🇰🇷 韩国 (South Korea) 02 - myhuo
+  server: 13.124.183.182
+  port: 443
   udp: true
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
   server: 49.254.204.133
   port: 1774
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 1234!@#$
+- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 05 - myhuo
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -44,14 +52,6 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
-  server: 152-69-231-175.liao.kdns.fr
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 127.0.0.1
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 07 - myhuo
   server: 152.67.200.82
   port: 50160
@@ -61,46 +61,21 @@ proxies:
   sni: 152.67.200.82
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 08 - myhuo
-  server: 151.245.106.49
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  tls: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 10 - myhuo
-  server: 132.226.226.189
+  server: 152-69-231-175.liao.kdns.fr
   port: 50160
   udp: true
   type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: www.bing.com
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152-69-231-175.liao.kdns.fr
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
-  server: 8.220.198.29
-  port: 443
+- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
+  server: 129.154.61.196
+  port: 800
   udp: true
-  type: vless
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: ad9e6079
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -115,8 +90,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - myhuo
   - 🇰🇷 韩国 (South Korea) 08 - myhuo
   - 🇰🇷 韩国 (South Korea) 09 - myhuo
-  - 🇰🇷 韩国 (South Korea) 10 - myhuo
-  - 🇰🇷 韩国 (South Korea) 11 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -131,7 +104,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - myhuo
   - 🇰🇷 韩国 (South Korea) 08 - myhuo
   - 🇰🇷 韩国 (South Korea) 09 - myhuo
-  - 🇰🇷 韩国 (South Korea) 10 - myhuo
-  - 🇰🇷 韩国 (South Korea) 11 - myhuo
 rules:
 - MATCH,PROXIES

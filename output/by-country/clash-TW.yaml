@@ -5,34 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
-  server: 160.187.100.109
+  server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world
+  sni: https://t.me/wangcai2🇨🇳
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 103.115.109.49
+  server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: t.me
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
-  server: gsqsjwwszgbkfgdybf.jiedddym.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
-    short-id: c30f48f551c0b88d
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,7 +27,6 @@ proxy-groups:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,6 +34,5 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
 rules:
 - MATCH,PROXIES

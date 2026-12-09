@@ -5,7 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - myhuo
-  server: 188.114.96.3
+  server: 104.21.63.142
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 02 - myhuo
+  server: 172.66.203.67
   port: 443
   udp: true
   type: vmess
@@ -20,8 +31,8 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - myhuo
-  server: 104.17.147.222
+- name: 🌐 其他地区 (Other) 03 - myhuo
+  server: 104.18.37.116
   port: 80
   udp: true
   type: vmess
@@ -33,6 +44,17 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 04 - myhuo
+  server: 172.64.150.43
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +62,8 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - myhuo
   - 🌐 其他地区 (Other) 02 - myhuo
+  - 🌐 其他地区 (Other) 03 - myhuo
+  - 🌐 其他地区 (Other) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,5 +71,7 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - myhuo
   - 🌐 其他地区 (Other) 02 - myhuo
+  - 🌐 其他地区 (Other) 03 - myhuo
+  - 🌐 其他地区 (Other) 04 - myhuo
 rules:
 - MATCH,PROXIES

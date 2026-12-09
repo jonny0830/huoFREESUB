@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - myhuo
-  server: 99.86.77.14
+  server: 99.86.77.16
   port: 80
   udp: true
   type: vless
@@ -16,6 +16,17 @@ proxies:
     headers:
       Host: d18hybc8il36ui.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  network: ws
+  ws-opts:
+    path: /pro
+    headers:
+      Host: d3ovxdam53bl8f.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 03 - myhuo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -33,6 +44,7 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - myhuo
   - 🇹🇭 泰国 (Thailand) 02 - myhuo
+  - 🇹🇭 泰国 (Thailand) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +52,6 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - myhuo
   - 🇹🇭 泰国 (Thailand) 02 - myhuo
+  - 🇹🇭 泰国 (Thailand) 03 - myhuo
 rules:
 - MATCH,PROXIES
