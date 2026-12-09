@@ -5,6 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
+  server: 188.132.174.237
+  port: 55164
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 144.31.130.96
   port: 443
   udp: true
@@ -17,19 +23,7 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  server: 188.132.174.237
-  port: 44309
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
-  server: 188.132.174.237
-  port: 55164
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
   server: 78.135.73.190
   port: 443
   udp: true
@@ -44,6 +38,25 @@ proxies:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
       Host: direct-turkey.gamecenter-apple.info
+- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  server: rezblheru5ds.8cznx9eeukls.workers.dev
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0fp=unsafe
+- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +66,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +76,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 - myhuo
 rules:
 - MATCH,PROXIES

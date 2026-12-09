@@ -6,6 +6,21 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - myhuo",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -26,28 +41,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
       "server": "da1c91t.es2.hopnode.icu",
       "server_port": 443,
@@ -58,7 +51,7 @@
         "server_name": "da1c91t.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
