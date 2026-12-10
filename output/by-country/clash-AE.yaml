@@ -5,13 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - myhuo
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 02 - myhuo
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
   server: 31.59.169.173
   port: 443
   udp: true
@@ -22,34 +29,64 @@ proxies:
     public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
     short-id: f3893dce87b95694
   servername: 31-59-169-173.sslip.io
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
+- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
   server: 212.192.3.237
   port: 9543
   udp: true
   type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
-  server: 95.174.68.188
-  port: 14430
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
+  server: 212.192.3.222
+  port: 9543
   udp: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
-  server: uae.unixzone.us
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
+  server: 144.31.130.140
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  servername: ae1.nfnpx.online
+  client-fingerprint: random
+- name: 🇦🇪 阿联酋 (UAE) 07 - myhuo
+  server: 212.192.3.63
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: random
+- name: 🇦🇪 阿联酋 (UAE) 08 - myhuo
+  server: 84.235.244.108
   port: 22573
   udp: true
   type: vless
@@ -57,26 +94,8 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
-  server: 212.192.3.113
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 07 - myhuo
-  server: 151.241.19.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    headers:
+      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,6 +108,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - myhuo
   - 🇦🇪 阿联酋 (UAE) 06 - myhuo
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,5 +121,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - myhuo
   - 🇦🇪 阿联酋 (UAE) 06 - myhuo
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 08 - myhuo
 rules:
 - MATCH,PROXIES

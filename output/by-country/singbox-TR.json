@@ -15,7 +15,7 @@
         "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -32,12 +32,50 @@
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - myhuo",
-      "server": "107.161.174.215",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+      "server": "b2f3fet.tr2.safetunn.shop",
+      "server_port": 443,
+      "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "b2f3fet.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
+          "short_id": "246659a22149b0bf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - myhuo",
+      "server": "direct-turkey.gamecenter-apple.info",
+      "server_port": 443,
+      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
+      "tls": {
+        "enabled": true,
+        "server_name": "direct-turkey.gamecenter-apple.info",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
+        "headers": {
+          "Host": "direct-turkey.gamecenter-apple.info"
+        }
+      }
     },
     {
       "type": "selector",
@@ -46,7 +84,8 @@
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - myhuo",
         "🇹🇷 土耳其 (Turkey) 02 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 03 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 03 - myhuo",
+        "🇹🇷 土耳其 (Turkey) 04 - myhuo"
       ]
     },
     {
@@ -55,7 +94,8 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - myhuo",
         "🇹🇷 土耳其 (Turkey) 02 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 03 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 03 - myhuo",
+        "🇹🇷 土耳其 (Turkey) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

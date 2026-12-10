@@ -4,20 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  server: 204.138.145.163
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
-  tls: true
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
-  server: 188.132.174.106
+- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
+  server: 38.17.64.196
   port: 443
   udp: true
   type: vless
@@ -29,34 +17,27 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 03 (家宽) - myhuo
-  server: 186.244.245.117
-  port: 443
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+  server: hkff.fzvip1.com
+  port: 27110
   udp: true
-  type: vless
-  uuid: 996e64f3-33f4-4cf1-8c0b-34221c2660a2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
+  type: trojan
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
-  - 🇺🇸 美国 (United States) 03 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
-  - 🇺🇸 美国 (United States) 03 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

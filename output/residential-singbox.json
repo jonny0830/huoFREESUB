@@ -5,28 +5,8 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-      "server": "204.138.145.163",
-      "server_port": 443,
-      "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s",
-          "short_id": "296654cee8d6832e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo",
-      "server": "188.132.174.106",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo",
+      "server": "38.17.64.196",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -45,24 +25,15 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03 (家宽) - myhuo",
-      "server": "186.244.245.117",
-      "server_port": 443,
-      "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo",
+      "server": "hkff.fzvip1.com",
+      "server_port": 27110,
+      "password": "9ec9f3de-cb43-418e-9377-22e5e404c784",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "short_id": "c5265be9bcd5c30c"
-        }
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     },
     {
@@ -70,18 +41,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo",
-        "🇺🇸 美国 (United States) 03 (家宽) - myhuo"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo",
-        "🇺🇸 美国 (United States) 03 (家宽) - myhuo"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
