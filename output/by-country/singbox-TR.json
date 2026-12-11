@@ -6,34 +6,6 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - myhuo",
-      "server": "144.31.130.96",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-          "short_id": "76fcb5564b425e62"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - myhuo",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - myhuo",
       "server": "b2f3fet.tr2.safetunn.shop",
       "server_port": 443,
       "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
@@ -42,7 +14,7 @@
         "server_name": "b2f3fet.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -52,30 +24,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - myhuo",
-      "server": "direct-turkey.gamecenter-apple.info",
-      "server_port": 443,
-      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
-      "tls": {
-        "enabled": true,
-        "server_name": "direct-turkey.gamecenter-apple.info",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
-        "headers": {
-          "Host": "direct-turkey.gamecenter-apple.info"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - myhuo",
+      "server": "45.92.219.110",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     },
     {
       "type": "selector",
@@ -83,9 +37,7 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 02 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 03 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 04 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 02 - myhuo"
       ]
     },
     {
@@ -93,9 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 02 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 03 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 04 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

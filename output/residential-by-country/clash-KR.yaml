@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
-  server: hkff.fzvip1.com
-  port: 27110
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
+  server: ddrr2.tube-cat.com
+  port: 25476
   udp: true
   type: trojan
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  sni: www.biliimg.com
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

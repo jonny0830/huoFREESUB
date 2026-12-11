@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇯 TJ 01 - myhuo",
-      "server": "16.192.160.83",
-      "server_port": 21656,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "sQZmP/odcgBN4wWgtUaKZ/aLjyRx4SarOFWNIRk7yhU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "type": "hysteria2",
+      "tag": "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo",
+      "server": "91.198.109.130",
+      "server_port": 443,
+      "password": "75bbb4e6-5dae-4c97-afd2-a2d8681b380a",
+      "tls": {
+        "enabled": true,
+        "server_name": "evn1.xnodestream.com",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - myhuo"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - myhuo"
+        "🇦🇲 亚美尼亚 (Armenia) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

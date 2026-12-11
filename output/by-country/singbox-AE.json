@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01 - myhuo",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - myhuo",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -67,7 +67,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - myhuo",
-      "server": "212.192.3.222",
+      "server": "212.192.3.113",
       "server_port": 9543,
       "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
       "flow": "xtls-rprx-vision",
@@ -88,28 +88,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - myhuo",
-      "server": "144.31.130.140",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ae1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
-          "short_id": "eda3fdbedf69a6a3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - myhuo",
-      "server": "212.192.3.63",
+      "server": "212.192.3.222",
       "server_port": 9543,
       "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
       "flow": "xtls-rprx-vision",
@@ -118,7 +97,7 @@
         "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -126,6 +105,14 @@
           "short_id": "123abcdf"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - myhuo",
+      "server": "89.125.70.224",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "EtVaC3grZ96B4WdS"
     },
     {
       "type": "vless",
@@ -142,6 +129,20 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 09 - myhuo",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -153,7 +154,8 @@
         "🇦🇪 阿联酋 (UAE) 05 - myhuo",
         "🇦🇪 阿联酋 (UAE) 06 - myhuo",
         "🇦🇪 阿联酋 (UAE) 07 - myhuo",
-        "🇦🇪 阿联酋 (UAE) 08 - myhuo"
+        "🇦🇪 阿联酋 (UAE) 08 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 09 - myhuo"
       ]
     },
     {
@@ -167,7 +169,8 @@
         "🇦🇪 阿联酋 (UAE) 05 - myhuo",
         "🇦🇪 阿联酋 (UAE) 06 - myhuo",
         "🇦🇪 阿联酋 (UAE) 07 - myhuo",
-        "🇦🇪 阿联酋 (UAE) 08 - myhuo"
+        "🇦🇪 阿联酋 (UAE) 08 - myhuo",
+        "🇦🇪 阿联酋 (UAE) 09 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

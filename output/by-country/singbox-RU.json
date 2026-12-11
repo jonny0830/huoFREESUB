@@ -35,7 +35,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -47,8 +47,16 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
@@ -56,30 +64,6 @@
         "enabled": true,
         "server_name": "103.88.243.142",
         "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
-      "server": "78.159.240.11",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
@@ -106,35 +90,12 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-      "server": "176.57.215.54",
-      "server_port": 37508,
-      "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.oracle.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8",
-          "short_id": "d3"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-      "server": "177.1.183.78",
+      "server": "cedar74.washing.help",
       "server_port": 443,
-      "uuid": "6a3c68b1-d4b8-0002-975f-a01da4184225",
+      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
       "tls": {
         "enabled": true,
-        "server_name": "main10.ecom-crm.top",
+        "server_name": "cedar74.washing.help",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -146,101 +107,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/api/v2/search"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-      "server": "217.199.252.41",
-      "server_port": 443,
-      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "folio245.illustrates.help",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y",
-          "short_id": "db45c4b584b4c3d8"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - myhuo",
-      "server": "78.159.246.83",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - myhuo",
-      "server": "ru1.japancase.site",
-      "server_port": 443,
-      "uuid": "db80088c-32a1-4cb8-a907-0f3cb7844152",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ru1.japancase.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc",
-          "short_id": "5b555442d5975d6b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 12 - myhuo",
-      "server": "55661dt.nl9.hopnode.icu",
-      "server_port": 443,
-      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-      "tls": {
-        "enabled": true,
-        "server_name": "55661dt.nl9.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "short_id": "e1fe01eaac657173"
-        }
+        "path": "/api/wash/v74-gb"
       }
     },
     {
@@ -253,13 +120,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 10 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 11 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 12 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
       ]
     },
     {
@@ -271,13 +132,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 10 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 11 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 12 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

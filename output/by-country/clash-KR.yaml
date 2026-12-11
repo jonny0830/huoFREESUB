@@ -12,46 +12,41 @@ proxies:
   cipher: aes-256-cfb
   password: 1234!@#$
 - name: 🇰🇷 韩国 (South Korea) 02 - myhuo
-  server: 49.254.204.134
-  port: 1774
+  server: 161.118.136.62
+  port: 23620
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 03 - myhuo
   server: 132.226.226.189
   port: 50160
   udp: true
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
-  sni: 'off'
+  sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.comsocks5://152.70.237.238:3128
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152-67-200-82.liao.kdns.fr
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -62,7 +57,63 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 08 - myhuo
+  server: 8.220.198.29
+  port: 443
+  udp: true
+  type: vless
+  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+    short-id: ad9e6079
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 10 - myhuo
+  server: 203.227.191.97
+  port: 443
+  udp: true
+  type: vless
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
+  server: 43.155.208.90
+  port: 443
+  udp: true
+  type: vless
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: 9cab9354c40d5f68
+  servername: w.fugui.us
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,6 +126,10 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - myhuo
   - 🇰🇷 韩国 (South Korea) 06 - myhuo
   - 🇰🇷 韩国 (South Korea) 07 - myhuo
+  - 🇰🇷 韩国 (South Korea) 08 - myhuo
+  - 🇰🇷 韩国 (South Korea) 09 - myhuo
+  - 🇰🇷 韩国 (South Korea) 10 - myhuo
+  - 🇰🇷 韩国 (South Korea) 11 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +142,9 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - myhuo
   - 🇰🇷 韩国 (South Korea) 06 - myhuo
   - 🇰🇷 韩国 (South Korea) 07 - myhuo
+  - 🇰🇷 韩国 (South Korea) 08 - myhuo
+  - 🇰🇷 韩国 (South Korea) 09 - myhuo
+  - 🇰🇷 韩国 (South Korea) 10 - myhuo
+  - 🇰🇷 韩国 (South Korea) 11 - myhuo
 rules:
 - MATCH,PROXIES

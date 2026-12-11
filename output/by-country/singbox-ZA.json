@@ -4,8 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 - myhuo",
+      "server": "187.55.160.179",
+      "server_port": 443,
+      "uuid": "64823d63-d6d6-4d49-8e21-980bf0a029e1",
+      "tls": {
+        "enabled": true,
+        "server_name": "alder-fen.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "lqf494l6wg00q71y"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 02 - myhuo",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -13,7 +36,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02 - myhuo",
+      "tag": "🇿🇦 南非 (South Africa) 03 - myhuo",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
@@ -25,7 +48,8 @@
       "outbounds": [
         "auto",
         "🇿🇦 南非 (South Africa) 01 - myhuo",
-        "🇿🇦 南非 (South Africa) 02 - myhuo"
+        "🇿🇦 南非 (South Africa) 02 - myhuo",
+        "🇿🇦 南非 (South Africa) 03 - myhuo"
       ]
     },
     {
@@ -33,7 +57,8 @@
       "tag": "auto",
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01 - myhuo",
-        "🇿🇦 南非 (South Africa) 02 - myhuo"
+        "🇿🇦 南非 (South Africa) 02 - myhuo",
+        "🇿🇦 南非 (South Africa) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
