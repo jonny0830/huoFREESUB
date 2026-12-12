@@ -5,19 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  server: b2f3fet.tr2.safetunn.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
-  tls: true
-  reality-opts:
-    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
-    short-id: 246659a22149b0bf
-  servername: b2f3fet.tr2.safetunn.shop
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
-  server: 45.92.219.110
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
@@ -29,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 02 - myhuo
 rules:
 - MATCH,PROXIES

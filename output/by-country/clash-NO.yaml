@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - myhuo
-  server: 91.217.206.61
+  server: dgmhuqm87ko3p.cloudfront.net
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   tls: true
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
-  servername: no2.starmy.store
+  servername: dgmhuqm87ko3p.cloudfront.net
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: dgmhuqm87ko3p.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

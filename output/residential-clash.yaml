@@ -4,8 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  server: 38.17.64.196
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
+  server: 188.132.174.106
   port: 443
   udp: true
   type: vless
@@ -17,37 +30,19 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  server: 203.74.127.194
-  port: 20005
-  udp: true
-  type: trojan
-  password: aa2a99aedbb0487a
-  sni: it194.pacemakere.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  server: ddrr2.tube-cat.com
-  port: 25476
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - myhuo
 rules:
 - MATCH,PROXIES

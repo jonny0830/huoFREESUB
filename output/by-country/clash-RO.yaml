@@ -16,16 +16,8 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: random
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
-  server: 185.156.44.99
-  port: 443
-  udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: vk.com
-  skip-cert-verify: true
-- name: 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
   server: 82.152.132.211
   port: 8044
   udp: true
@@ -39,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
-  - 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
-  - 🇷🇴 罗马尼亚 (Romania) 03 - myhuo
 rules:
 - MATCH,PROXIES
