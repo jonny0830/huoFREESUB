@@ -5,13 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - myhuo
-  server: 65.109.182.74
-  port: 8585
+  server: 143.246.200.115
+  port: 443
   udp: true
   type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi3.yndx-game.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - myhuo
-  server: leviko-fi6572.shopingggg.ir
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
+  server: 45.15.165.61
   port: 443
   udp: true
   type: vless
@@ -23,19 +35,6 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 201.24.125.191
-  port: 25570
-  udp: true
-  type: vless
-  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 04 - myhuo
   server: 77.83.247.149
   port: 443
@@ -48,7 +47,7 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,52 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
-  server: 222.167.237.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
-  tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
-- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
   server: 103.88.243.142
   port: 11592
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
+  sni: 103.88.243.142
   skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 185.178.208.167
+  server: 176.108.255.7
   port: 443
   udp: true
   type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
-  server: 130.49.189.27
-  port: 443
-  udp: true
-  type: vless
-  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
-    short-id: 09487e55
-  servername: dji.com
+    public-key: if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ
+    short-id: c47eebaddf019503
+  servername: kz2.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
+  server: 168.113.140.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  tls: true
+  servername: cdn.juk.su
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
