@@ -12,7 +12,7 @@
       "tls": {
         "enabled": true,
         "server_name": "liked-doe.otter826.click",
-        "insecure": false
+        "insecure": true
       }
     },
     {
@@ -28,12 +28,34 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇺 澳大利亚 (Australia) 03 - myhuo",
+      "server": "portal.leadsales.org",
+      "server_port": 443,
+      "uuid": "7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "portal.leadsales.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fpXAZiVUK7k4WglkCfbGgJsHkR358nIDFfRb6IZc_GA",
+          "short_id": "c6bd799cb74fc3f4"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇺 澳大利亚 (Australia) 01 - myhuo",
-        "🇦🇺 澳大利亚 (Australia) 02 - myhuo"
+        "🇦🇺 澳大利亚 (Australia) 02 - myhuo",
+        "🇦🇺 澳大利亚 (Australia) 03 - myhuo"
       ]
     },
     {
@@ -41,7 +63,8 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇺 澳大利亚 (Australia) 01 - myhuo",
-        "🇦🇺 澳大利亚 (Australia) 02 - myhuo"
+        "🇦🇺 澳大利亚 (Australia) 02 - myhuo",
+        "🇦🇺 澳大利亚 (Australia) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

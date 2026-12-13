@@ -5,37 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - myhuo
-  server: 143.246.200.115
-  port: 443
+  server: 178.17.53.51
+  port: 8443
   udp: true
   type: vless
-  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fi3.yndx-game.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 45.15.165.61
-  port: 443
-  udp: true
-  type: vless
-  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  uuid: e433db5f-8e1f-4dcd-b2a1-9d81997de5ee
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
-    short-id: 2d68a3ea032368b8
-  servername: fi.nepulsed.org
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+    public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
+  servername: www.nokia.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -47,7 +28,19 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
+  server: 95.216.27.15
+  port: 2054
+  udp: true
+  type: vless
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,7 +49,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - myhuo
   - 🇫🇮 芬兰 (Finland) 02 - myhuo
   - 🇫🇮 芬兰 (Finland) 03 - myhuo
-  - 🇫🇮 芬兰 (Finland) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,6 +57,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - myhuo
   - 🇫🇮 芬兰 (Finland) 02 - myhuo
   - 🇫🇮 芬兰 (Finland) 03 - myhuo
-  - 🇫🇮 芬兰 (Finland) 04 - myhuo
 rules:
 - MATCH,PROXIES

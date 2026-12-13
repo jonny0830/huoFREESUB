@@ -11,7 +11,7 @@ proxies:
   type: trojan
   password: UX82473651
   sni: liked-doe.otter826.click
-  skip-cert-verify: false
+  skip-cert-verify: true
 - name: 🇦🇺 澳大利亚 (Australia) 02 - myhuo
   server: 87.121.33.113
   port: 443
@@ -20,6 +20,19 @@ proxies:
   password: UX82473651
   sni: glad-mallard.otter826.click
   skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 03 - myhuo
+  server: portal.leadsales.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fpXAZiVUK7k4WglkCfbGgJsHkR358nIDFfRb6IZc_GA
+    short-id: c6bd799cb74fc3f4
+  servername: portal.leadsales.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -27,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 02 - myhuo
+  - 🇦🇺 澳大利亚 (Australia) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -34,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 02 - myhuo
+  - 🇦🇺 澳大利亚 (Australia) 03 - myhuo
 rules:
 - MATCH,PROXIES

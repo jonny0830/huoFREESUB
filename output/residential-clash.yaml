@@ -17,29 +17,13 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  server: f01.fzvip1.com
-  port: 27100
+- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - myhuo
+  server: ddrr2.tube-cat.com
+  port: 25476
   udp: true
   type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 04 (家宽) - myhuo
-  server: f01.fzvip1.com
-  port: 27300
-  udp: true
-  type: trojan
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  sni: www.biliimg.com
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -47,17 +31,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  - 🇨🇦 加拿大 (Canada) 04 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  - 🇨🇦 加拿大 (Canada) 04 (家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇵🇭 菲律宾 (Philippines) 01 - myhuo",
-      "server": "f01.fzvip1.com",
-      "server_port": 27305,
-      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - myhuo",
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 菲律宾 (Philippines) 01 - myhuo"
+        "🇺🇦 乌克兰 (Ukraine) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 菲律宾 (Philippines) 01 - myhuo"
+        "🇺🇦 乌克兰 (Ukraine) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
