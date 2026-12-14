@@ -5,7 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - myhuo
-  server: aisplay.ais.co.th
+  server: help1.digikala-aparat-zula.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  tls: true
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- name: 🇹🇭 泰国 (Thailand) 02 - myhuo
+  server: 99.86.77.80
   port: 80
   udp: true
   type: vless
@@ -15,28 +30,17 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 02 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 03 - myhuo
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /pro
+    path: /ggf
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 04 - myhuo
   server: aisplay.ais.co.th
   port: 80
@@ -48,6 +52,17 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 05 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +72,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - myhuo
   - 🇹🇭 泰国 (Thailand) 03 - myhuo
   - 🇹🇭 泰国 (Thailand) 04 - myhuo
+  - 🇹🇭 泰国 (Thailand) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +82,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - myhuo
   - 🇹🇭 泰国 (Thailand) 03 - myhuo
   - 🇹🇭 泰国 (Thailand) 04 - myhuo
+  - 🇹🇭 泰国 (Thailand) 05 - myhuo
 rules:
 - MATCH,PROXIES

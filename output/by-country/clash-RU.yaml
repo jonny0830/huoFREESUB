@@ -10,29 +10,51 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  server: 147.45.221.88
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: 221227ab-e070-4302-aecb-09ab0346ccb5
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: nd2.efv.me
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+    grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 103.88.243.142
-  port: 11592
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4c6aeec7-fe62-0001-a071-9574ec342097
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
   server: 147.45.97.130
   port: 2066
   udp: true
@@ -44,49 +66,7 @@ proxies:
     public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
     short-id: 1b2a3f
   servername: google.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 696c54e7-5da8-0001-b34a-42ac0725ff6e
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  server: 2xhggtut.edgecdn.pro
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
-    short-id: d9128e746fe61e20
-  servername: lts.xanka.best
-  client-fingerprint: firefox
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -97,8 +77,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -109,7 +87,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
 rules:
 - MATCH,PROXIES

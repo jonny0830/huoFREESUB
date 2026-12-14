@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo",
-      "server": "196.198.111.198",
+      "server": "196.198.111.205",
       "server_port": 8443,
       "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision",
@@ -14,10 +14,10 @@
         "enabled": true,
         "server_name": "6b128932-v4.cervantes.org.uk",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -32,7 +32,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -41,12 +41,25 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo",
+      "server": "104.18.139.67",
+      "server_port": 2095,
+      "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/",
+        "host": "xn--alspeedtest.net.onlinewebsite24.ir"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo"
       ]
     },
     {
@@ -54,7 +67,8 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
