@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
-- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
   server: 222.167.237.177
   port: 443
   udp: true
@@ -24,6 +17,13 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
+- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -33,28 +33,50 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: random
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
-  server: 185.178.208.167
+  server: 92.243.66.100
   port: 443
   udp: true
   type: vless
-  uuid: 4c6aeec7-fe62-0001-a071-9574ec342097
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  servername: 3ac64dg.msk5.hopnode.icu
+  client-fingerprint: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
 - name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
+  server: 168.113.187.116
+  port: 443
+  udp: true
+  type: vless
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: files.vpvi.store
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
+  server: 80.66.79.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
   server: 147.45.97.130
   port: 2066
   udp: true
@@ -66,7 +88,20 @@ proxies:
     public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
     short-id: 1b2a3f
   servername: google.com
-  client-fingerprint: edge
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 08 - myhuo
+  server: 159.194.229.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '00000000'
+  servername: static.rutube.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +112,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +125,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
+  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
 rules:
 - MATCH,PROXIES

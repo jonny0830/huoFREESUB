@@ -28,27 +28,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
-      "server": "196.242.3.52",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "da1c91t.es2.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
-          "short_id": "495b02e4ce9bacd3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
       "server": "169.40.37.218",
       "server_port": 25330,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -68,13 +47,50 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
+      "server": "t29.emnode.top",
+      "server_port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "tls": {
+        "enabled": true,
+        "server_name": "t29.emnode.top",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - myhuo",
+      "server": "ec5a2bg.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": {
+        "enabled": true,
+        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - myhuo",
         "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo"
+        "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
+        "🇸🇨 塞舌尔 (Seychelles) 04 - myhuo"
       ]
     },
     {
@@ -83,7 +99,8 @@
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - myhuo",
         "🇸🇨 塞舌尔 (Seychelles) 02 - myhuo",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo"
+        "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
+        "🇸🇨 塞舌尔 (Seychelles) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

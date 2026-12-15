@@ -5,22 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - myhuo
-  server: help1.digikala-aparat-zula.com
-  port: 443
+  server: 43.152.242.198
+  port: 39796
   udp: true
-  type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  tls: true
-  servername: wallweb8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
+  type: vmess
+  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
+  alterId: 0
+  cipher: auto
 - name: 🇹🇭 泰国 (Thailand) 02 - myhuo
-  server: 99.86.77.80
+  server: 13.227.65.121
   port: 80
   udp: true
   type: vless
@@ -35,23 +28,23 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 04 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 05 - myhuo
   server: aisplay.ais.co.th
   port: 80
@@ -63,6 +56,17 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 06 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +77,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - myhuo
   - 🇹🇭 泰国 (Thailand) 04 - myhuo
   - 🇹🇭 泰国 (Thailand) 05 - myhuo
+  - 🇹🇭 泰国 (Thailand) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,5 +88,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - myhuo
   - 🇹🇭 泰国 (Thailand) 04 - myhuo
   - 🇹🇭 泰国 (Thailand) 05 - myhuo
+  - 🇹🇭 泰国 (Thailand) 06 - myhuo
 rules:
 - MATCH,PROXIES

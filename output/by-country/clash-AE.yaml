@@ -32,19 +32,6 @@ proxies:
   servername: eng.milas.top
   client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
-  server: 217.60.132.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
   server: 31.59.169.173
   port: 443
   udp: true
@@ -59,8 +46,46 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
+- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
+  server: 78.40.197.42
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1faed7da-db1b-43e6-a5c6-9d765c230c22
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  servername: www.blokker.nl
+  client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
-  server: 84.235.244.108
+  server: 217.60.132.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 07 - myhuo
+  server: 94.183.167.132
+  port: 443
+  udp: true
+  type: vless
+  uuid: d3fa843e-dcde-4759-9bd6-15db448a8edb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
+  servername: pl.onlysima.com
+  client-fingerprint: edge
+- name: 🇦🇪 阿联酋 (UAE) 08 - myhuo
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
@@ -70,7 +95,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 07 - myhuo
+- name: 🇦🇪 阿联酋 (UAE) 09 - myhuo
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -79,19 +104,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 08 - myhuo
-  server: 151.241.19.41
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +117,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - myhuo
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
   - 🇦🇪 阿联酋 (UAE) 08 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,5 +131,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - myhuo
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
   - 🇦🇪 阿联酋 (UAE) 08 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 09 - myhuo
 rules:
 - MATCH,PROXIES

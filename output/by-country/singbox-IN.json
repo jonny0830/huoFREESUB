@@ -6,6 +6,20 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - myhuo",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 - myhuo",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -25,22 +39,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - myhuo",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - myhuo",
-      "server": "178.212.35.198",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -48,7 +48,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -58,13 +58,25 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 04 - myhuo",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇳 印度 (India) 01 - myhuo",
         "🇮🇳 印度 (India) 02 - myhuo",
-        "🇮🇳 印度 (India) 03 - myhuo"
+        "🇮🇳 印度 (India) 03 - myhuo",
+        "🇮🇳 印度 (India) 04 - myhuo"
       ]
     },
     {
@@ -73,7 +85,8 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - myhuo",
         "🇮🇳 印度 (India) 02 - myhuo",
-        "🇮🇳 印度 (India) 03 - myhuo"
+        "🇮🇳 印度 (India) 03 - myhuo",
+        "🇮🇳 印度 (India) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
