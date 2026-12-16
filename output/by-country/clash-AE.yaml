@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - myhuo
-  server: 151.241.19.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - myhuo
   server: 151.241.19.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - myhuo
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
-  server: 31.58.212.10
+  server: 31.58.212.162
   port: 443
   udp: true
   type: vless
@@ -32,34 +32,19 @@ proxies:
   servername: eng.milas.top
   client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
-  server: 31.59.169.173
+  server: 31.58.212.10
   port: 443
   udp: true
   type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  tls: true
-  reality-opts:
-    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-    short-id: f3893dce87b95694
-  servername: 31-59-169-173.sslip.io
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
-  server: 78.40.197.42
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1faed7da-db1b-43e6-a5c6-9d765c230c22
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
-    short-id: 99b8d353e73e0b27
-  servername: www.blokker.nl
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
   server: 217.60.132.11
   port: 443
   udp: true
@@ -72,12 +57,27 @@ proxies:
     short-id: c787e06189a11366
   servername: fra.milas.top
   client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
+  server: 104.24.255.191
+  port: 2087
+  udp: true
+  type: vless
+  uuid: fa45096d-bed0-ad80-c773-23c300000018
+  tls: true
+  servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
 - name: 🇦🇪 阿联酋 (UAE) 07 - myhuo
-  server: 94.183.167.132
+  server: pl.onlysima.com
   port: 443
   udp: true
   type: vless
-  uuid: d3fa843e-dcde-4759-9bd6-15db448a8edb
+  uuid: 5bd05714-568b-49de-a279-e5738c08e7e1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -104,6 +104,20 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 10 - myhuo
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  tls: true
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+  servername: aws.amazon.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -118,6 +132,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
   - 🇦🇪 阿联酋 (UAE) 08 - myhuo
   - 🇦🇪 阿联酋 (UAE) 09 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 10 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -132,5 +147,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 07 - myhuo
   - 🇦🇪 阿联酋 (UAE) 08 - myhuo
   - 🇦🇪 阿联酋 (UAE) 09 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 10 - myhuo
 rules:
 - MATCH,PROXIES

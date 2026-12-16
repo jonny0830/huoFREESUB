@@ -6,31 +6,7 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
-      "server": "31.76.65.94",
-      "server_port": 2087,
-      "uuid": "0184af68-7642-4420-8bf3-ddecc3cdf5d7",
-      "tls": {
-        "enabled": true,
-        "server_name": "ed-ru3.edgehubnet.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hfEmB3CU_sXT3lIdHhAh83Gmb6pUo7qxwzY7iomDjTA",
-          "short_id": "472dd1efd5e593e6"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-      "server": "38.107.234.57",
+      "server": "3h-kazakhstan1.09vpn.com",
       "server_port": 8443,
       "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
       "tls": {
@@ -44,22 +20,22 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/vless/"
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
-      "server": "3h-kazakhstan1.09vpn.com",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+      "server": "38.107.234.57",
       "server_port": 80,
       "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
+        "path": "/vmess/"
       }
     },
     {
@@ -68,8 +44,7 @@
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo"
       ]
     },
     {
@@ -77,8 +52,7 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

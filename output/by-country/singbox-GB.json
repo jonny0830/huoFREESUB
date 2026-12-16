@@ -6,12 +6,12 @@
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 01 - myhuo",
-      "server": "172.66.47.56",
+      "server": "172.64.146.111",
       "server_port": 443,
-      "uuid": "3dc83518-4002-485e-a066-d3bbcaaa2b2e",
+      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
       "tls": {
         "enabled": true,
-        "server_name": "k9-85j.pages.dev",
+        "server_name": "mhox6xz96zge3qv5hisufj9b.pages.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,39 +20,54 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560",
         "headers": {
-          "Host": "k9-85j.pages.dev"
+          "Host": "mhox6xz96zge3qv5hisufj9b.pages.dev"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 02 - myhuo",
+      "server": "172.66.44.124",
+      "server_port": 8443,
+      "uuid": "b2f2f9f2-1864-48ea-839b-22815faff1f1",
+      "tls": {
+        "enabled": true,
+        "server_name": "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/9BozNyvQ8VdRvsYX?ed=2560",
+        "headers": {
+          "Host": "stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 03 - myhuo",
+      "server": "38.114.120.221",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 - myhuo",
       "server": "57.129.131.200",
       "server_port": 4443,
       "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 03 - myhuo",
-      "server": "185.176.206.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 04 - myhuo",
-      "server": "142.202.51.22",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 05 - myhuo",
-      "server": "141.98.101.181",
+      "server": "141.98.101.178",
       "server_port": 443,
       "method": "aes-128-gcm",
       "password": "shadowsocks"
@@ -68,7 +83,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 07 - myhuo",
-      "server": "141.98.101.178",
+      "server": "141.98.101.181",
       "server_port": 443,
       "method": "aes-128-gcm",
       "password": "shadowsocks"
@@ -84,10 +99,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 09 - myhuo",
-      "server": "64.188.98.2",
-      "server_port": 8444,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc="
+      "server": "66.163.117.245",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
     },
     {
       "type": "shadowsocks",
@@ -98,16 +113,28 @@
       "password": "~4HT,}bC@heiRai"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇬🇧 英国 (United Kingdom) 11 - myhuo",
-      "server": "38.114.120.221",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "57.129.132.223",
+      "server_port": 80,
+      "uuid": "a25cbf11-2908-4a1b-a3a8-9a571777dca3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 12 - myhuo",
+      "server": "198.244.167.206",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "zRZNBszYyWo5"
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 12 - myhuo",
+      "tag": "🇬🇧 英国 (United Kingdom) 13 - myhuo",
       "server": "51.89.194.151",
       "server_port": 2053,
       "uuid": "7a321450-69a3-4fe5-b347-ad2169e5d284",
@@ -126,21 +153,9 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇬🇧 英国 (United Kingdom) 13 - myhuo",
-      "server": "128.254.186.38",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "128.254.186.38",
-        "insecure": true
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇬🇧 英国 (United Kingdom) 14 - myhuo",
-      "server": "leviko-gb5585.shopingggg.ir",
+      "server": "142.202.51.42",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -151,16 +166,40 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 15 - myhuo",
-      "server": "146.70.61.37",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "server": "46.250.250.149",
+      "server_port": 2053,
+      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
+          "short_id": "1ae3e2a180b2e0f8"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇬🇧 英国 (United Kingdom) 16 - myhuo",
+      "server": "128.254.186.82",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "127.0.0.1",
+        "insecure": true
+      }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 16 - myhuo",
+      "tag": "🇬🇧 英国 (United Kingdom) 17 - myhuo",
       "server": "146.70.61.18",
       "server_port": 8080,
       "method": "rc4-md5",
@@ -168,34 +207,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 17 - myhuo",
-      "server": "66.163.117.245",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
-    },
-    {
-      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 18 - myhuo",
-      "server": "57.129.130.200",
-      "server_port": 52014,
-      "uuid": "c8b0617e-010f-43a8-b3d0-d5358febf0c9",
-      "tls": {
-        "enabled": true,
-        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-        }
-      }
+      "server": "146.70.61.37",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "shadowsocks",
@@ -208,7 +224,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 20 - myhuo",
-      "server": "98.98.207.163",
+      "server": "146.70.46.214",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
@@ -216,23 +232,15 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 21 - myhuo",
-      "server": "98.98.142.161",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 22 - myhuo",
-      "server": "146.70.46.214",
+      "server": "98.98.207.163",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 23 - myhuo",
-      "server": "149.7.16.228",
+      "tag": "🇬🇧 英国 (United Kingdom) 22 - myhuo",
+      "server": "83.245.45.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -243,105 +251,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 23 - myhuo",
+      "server": "98.98.142.161",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
       "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 24 - myhuo",
-      "server": "57.129.132.223",
-      "server_port": 80,
-      "uuid": "9e20b04d-5a81-4e16-b421-01e502f0aac6",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 (United Kingdom) 25 - myhuo",
-      "server": "83.147.19.242",
-      "server_port": 8448,
-      "uuid": "ec23abba-e6ae-395a-8986-2bd39a377a78",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/xray/vmess",
-        "headers": {
-          "Host": "google.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 26 - myhuo",
-      "server": "94.156.250.148",
-      "server_port": 7001,
-      "method": "aes-256-gcm",
-      "password": "RexnBgU7EV5ADxG"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 27 - myhuo",
-      "server": "46.250.250.149",
-      "server_port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-          "short_id": "1ae3e2a180b2e0f8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 28 - myhuo",
-      "server": "87.117.205.16",
-      "server_port": 443,
-      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk1.connectsuite.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-cgi/ws",
-        "headers": {
-          "Host": "uk1.connectsuite.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 29 - myhuo",
-      "server": "p2real4.greewebservices.ir",
-      "server_port": 1340,
-      "uuid": "0dae9c97-b08e-498b-8d9e-84ac68b82cc1",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.googleapis.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-          "short_id": "9b60d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 30 - myhuo",
       "server": "46.250.240.80",
       "server_port": 2053,
       "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
@@ -350,7 +269,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -361,18 +280,66 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 31 - myhuo",
-      "server": "51.20.160.11",
+      "tag": "🇬🇧 英国 (United Kingdom) 25 - myhuo",
+      "server": "57.129.130.34",
+      "server_port": 52014,
+      "uuid": "ed41b50f-9269-433b-821f-8c76b73602d7",
+      "tls": {
+        "enabled": true,
+        "server_name": "ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/@Marisa_kristifp=chrome",
+        "headers": {
+          "Host": "ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 26 - myhuo",
+      "server": "185.176.206.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 27 - myhuo",
+      "server": "lnd.onlysima.com",
+      "server_port": 443,
+      "uuid": "7fea49de-12e9-4a44-adf9-a3ada7ad0cfb",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lnd.onlysima.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "b37GrLGzRXFdfchR788vCQHIe4bFPgH0TWgsRWXDUm4",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 28 - myhuo",
+      "server": "uk1.connectsuite.org",
       "server_port": 443,
       "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
       "tls": {
         "enabled": true,
         "server_name": "uk1.connectsuite.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -381,6 +348,22 @@
           "Host": "uk1.connectsuite.org"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 29 - myhuo",
+      "server": "94.156.250.148",
+      "server_port": 7001,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 30 - myhuo",
+      "server": "142.202.51.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -416,8 +399,7 @@
         "🇬🇧 英国 (United Kingdom) 27 - myhuo",
         "🇬🇧 英国 (United Kingdom) 28 - myhuo",
         "🇬🇧 英国 (United Kingdom) 29 - myhuo",
-        "🇬🇧 英国 (United Kingdom) 30 - myhuo",
-        "🇬🇧 英国 (United Kingdom) 31 - myhuo"
+        "🇬🇧 英国 (United Kingdom) 30 - myhuo"
       ]
     },
     {
@@ -453,8 +435,7 @@
         "🇬🇧 英国 (United Kingdom) 27 - myhuo",
         "🇬🇧 英国 (United Kingdom) 28 - myhuo",
         "🇬🇧 英国 (United Kingdom) 29 - myhuo",
-        "🇬🇧 英国 (United Kingdom) 30 - myhuo",
-        "🇬🇧 英国 (United Kingdom) 31 - myhuo"
+        "🇬🇧 英国 (United Kingdom) 30 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

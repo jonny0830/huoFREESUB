@@ -5,22 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo
-  server: 31.76.65.94
-  port: 2087
-  udp: true
-  type: vless
-  uuid: 0184af68-7642-4420-8bf3-ddecc3cdf5d7
-  tls: true
-  reality-opts:
-    public-key: hfEmB3CU_sXT3lIdHhAh83Gmb6pUo7qxwzY7iomDjTA
-    short-id: 472dd1efd5e593e6
-  servername: ed-ru3.edgehubnet.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
-  server: 38.107.234.57
+  server: 3h-kazakhstan1.09vpn.com
   port: 8443
   udp: true
   type: vless
@@ -32,8 +17,10 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
-  server: 3h-kazakhstan1.09vpn.com
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
+  server: 38.107.234.57
   port: 80
   udp: true
   type: vmess
@@ -43,8 +30,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
 rules:
 - MATCH,PROXIES

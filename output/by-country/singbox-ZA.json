@@ -4,22 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 01 - myhuo",
-      "server": "187.55.160.3",
+      "server": "161.123.241.15",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇿🇦 南非 (South Africa) 02 - myhuo",
+      "server": "187.55.160.179",
       "server_port": 443,
-      "uuid": "beba0174-8eaa-4061-b1db-ef1481a9b296",
+      "uuid": "7ea64823-220c-470d-80f4-ee157299e41f",
       "tls": {
         "enabled": true,
-        "server_name": "heron-glade.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "server_name": "alder-fen.cdn.cachefleet.com",
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -27,43 +28,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 02 - myhuo",
-      "server": "187.55.160.118",
-      "server_port": 443,
-      "uuid": "6be713cb-d45d-42f1-b7f0-15814c2ececc",
-      "tls": {
-        "enabled": true,
-        "server_name": "quartz-nook.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "c8x3crmft37rre36"
-      }
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 03 - myhuo",
-      "server": "102.133.165.160",
-      "server_port": 16233,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 04 - myhuo",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "aduB9HGxQHjA2SBMRjkHX6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 04 - myhuo",
+      "server": "102.133.165.160",
+      "server_port": 16233,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
       "type": "selector",
