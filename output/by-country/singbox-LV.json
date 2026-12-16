@@ -4,24 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - myhuo",
-      "server": "185.135.86.175",
-      "server_port": 9086,
-      "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - myhuo",
-      "server": "185.135.86.175",
-      "server_port": 9017,
-      "method": "aes-256-cfb",
-      "password": "HAVAdE3nXhqA5nHp"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - myhuo",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - myhuo",
       "server": "87.82.206.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -38,6 +22,32 @@
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - myhuo",
+      "server": "87.82.206.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - myhuo",
+      "server": "87.82.206.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -60,9 +70,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9082,
+      "server_port": 9007,
       "method": "aes-256-cfb",
-      "password": "45xgMgm386pjWjTx"
+      "password": "kSPmvwdFzGMMW5pY"
     },
     {
       "type": "shadowsocks",
@@ -73,17 +83,12 @@
       "password": "mwgRg9hRq3b4Qnwb"
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - myhuo",
-      "server": "87.82.206.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "185.135.86.175",
+      "server_port": 9082,
+      "method": "aes-256-cfb",
+      "password": "45xgMgm386pjWjTx"
     },
     {
       "type": "shadowsocks",
@@ -97,50 +102,25 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9033,
+      "server_port": 9017,
       "method": "aes-256-cfb",
-      "password": "UTJA57ypk2XKQpnm"
+      "password": "HAVAdE3nXhqA5nHp"
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "185.135.86.175",
+      "server_port": 9086,
+      "method": "aes-256-cfb",
+      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
       "server": "185.135.86.175",
-      "server_port": 9007,
+      "server_port": 9033,
       "method": "aes-256-cfb",
-      "password": "kSPmvwdFzGMMW5pY"
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo",
-      "server": "45.38.143.210",
-      "server_port": 30584,
-      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
-      "tls": {
-        "enabled": true,
-        "server_name": "m.vk.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
-          "short_id": "67ece882d65d0f1a"
-        }
-      }
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "selector",
@@ -158,8 +138,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 09 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo"
+        "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo"
       ]
     },
     {
@@ -177,8 +156,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 09 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 10 - myhuo",
         "🇱🇻 拉脱维亚 (Latvia) 11 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo",
-        "🇱🇻 拉脱维亚 (Latvia) 13 - myhuo"
+        "🇱🇻 拉脱维亚 (Latvia) 12 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

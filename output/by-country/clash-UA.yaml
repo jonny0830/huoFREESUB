@@ -12,18 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
-  server: 91.196.162.174
-  port: 443
-  udp: true
-  type: vless
-  uuid: c93a0bb7-7afe-41b4-947f-2c3ed1a475b1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM
-  servername: pl3.omgcloud.ru
-  client-fingerprint: edge
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
   server: 194.38.23.137
   port: 51348
   udp: true
@@ -37,7 +25,6 @@ proxy-groups:
   - AUTO
   - 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
-  - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,6 +32,5 @@ proxy-groups:
   proxies:
   - 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
-  - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
 rules:
 - MATCH,PROXIES

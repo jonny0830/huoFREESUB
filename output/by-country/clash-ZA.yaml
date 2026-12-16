@@ -12,25 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇿🇦 南非 (South Africa) 02 - myhuo
-  server: 187.55.160.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7ea64823-220c-470d-80f4-ee157299e41f
-  tls: true
-  servername: alder-fen.cdn.cachefleet.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-- name: 🇿🇦 南非 (South Africa) 03 - myhuo
   server: 102.37.156.224
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-- name: 🇿🇦 南非 (South Africa) 04 - myhuo
+- name: 🇿🇦 南非 (South Africa) 03 - myhuo
   server: 102.133.165.160
   port: 16233
   udp: true
@@ -45,7 +33,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - myhuo
   - 🇿🇦 南非 (South Africa) 02 - myhuo
   - 🇿🇦 南非 (South Africa) 03 - myhuo
-  - 🇿🇦 南非 (South Africa) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +41,5 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - myhuo
   - 🇿🇦 南非 (South Africa) 02 - myhuo
   - 🇿🇦 南非 (South Africa) 03 - myhuo
-  - 🇿🇦 南非 (South Africa) 04 - myhuo
 rules:
 - MATCH,PROXIES
