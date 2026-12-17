@@ -18,23 +18,17 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 95.81.123.150
-  port: 8443
+  server: 159.194.229.179
+  port: 443
   udp: true
   type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-  servername: make-academy.ru
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '00000000'
+  servername: static.rutube.ru
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -43,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -51,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 03 - myhuo
 rules:
 - MATCH,PROXIES

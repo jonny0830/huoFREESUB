@@ -31,7 +31,15 @@ proxies:
   servername: 35752dr.es1.hopnode.icu
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
-  server: 196.196.149.4
+  server: 156.226.174.41
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
+  server: ec5a2bg.es2.hopnode.icu
   port: 443
   udp: true
   type: vless
@@ -41,7 +49,7 @@ proxies:
     public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
     short-id: 5bdc33e6167b1475
   servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: fbff9296e4c2
@@ -53,6 +61,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,5 +70,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 02 - myhuo
   - 🇸🇨 塞舌尔 (Seychelles) 03 - myhuo
+  - 🇸🇨 塞舌尔 (Seychelles) 04 - myhuo
 rules:
 - MATCH,PROXIES

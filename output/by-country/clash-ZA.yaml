@@ -25,6 +25,17 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
+- name: 🇿🇦 南非 (South Africa) 04 - myhuo
+  server: 217.217.207.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +44,7 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - myhuo
   - 🇿🇦 南非 (South Africa) 02 - myhuo
   - 🇿🇦 南非 (South Africa) 03 - myhuo
+  - 🇿🇦 南非 (South Africa) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +53,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - myhuo
   - 🇿🇦 南非 (South Africa) 02 - myhuo
   - 🇿🇦 南非 (South Africa) 03 - myhuo
+  - 🇿🇦 南非 (South Africa) 04 - myhuo
 rules:
 - MATCH,PROXIES

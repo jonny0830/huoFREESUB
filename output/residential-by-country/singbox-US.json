@@ -25,18 +25,43 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - myhuo",
+      "server": "saas.sin.fan",
+      "server_port": 443,
+      "uuid": "649781be-b5c8-431d-ba29-b535542d102c",
+      "tls": {
+        "enabled": true,
+        "server_name": "8a4cf836.ys1.ccwu.cc",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "8a4cf836.ys1.ccwu.cc"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo"
+        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
+        "🇺🇸 美国 (United States) 02 (家宽) - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo"
+        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
+        "🇺🇸 美国 (United States) 02 (家宽) - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
