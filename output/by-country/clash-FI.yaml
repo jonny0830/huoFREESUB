@@ -18,6 +18,19 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 03 - myhuo
+  server: 45.15.165.61
+  port: 443
+  udp: true
+  type: vless
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -29,8 +42,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
   server: 107.149.35.15
   port: 11371
   udp: true
@@ -41,20 +54,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
-  server: 82.41.162.83
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  tls: true
-  reality-opts:
-    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
-    short-id: af4f3fb56565d3cd
-  servername: c53d64t.fi17.mirabelt.icu
-  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 06 - myhuo
-  server: 196.196.204.171
+  server: 82.24.145.172
   port: 443
   udp: true
   type: vless
@@ -67,6 +68,18 @@ proxies:
   servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+  server: 109.66.98.77
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  tls: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+    short-id: af4f3fb56565d3cd
+  servername: c53d64t.fi17.mirabelt.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -78,30 +91,6 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
-  server: 164.5.225.125
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
-  server: 164.5.225.125
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -116,7 +105,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - myhuo
   - 🇫🇮 芬兰 (Finland) 07 - myhuo
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
-  - 🇫🇮 芬兰 (Finland) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -130,6 +118,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - myhuo
   - 🇫🇮 芬兰 (Finland) 07 - myhuo
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
-  - 🇫🇮 芬兰 (Finland) 09 - myhuo
 rules:
 - MATCH,PROXIES

@@ -12,36 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇳 印度 (India) 02 - myhuo
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 03 - myhuo
-  server: 172.105.39.124
-  port: 7002
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-- name: 🇮🇳 印度 (India) 04 - myhuo
-  server: in.smrtai.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 05 - myhuo
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -52,7 +22,19 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 06 - myhuo
+- name: 🇮🇳 印度 (India) 03 - myhuo
+  server: in.smrtai.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 04 - myhuo
   server: 155.117.141.7
   port: 52014
   udp: true
@@ -65,7 +47,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇮🇳 印度 (India) 07 - myhuo
+- name: 🇮🇳 印度 (India) 05 - myhuo
+  server: 155.117.141.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 06 - myhuo
   server: 152.67.8.205
   port: 80
   udp: true
@@ -87,7 +80,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
-  - 🇮🇳 印度 (India) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -99,6 +91,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - myhuo
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
-  - 🇮🇳 印度 (India) 07 - myhuo
 rules:
 - MATCH,PROXIES

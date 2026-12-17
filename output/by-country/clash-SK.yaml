@@ -45,8 +45,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇸🇰 斯洛伐克 (Slovakia) 05 - myhuo
+  server: 217.79.119.67
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇰 斯洛伐克 (Slovakia) 06 - myhuo
   server: 94.183.234.245
   port: 443
   udp: true
@@ -58,7 +69,7 @@ proxies:
     public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
     short-id: 7f1e29593aa94ad1
   servername: www.bing.com
-  client-fingerprint: random
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +80,7 @@ proxy-groups:
   - 🇸🇰 斯洛伐克 (Slovakia) 03 - myhuo
   - 🇸🇰 斯洛伐克 (Slovakia) 04 - myhuo
   - 🇸🇰 斯洛伐克 (Slovakia) 05 - myhuo
+  - 🇸🇰 斯洛伐克 (Slovakia) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,5 +91,6 @@ proxy-groups:
   - 🇸🇰 斯洛伐克 (Slovakia) 03 - myhuo
   - 🇸🇰 斯洛伐克 (Slovakia) 04 - myhuo
   - 🇸🇰 斯洛伐克 (Slovakia) 05 - myhuo
+  - 🇸🇰 斯洛伐克 (Slovakia) 06 - myhuo
 rules:
 - MATCH,PROXIES

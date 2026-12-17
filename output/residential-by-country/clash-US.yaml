@@ -17,34 +17,17 @@ proxies:
     short-id: c0056ef5
   servername: v1-dy.ixigua.com
   client-fingerprint: firefox
-- name: 🇺🇸 美国 (United States) 02 (家宽) - myhuo
-  server: saas.sin.fan
-  port: 443
-  udp: true
-  type: vless
-  uuid: 649781be-b5c8-431d-ba29-b535542d102c
-  tls: true
-  servername: 8a4cf836.ys1.ccwu.cc
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 8a4cf836.ys1.ccwu.cc
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇺🇸 美国 (United States) 02 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇺🇸 美国 (United States) 02 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
