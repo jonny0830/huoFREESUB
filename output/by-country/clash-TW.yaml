@@ -12,8 +12,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -34,20 +34,31 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: 160.187.100.109
-  port: 443
+  server: 136.176.200.6
+  port: 11371
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 160.187.100.109
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
   server: 103.115.109.49
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -59,6 +70,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,5 +81,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
 rules:
 - MATCH,PROXIES

@@ -18,19 +18,23 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - myhuo
+  server: 87.86.208.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - myhuo
   server: 195.238.126.84
   port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: qYEN5HX4JKeVCdEC
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - myhuo
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - myhuo
   server: 195.238.126.20
   port: 9068
@@ -40,11 +44,11 @@ proxies:
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 05 - myhuo
   server: 195.238.126.20
-  port: 9008
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
+  password: JCJpbRbQZNw9XFZG
 - name: 🇱🇹 立陶宛 (Lithuania) 06 - myhuo
   server: 195.238.126.20
   port: 9011
@@ -61,11 +65,11 @@ proxies:
   password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 08 - myhuo
   server: 195.238.126.20
-  port: 9078
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 09 - myhuo
   server: 195.238.126.20
   port: 9012
@@ -74,16 +78,12 @@ proxies:
   cipher: aes-256-cfb
   password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 10 - myhuo
-  server: 87.86.208.15
-  port: 11371
+  server: 195.238.126.20
+  port: 9045
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
 - name: 🇱🇹 立陶宛 (Lithuania) 11 - myhuo
   server: 195.238.126.20
   port: 9086
@@ -92,7 +92,19 @@ proxies:
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇹 立陶宛 (Lithuania) 12 - myhuo
-  server: 82.24.145.123
+  server: 45.88.183.55
+  port: 443
+  udp: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 13 - myhuo
+  server: 109.66.98.76
   port: 443
   udp: true
   type: vless
@@ -102,18 +114,6 @@ proxies:
     public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
     short-id: 392a64e80208ccbf
   servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: ''
-- name: 🇱🇹 立陶宛 (Lithuania) 13 - myhuo
-  server: 45.15.179.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES

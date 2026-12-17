@@ -16,15 +16,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇳 CN 02 (家宽) - myhuo
-  server: guangzhou.ednovas.life
-  port: 22222
+  client-fingerprint: random
+- name: 🇺🇸 美国 (United States) 02 (家宽) - myhuo
+  server: 66.132.239.9
+  port: 1443
   udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
+  client-fingerprint: firefox
 - name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
@@ -38,7 +43,7 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇨🇳 CN 02 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 02 (家宽) - myhuo
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 - name: AUTO
   type: url-test
@@ -46,7 +51,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇨🇳 CN 02 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 02 (家宽) - myhuo
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

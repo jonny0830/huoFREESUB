@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
+  server: shieldheart.safezone.cv
+  port: 7070
+  udp: true
+  type: vmess
+  uuid: MojiVPN
+  alterId: 0
+  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -15,14 +23,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
+- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
   server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
+- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -33,8 +41,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
-  server: 38.17.64.196
+- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
+  server: 79.182.72.146
   port: 443
   udp: true
   type: vless
@@ -55,6 +63,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +73,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - myhuo
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 - myhuo
 rules:
 - MATCH,PROXIES
