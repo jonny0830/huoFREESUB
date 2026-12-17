@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 - myhuo
-  server: 87.229.48.6
+- name: 🇹🇲 TM 01 - myhuo
+  server: 212.60.154.15
   port: 11371
   udp: true
   type: vmess
@@ -20,12 +20,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 - myhuo
+  - 🇹🇲 TM 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 - myhuo
+  - 🇹🇲 TM 01 - myhuo
 rules:
 - MATCH,PROXIES

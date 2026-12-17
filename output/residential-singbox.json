@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,24 +25,20 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇨🇳 CN 02 (家宽) - myhuo",
+      "server": "guangzhou.ednovas.life",
+      "server_port": 22222,
+      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
+      "security": "auto"
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.kr3.cat.bilibili.com",
-        "insecure": true
-      }
     },
     {
       "type": "selector",
@@ -50,8 +46,8 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo"
+        "🇨🇳 CN 02 (家宽) - myhuo",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo"
       ]
     },
     {
@@ -59,8 +55,8 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo"
+        "🇨🇳 CN 02 (家宽) - myhuo",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

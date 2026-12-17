@@ -6,32 +6,32 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - myhuo
   server: 217.30.10.44
-  port: 9063
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 02 - myhuo
   server: 217.30.10.44
-  port: 9006
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
+  password: S7KwUu7yBy58S3Ga
 - name: 🇵🇱 波兰 (Poland) 03 - myhuo
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 04 - myhuo
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 04 - myhuo
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
 - name: 🇵🇱 波兰 (Poland) 05 - myhuo
   server: 217.30.10.44
   port: 9052
@@ -41,54 +41,41 @@ proxies:
   password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 06 - myhuo
   server: 217.30.10.44
-  port: 9042
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 07 - myhuo
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 08 - myhuo
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 09 - myhuo
   server: 217.30.10.44
   port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 10 - myhuo
-  server: 31.59.159.23
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 11 - myhuo
-  server: 31.77.75.78.sslip.io
-  port: 8388
+- name: 🇵🇱 波兰 (Poland) 08 - myhuo
+  server: 217.30.10.44
+  port: 9099
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 (Poland) 12 - myhuo
-  server: 31.59.159.28
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 (Poland) 09 - myhuo
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 (Poland) 10 - myhuo
+  server: 217.30.10.44
+  port: 9063
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 11 - myhuo
+  server: 31.59.159.27
   port: 443
   udp: true
   type: vless
@@ -99,26 +86,39 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 13 - myhuo
-  server: 31.59.159.28
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 12 - myhuo
+  server: 31.59.159.21
   port: 443
   udp: true
   type: vless
-  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 14 - myhuo
-  server: 31.59.159.25
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 13 - myhuo
+  server: 144.31.171.12
   port: 443
   udp: true
   type: vless
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 14 - myhuo
+  server: 31.59.159.22
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -127,7 +127,7 @@ proxies:
   servername: plk.milas.click
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 15 - myhuo
-  server: 31.59.159.20
+  server: 31.59.159.31
   port: 443
   udp: true
   type: vless
@@ -138,8 +138,41 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 16 - myhuo
+  server: 31.77.75.78.sslip.io
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
+- name: 🇵🇱 波兰 (Poland) 17 - myhuo
+  server: 31.59.159.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 18 - myhuo
+  server: 31.59.159.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: plk.milas.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 19 - myhuo
   server: 31.59.159.29
   port: 443
   udp: true
@@ -152,18 +185,20 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 17 - myhuo
-  server: 178.95.224.6
-  port: 11371
+- name: 🇵🇱 波兰 (Poland) 20 - myhuo
+  server: 178.95.224.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 18 - myhuo
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 21 - myhuo
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -174,7 +209,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 19 - myhuo
+- name: 🇵🇱 波兰 (Poland) 22 - myhuo
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 23 - myhuo
   server: 82.40.62.137
   port: 8443
   udp: true
@@ -187,19 +233,42 @@ proxies:
     short-id: 52c92aac1925af3b
   servername: pl.illusion-vpn.ru
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 20 - myhuo
-  server: 144.31.171.1
+- name: 🇵🇱 波兰 (Poland) 24 - myhuo
+  server: 188.130.233.23
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: loravu.karzino-connected.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 25 - myhuo
+  server: 0dbe20t.pl9.pellwick.top
   port: 443
   udp: true
   type: vless
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 21 - myhuo
+  reality-opts:
+    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
+    short-id: a0b179dd8354b7b2
+  servername: 0dbe20t.pl9.pellwick.top
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 26 - myhuo
+  server: 150.251.113.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: 150a627d15154cf2
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 27 - myhuo
   server: 82.118.22.161
   port: 443
   udp: true
@@ -211,8 +280,8 @@ proxies:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 22 - myhuo
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 28 - myhuo
   server: 188.130.139.13
   port: 8506
   udp: true
@@ -223,45 +292,6 @@ proxies:
   servername: figuno.karzino-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 23 - myhuo
-  server: 45.198.0.190
-  port: 2224
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 24 - myhuo
-  server: 84.75.64.147
-  port: 443
-  udp: true
-  type: vless
-  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
-  servername: 6a64d6t.pl1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 25 - myhuo
-  server: 45.198.0.190
-  port: 8443
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
-    short-id: cd
-  servername: www.nvidia.com
-  client-fingerprint: randomized
 proxy-groups:
 - name: PROXIES
   type: select
@@ -292,6 +322,9 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 23 - myhuo
   - 🇵🇱 波兰 (Poland) 24 - myhuo
   - 🇵🇱 波兰 (Poland) 25 - myhuo
+  - 🇵🇱 波兰 (Poland) 26 - myhuo
+  - 🇵🇱 波兰 (Poland) 27 - myhuo
+  - 🇵🇱 波兰 (Poland) 28 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -322,5 +355,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 23 - myhuo
   - 🇵🇱 波兰 (Poland) 24 - myhuo
   - 🇵🇱 波兰 (Poland) 25 - myhuo
+  - 🇵🇱 波兰 (Poland) 26 - myhuo
+  - 🇵🇱 波兰 (Poland) 27 - myhuo
+  - 🇵🇱 波兰 (Poland) 28 - myhuo
 rules:
 - MATCH,PROXIES

@@ -16,37 +16,37 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
+  client-fingerprint: chrome
+- name: 🇨🇳 CN 02 (家宽) - myhuo
+  server: guangzhou.ednovas.life
+  port: 22222
+  udp: true
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  alterId: 0
+  cipher: auto
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
-  server: ddrr2.tube-cat.com
-  port: 25476
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇨🇳 CN 02 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - myhuo
+  - 🇨🇳 CN 02 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
