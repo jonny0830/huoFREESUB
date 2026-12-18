@@ -17,30 +17,7 @@ proxies:
     short-id: c0056ef5
   servername: v1-dy.ixigua.com
   client-fingerprint: firefox
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇳 CN 03 (家宽) - myhuo
-  server: guangzhou.ednovas.life
-  port: 22222
-  udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 05 (移动家宽) - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - myhuo
   server: 46.202.82.139
   port: 8443
   udp: true
@@ -53,20 +30,14 @@ proxies:
     short-id: c9aeca4f
   servername: v1-dy.ixigua.com
   client-fingerprint: safari
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
-  server: 61.228.115.2
-  port: 8443
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+  server: 123.31.38.177
+  port: 19999
   udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc
-    short-id: ea132acc
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -78,30 +49,34 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
-  - 🇨🇳 CN 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 05 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
-  - 🇨🇳 CN 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 05 (移动家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

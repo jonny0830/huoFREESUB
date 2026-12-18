@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 (家宽) - myhuo",
-      "server": "guangzhou.ednovas.life",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
+      "type": "trojan",
+      "tag": "🇲🇴 MO 01 - myhuo",
+      "server": "gzcmtj.alibabaapi6.com",
+      "server_port": 33028,
+      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 (家宽) - myhuo"
+        "🇲🇴 MO 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 (家宽) - myhuo"
+        "🇲🇴 MO 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
