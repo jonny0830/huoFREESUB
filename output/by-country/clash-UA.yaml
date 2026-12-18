@@ -32,6 +32,12 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
+  server: 87.76.154.28
+  port: 57231
+  udp: true
+  type: vless
+  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
   server: 194.38.23.137
   port: 51348
   udp: true
@@ -47,6 +53,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +63,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
 rules:
 - MATCH,PROXIES

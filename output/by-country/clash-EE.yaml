@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo
-  server: 158.173.197.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -24,7 +17,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
   server: 158.173.197.15
   port: 11371
   udp: true
@@ -35,7 +28,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
   server: 158.173.197.6
   port: 11371
   udp: true
@@ -46,7 +39,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -59,13 +52,25 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
   server: 5.253.176.70
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  server: c13106t.de1.safetunn.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  tls: true
+  reality-opts:
+    public-key: x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc
+    short-id: 211d577f57ace234
+  servername: c13106t.de1.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
