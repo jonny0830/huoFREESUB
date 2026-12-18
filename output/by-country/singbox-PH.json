@@ -4,15 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇲🇴 MO 01 - myhuo",
-      "server": "gzcmtj.alibabaapi6.com",
-      "server_port": 33028,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 (Philippines) 01 - myhuo",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇴 MO 01 - myhuo"
+        "🇵🇭 菲律宾 (Philippines) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇴 MO 01 - myhuo"
+        "🇵🇭 菲律宾 (Philippines) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

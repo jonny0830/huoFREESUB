@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇿 捷克 (Czech) 01 - myhuo",
-      "server": "91.146.124.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇿 捷克 (Czech) 02 - myhuo",
       "server": "152.233.16.130",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,7 +13,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 03 - myhuo",
+      "tag": "🇨🇿 捷克 (Czech) 02 - myhuo",
       "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -41,13 +33,48 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇨🇿 捷克 (Czech) 03 - myhuo",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 04 - myhuo",
+      "server": "95.182.87.188",
+      "server_port": 8443,
+      "uuid": "d639b803-3748-4883-824f-a9816fa082db",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "learn.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU",
+          "short_id": "9c6e9c8b"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - myhuo",
         "🇨🇿 捷克 (Czech) 02 - myhuo",
-        "🇨🇿 捷克 (Czech) 03 - myhuo"
+        "🇨🇿 捷克 (Czech) 03 - myhuo",
+        "🇨🇿 捷克 (Czech) 04 - myhuo"
       ]
     },
     {
@@ -56,7 +83,8 @@
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - myhuo",
         "🇨🇿 捷克 (Czech) 02 - myhuo",
-        "🇨🇿 捷克 (Czech) 03 - myhuo"
+        "🇨🇿 捷克 (Czech) 03 - myhuo",
+        "🇨🇿 捷克 (Czech) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

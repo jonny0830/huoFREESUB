@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 挪威 (Norway) 01 - myhuo
-  server: 82.40.51.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇴 挪威 (Norway) 02 - myhuo
   server: 217.79.117.20
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇴 挪威 (Norway) 02 - myhuo
+  server: 82.40.51.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇴 挪威 (Norway) 03 - myhuo
-  server: 84.75.165.25
+  server: 82.40.51.16
   port: 52014
   udp: true
   type: vless
@@ -30,7 +30,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇳🇴 挪威 (Norway) 04 - myhuo
   server: 82.40.51.15
   port: 11371
@@ -56,7 +56,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇳🇴 挪威 (Norway) 06 - myhuo
-  server: 82.40.51.16
+  server: 82.40.51.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 07 - myhuo
+  server: 84.75.165.25
   port: 52014
   udp: true
   type: vless
@@ -67,7 +78,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,6 +90,7 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 04 - myhuo
   - 🇳🇴 挪威 (Norway) 05 - myhuo
   - 🇳🇴 挪威 (Norway) 06 - myhuo
+  - 🇳🇴 挪威 (Norway) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,5 +102,6 @@ proxy-groups:
   - 🇳🇴 挪威 (Norway) 04 - myhuo
   - 🇳🇴 挪威 (Norway) 05 - myhuo
   - 🇳🇴 挪威 (Norway) 06 - myhuo
+  - 🇳🇴 挪威 (Norway) 07 - myhuo
 rules:
 - MATCH,PROXIES
