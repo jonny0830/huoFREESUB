@@ -5,20 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - myhuo
+  server: 104.18.79.242
+  port: 443
+  udp: true
+  type: vless
+  uuid: bb2a729c-6185-4170-8769-6f5b9f64d5b8
+  tls: true
+  servername: cloud-sync-3d1512-gw.maziarkish.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /11290579a72cdb4e
+    headers:
+      Host: cloud-sync-3d1512-gw.maziarkish.workers.dev
+- name: 🇬🇧 英国 (United Kingdom) 02 - myhuo
   server: 57.129.131.200
   port: 4443
   udp: true
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇬🇧 英国 (United Kingdom) 02 - myhuo
-  server: 142.202.51.22
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 03 - myhuo
-  server: 149.7.16.66
+  server: 172.99.190.209
   port: 19999
   udp: true
   type: ss
@@ -32,65 +40,111 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 05 - myhuo
-  server: 172.99.190.64
+  server: 38.114.120.100
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 06 - myhuo
-  server: 66.163.117.245
+  server: 149.7.16.85
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 07 - myhuo
+  server: 141.98.101.179
   port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 07 - myhuo
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 (United Kingdom) 08 - myhuo
+  server: 141.98.101.181
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 (United Kingdom) 09 - myhuo
+  server: 141.98.101.182
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 (United Kingdom) 10 - myhuo
+  server: 146.70.61.18
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 11 - myhuo
   server: 38.114.120.191
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 08 - myhuo
-  server: 87.82.61.27
+- name: 🇬🇧 英国 (United Kingdom) 12 - myhuo
+  server: 141.98.101.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 (United Kingdom) 13 - myhuo
+  server: 66.163.117.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇬🇧 英国 (United Kingdom) 14 - myhuo
+  server: 87.82.61.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 09 - myhuo
-  server: 158.173.134.208
-  port: 1270
+- name: 🇬🇧 英国 (United Kingdom) 15 - myhuo
+  server: 149.7.16.241
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 10 - myhuo
-  server: 87.82.61.97
-  port: 52014
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 16 - myhuo
+  server: 149.7.16.30
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 11 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 17 - myhuo
+  server: 158.173.134.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 18 - myhuo
+  server: 38.114.120.221
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 19 - myhuo
   server: 67.159.56.5
   port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: ~4HT,}bC@heiRai
-- name: 🇬🇧 英国 (United Kingdom) 12 - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 20 - myhuo
   server: 172.99.190.240
   port: 52014
   udp: true
@@ -103,15 +157,81 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇬🇧 英国 (United Kingdom) 13 - myhuo
-  server: 128.254.186.213
-  port: 13337
+- name: 🇬🇧 英国 (United Kingdom) 21 - myhuo
+  server: 38.114.120.35
+  port: 52014
   udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi#
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 14 - myhuo
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 22 - myhuo
+  server: 38.114.120.48
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 23 - myhuo
+  server: 87.82.61.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 24 - myhuo
+  server: 38.114.120.212
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 25 - myhuo
+  server: 57.128.164.21
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+- name: 🇬🇧 英国 (United Kingdom) 26 - myhuo
+  server: 212.135.82.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 27 - myhuo
   server: 38.114.120.181
   port: 52014
   udp: true
@@ -124,79 +244,103 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 15 - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 28 - myhuo
+  server: 128.254.186.80
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 29 - myhuo
+  server: 146.70.61.37
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 30 - myhuo
+  server: 195.72.166.251
+  port: 443
+  udp: true
+  type: vless
+  uuid: 64c05afc-ce81-4ba0-b697-afa04da1427e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk
+    short-id: 25349b36802f
+  servername: www.lloydsbankinggroup.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 31 - myhuo
+  server: 87.82.61.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 32 - myhuo
   server: 146.70.46.199
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 16 - myhuo
-  server: 87.82.61.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 17 - myhuo
-  server: 146.70.61.18
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 18 - myhuo
-  server: 142.202.51.42
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 19 - myhuo
-  server: 38.114.120.212
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 20 - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 33 - myhuo
   server: 146.70.46.214
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 21 - myhuo
-  server: 83.245.45.8
-  port: 1270
+- name: 🇬🇧 英国 (United Kingdom) 34 - myhuo
+  server: 57.129.130.34
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: bfbfeb23-2f8f-4ca2-9891-c1d708cffce2
   tls: true
-  servername: xmfhlpy.com
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 22 - myhuo
-  server: 98.98.142.161
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristifp=chrome
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+- name: 🇬🇧 英国 (United Kingdom) 35 - myhuo
+  server: 38.114.120.4
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 36 - myhuo
+  server: uk1.connectsuite.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  tls: true
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+- name: 🇬🇧 英国 (United Kingdom) 37 - myhuo
+  server: 98.98.207.163
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 23 - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 38 - myhuo
   server: uk01a.anyco.vip
   port: 443
   udp: true
@@ -212,67 +356,27 @@ proxies:
     path: /ccLS/fsldse_192.m3u8
     headers:
       Host: www.bing.com
-- name: 🇬🇧 英国 (United Kingdom) 24 - myhuo
-  server: 87.82.61.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 25 - myhuo
-  server: 38.114.120.221
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 26 - myhuo
-  server: 38.114.120.35
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 27 - myhuo
-  server: 146.70.61.37
+- name: 🇬🇧 英国 (United Kingdom) 39 - myhuo
+  server: 98.98.142.161
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 28 - myhuo
-  server: 57.128.164.21
-  port: 80
-  udp: true
-  type: vmess
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-- name: 🇬🇧 英国 (United Kingdom) 29 - myhuo
-  server: 38.114.120.48
-  port: 52014
+- name: 🇬🇧 英国 (United Kingdom) 40 - myhuo
+  server: 08027.sdwan.digitaldashcloud.com
+  port: 5457
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
+    short-id: 9da3779ceafd
+  servername: api.adidas.com
   client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 30 - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 41 - myhuo
   server: 87.82.61.69
   port: 11371
   udp: true
@@ -283,14 +387,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 31 - myhuo
-  server: 98.98.207.163
-  port: 8080
+- name: 🇬🇧 英国 (United Kingdom) 42 - myhuo
+  server: 57.129.132.223
+  port: 80
+  udp: true
+  type: vless
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇬🇧 英国 (United Kingdom) 43 - myhuo
+  server: 87.82.61.27
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 32 - myhuo
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 44 - myhuo
+  server: 142.202.51.42
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 45 - myhuo
   server: 188.114.98.0
   port: 443
   udp: true
@@ -305,20 +429,34 @@ proxies:
     path: /ws
     headers:
       Host: ws.holograms.media
-- name: 🇬🇧 英国 (United Kingdom) 33 - myhuo
-  server: 08027.sdwan.digitaldashcloud.com
-  port: 5457
+- name: 🇬🇧 英国 (United Kingdom) 46 - myhuo
+  server: 172.99.190.111
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 47 - myhuo
+  server: 87.82.61.97
+  port: 52014
   udp: true
   type: vless
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 8Ct9wBZLha-ePZMWbSau9ViKgbwlCgEsbGMjNnoVDzw
-    short-id: 9da3779ceafd
-  servername: api.adidas.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 34 - myhuo
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇬🇧 英国 (United Kingdom) 48 - myhuo
+  server: 172.99.190.13
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 49 - myhuo
   server: 149.7.16.228
   port: 1270
   udp: true
@@ -329,8 +467,22 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 35 - myhuo
-  server: uk1.connectsuite.org
+- name: 🇬🇧 英国 (United Kingdom) 50 - myhuo
+  server: 142.202.51.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 51 - myhuo
+  server: 149.7.16.66
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 52 - myhuo
+  server: 194.147.173.117
   port: 443
   udp: true
   type: vless
@@ -338,23 +490,16 @@ proxies:
   tls: true
   servername: uk1.connectsuite.org
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-- name: 🇬🇧 英国 (United Kingdom) 36 - myhuo
-  server: 57.129.132.223
-  port: 80
+- name: 🇬🇧 英国 (United Kingdom) 53 - myhuo
+  server: 172.99.190.149
+  port: 19999
   udp: true
-  type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -396,6 +541,23 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 34 - myhuo
   - 🇬🇧 英国 (United Kingdom) 35 - myhuo
   - 🇬🇧 英国 (United Kingdom) 36 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 37 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 38 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 39 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 40 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 41 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 42 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 43 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 44 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 45 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 46 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 47 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 48 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 49 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 50 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 51 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 52 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 53 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -437,5 +599,22 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 34 - myhuo
   - 🇬🇧 英国 (United Kingdom) 35 - myhuo
   - 🇬🇧 英国 (United Kingdom) 36 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 37 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 38 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 39 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 40 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 41 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 42 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 43 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 44 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 45 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 46 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 47 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 48 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 49 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 50 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 51 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 52 - myhuo
+  - 🇬🇧 英国 (United Kingdom) 53 - myhuo
 rules:
 - MATCH,PROXIES

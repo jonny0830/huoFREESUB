@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - myhuo",
+      "server": "43.154.98.199",
+      "server_port": 18888,
+      "method": "chacha20-ietf-poly1305",
+      "password": "4b6bc6ca5a8dc860"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - myhuo",
       "server": "151.247.44.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,15 +21,36 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - myhuo",
-      "server": "hk.juzivpn.icu",
-      "server_port": 2096,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eb6cd4bc-8636-4326-bb56-00bbc1320de5"
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - myhuo",
+      "server": "187.54.52.254",
+      "server_port": 30115,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI="
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - myhuo",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - myhuo",
+      "server": "87.83.105.68",
+      "server_port": 443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6xlfoa6iSWENBzvPi1Ia6ye4aPlY0PerAcdYT46GBTM",
+          "short_id": "25a7c4da"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - myhuo",
       "server": "210.0.244.253",
       "server_port": 443,
       "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
@@ -41,8 +70,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - myhuo",
-      "server": "151.247.44.16",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - myhuo",
+      "server": "151.247.44.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -51,7 +80,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -62,28 +91,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - myhuo",
-      "server": "8.217.1.203",
-      "server_port": 8443,
-      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - myhuo",
+      "server": "151.247.44.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
-          "short_id": "0bf55f64"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - myhuo",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - myhuo",
       "server": "151.247.44.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -95,79 +124,20 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - myhuo",
-      "server": "151.247.44.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - myhuo",
-      "server": "151.247.44.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - myhuo",
-      "server": "151.247.44.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - myhuo",
-      "server": "202.146.222.89",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - myhuo",
+      "server": "202.146.222.54",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - myhuo",
-      "server": "peaceful-lamprey.otter826.click",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
+        "server_name": "vpn-hk-004.fastervpn.world",
         "insecure": true
       }
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - myhuo",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - myhuo",
       "server": "87.83.171.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -179,12 +149,121 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - myhuo",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - myhuo",
+      "server": "151.247.44.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 13 - myhuo",
-      "server": "43.154.98.199",
-      "server_port": 18888,
-      "method": "chacha20-ietf-poly1305",
-      "password": "4b6bc6ca5a8dc860"
+      "server": "151.247.44.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 14 - myhuo",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 15 - myhuo",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https://t.me/wangcai2ð",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 16 - myhuo",
+      "server": "156.245.232.239",
+      "server_port": 35043,
+      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "156.245.232.239"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 17 - myhuo",
+      "server": "152.32.254.68",
+      "server_port": 5010,
+      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "tls": {
+        "enabled": true,
+        "server_name": "152.32.254.68",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 18 - myhuo",
+      "server": "172.66.44.42",
+      "server_port": 443,
+      "uuid": "d394eddd-cbc3-4576-8f75-b40bde92d08e",
+      "tls": {
+        "enabled": true,
+        "server_name": "guduz-tmvr.fggf2026.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/DEVCOP/b40bde92d08e/loc-0?ed=2048",
+        "headers": {
+          "Host": "guduz-tmvr.fggf2026.workers.dev"
+        }
+      }
     },
     {
       "type": "selector",
@@ -203,7 +282,12 @@
         "🇭🇰 中国香港 (Hong Kong) 10 - myhuo",
         "🇭🇰 中国香港 (Hong Kong) 11 - myhuo",
         "🇭🇰 中国香港 (Hong Kong) 12 - myhuo",
-        "🇭🇰 中国香港 (Hong Kong) 13 - myhuo"
+        "🇭🇰 中国香港 (Hong Kong) 13 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 14 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 15 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 16 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 17 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 18 - myhuo"
       ]
     },
     {
@@ -222,7 +306,12 @@
         "🇭🇰 中国香港 (Hong Kong) 10 - myhuo",
         "🇭🇰 中国香港 (Hong Kong) 11 - myhuo",
         "🇭🇰 中国香港 (Hong Kong) 12 - myhuo",
-        "🇭🇰 中国香港 (Hong Kong) 13 - myhuo"
+        "🇭🇰 中国香港 (Hong Kong) 13 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 14 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 15 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 16 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 17 - myhuo",
+        "🇭🇰 中国香港 (Hong Kong) 18 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

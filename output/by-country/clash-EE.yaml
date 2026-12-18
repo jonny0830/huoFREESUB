@@ -12,30 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
-  server: 158.173.197.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
-  server: 158.173.197.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -48,34 +24,65 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
+  server: 158.173.197.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
+  server: 158.173.197.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
-  server: 2.27.243.120
+  server: 158.173.197.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  server: ee22.tcpdoor.net
   port: 443
   udp: true
   type: vless
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
   tls: true
-  servername: germanyhetz.onlineblog.ir
+  servername: ee22.tcpdoor.net
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
+  server: 104.16.80.73
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
-      Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
-  server: 652fcat.de1.safetunn.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ
-    short-id: f554254b25bde41e
-  servername: 652fcat.de1.safetunn.shop
-  client-fingerprint: firefox
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,6 +94,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -98,5 +106,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
 rules:
 - MATCH,PROXIES

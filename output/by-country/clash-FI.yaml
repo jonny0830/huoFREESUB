@@ -12,12 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - myhuo
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
   server: 65.109.182.74
   port: 8585
   udp: true
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
   server: 45.15.165.61
   port: 443
   udp: true
@@ -30,7 +37,7 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -43,7 +50,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
   server: 107.149.35.15
   port: 11371
   udp: true
@@ -54,8 +61,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
-  server: 82.24.145.172
+- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+  server: 95.216.27.15
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
+  server: 196.196.208.15
   port: 443
   udp: true
   type: vless
@@ -67,19 +84,7 @@ proxies:
     short-id: e4df9a46ae4246b7
   servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
-  server: 109.66.98.77
-  port: 443
-  udp: true
-  type: vless
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  tls: true
-  reality-opts:
-    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
-    short-id: af4f3fb56565d3cd
-  servername: c53d64t.fi17.mirabelt.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -91,7 +96,49 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 10 - myhuo
+  server: 109.66.98.77
+  port: 443
+  udp: true
+  type: vless
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
+  tls: true
+  reality-opts:
+    public-key: LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY
+    short-id: af4f3fb56565d3cd
+  servername: c53d64t.fi17.mirabelt.icu
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 11 - myhuo
+  server: 77.232.140.7
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 12 - myhuo
+  server: trx.tools
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  tls: true
+  servername: trx.tools
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/v2/partner-ddg/
+    headers:
+      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +152,10 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - myhuo
   - 🇫🇮 芬兰 (Finland) 07 - myhuo
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
+  - 🇫🇮 芬兰 (Finland) 09 - myhuo
+  - 🇫🇮 芬兰 (Finland) 10 - myhuo
+  - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,5 +169,9 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 06 - myhuo
   - 🇫🇮 芬兰 (Finland) 07 - myhuo
   - 🇫🇮 芬兰 (Finland) 08 - myhuo
+  - 🇫🇮 芬兰 (Finland) 09 - myhuo
+  - 🇫🇮 芬兰 (Finland) 10 - myhuo
+  - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
 rules:
 - MATCH,PROXIES
