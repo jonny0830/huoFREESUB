@@ -5,29 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - myhuo
-  server: 104.26.12.31
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 02 - myhuo
-  server: 104.26.12.31
-  port: 8080
-  udp: true
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - myhuo
-  server: 172.64.229.21
+  server: 104.21.80.180
   port: 443
   udp: true
   type: vmess
@@ -42,17 +20,52 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - myhuo
-  server: 172.67.187.145
-  port: 80
+- name: 🌐 其他地区 (Other) 02 - myhuo
+  server: cf.090227.xyz
+  port: 443
   udp: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - myhuo
+  server: cf.090227.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 290cc691-3ac6-4387-98a1-25c8eb8ca2ea
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: sgal.dagrate.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sgal.dagrate.eu.org
+- name: 🌐 其他地区 (Other) 04 - myhuo
+  server: cf.090227.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 proxy-groups:

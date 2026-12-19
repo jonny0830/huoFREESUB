@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - myhuo
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - myhuo
   server: 87.82.206.16
   port: 52014
@@ -29,6 +25,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - myhuo
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   server: 87.82.206.8
   port: 1270
   udp: true
@@ -39,29 +46,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
-  server: 87.82.206.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
-  server: 87.82.206.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   server: 87.82.206.7
   port: 52014
   udp: true
@@ -73,44 +58,26 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: ''
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
+  server: 87.82.206.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
   server: 185.135.86.175
-  port: 9034
+  port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
+  password: HAVAdE3nXhqA5nHp
 - name: 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  server: 185.135.86.175
-  port: 9036
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  server: 104.165.205.42
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
-  skip-cert-verify: true
-- name: 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
   server: 45.38.143.210
   port: 30584
   udp: true
@@ -121,7 +88,7 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
     short-id: 67ece882d65d0f1a
   servername: m.vk.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -135,10 +102,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -152,9 +115,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
 rules:
 - MATCH,PROXIES

@@ -12,30 +12,17 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  server: 1.165.9.27
-  port: 443
-  udp: true
-  type: trojan
-  password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
-  sni: zephyr-tw2.bpca2026.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

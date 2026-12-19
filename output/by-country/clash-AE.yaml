@@ -19,19 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
-  server: 151.245.213.121
-  port: 443
-  udp: true
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
   server: 151.245.74.121
   port: 443
   udp: true
@@ -43,7 +30,20 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   servername: anytype.io
-  client-fingerprint: chrome
+  client-fingerprint: ''
+- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
+  server: 31.59.169.9
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
+    short-id: 7f3a9c1e5b8d2460
+  servername: de1.seliora.ru
+  client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
   server: 18.66.102.11
   port: 443
@@ -60,7 +60,7 @@ proxies:
     headers:
       Host: d1qgbph83a8fw2.cloudfront.net
 - name: 🇦🇪 阿联酋 (UAE) 06 - myhuo
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
@@ -68,8 +68,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select

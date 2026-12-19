@@ -42,6 +42,19 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇨🇿 捷克 (Czech) 05 - myhuo
+  server: 95.182.87.188
+  port: 8443
+  udp: true
+  type: vless
+  uuid: d639b803-3748-4883-824f-a9816fa082db
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU
+    short-id: 9c6e9c8b
+  servername: learn.microsoft.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +64,7 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - myhuo
   - 🇨🇿 捷克 (Czech) 03 - myhuo
   - 🇨🇿 捷克 (Czech) 04 - myhuo
+  - 🇨🇿 捷克 (Czech) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +74,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - myhuo
   - 🇨🇿 捷克 (Czech) 03 - myhuo
   - 🇨🇿 捷克 (Czech) 04 - myhuo
+  - 🇨🇿 捷克 (Czech) 05 - myhuo
 rules:
 - MATCH,PROXIES

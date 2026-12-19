@@ -34,19 +34,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
-  server: 151.245.149.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -68,7 +55,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - myhuo
   - 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
   - 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
-  - 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +64,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - myhuo
   - 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
   - 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
-  - 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
 rules:
 - MATCH,PROXIES
