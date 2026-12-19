@@ -12,24 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇷 巴西 (Brazil) 02 - myhuo
-  server: 103.14.27.185
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇷 巴西 (Brazil) 03 - myhuo
-  server: 103.88.232.55
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇷 巴西 (Brazil) 04 - myhuo
   server: 151.245.115.7
   port: 52014
   udp: true
@@ -42,6 +24,57 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇧🇷 巴西 (Brazil) 03 - myhuo
+  server: 201.7.22.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 46fe6605-7b52-401a-a6a3-5c7de1a128de
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl-35.cdcult.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇧🇷 巴西 (Brazil) 04 - myhuo
+  server: 103.14.27.207
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 05 - myhuo
+  server: 103.88.232.55
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 06 - myhuo
+  server: 103.14.27.111
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 07 - myhuo
+  server: 103.14.27.185
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,6 +84,9 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 02 - myhuo
   - 🇧🇷 巴西 (Brazil) 03 - myhuo
   - 🇧🇷 巴西 (Brazil) 04 - myhuo
+  - 🇧🇷 巴西 (Brazil) 05 - myhuo
+  - 🇧🇷 巴西 (Brazil) 06 - myhuo
+  - 🇧🇷 巴西 (Brazil) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,5 +96,8 @@ proxy-groups:
   - 🇧🇷 巴西 (Brazil) 02 - myhuo
   - 🇧🇷 巴西 (Brazil) 03 - myhuo
   - 🇧🇷 巴西 (Brazil) 04 - myhuo
+  - 🇧🇷 巴西 (Brazil) 05 - myhuo
+  - 🇧🇷 巴西 (Brazil) 06 - myhuo
+  - 🇧🇷 巴西 (Brazil) 07 - myhuo
 rules:
 - MATCH,PROXIES

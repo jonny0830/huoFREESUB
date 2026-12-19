@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
   server: 178.130.46.77
   port: 443
@@ -25,21 +25,6 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 82.24.145.129
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  reality-opts:
-    public-key: Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY
-    short-id: 88c86fe6c5ac2b31
-  servername: ffde8dg.es21.yarrowly.pics
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f281e9617e16
-- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   server: 159.194.229.179
   port: 443
   udp: true
@@ -49,40 +34,9 @@ proxies:
   tls: true
   reality-opts:
     public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 07 - myhuo
+- name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   server: smallyak.com
   port: 2053
   udp: true
@@ -94,7 +48,9 @@ proxies:
   network: ws
   ws-opts:
     path: /api/v2/events
-- name: 🇷🇺 俄罗斯 (Russia) 08 - myhuo
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 05 - myhuo
   server: 185.86.145.118
   port: 2053
   udp: true
@@ -108,6 +64,21 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 06 - myhuo
+  server: cdn.dobrotogether.fun
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.dobrotogether.fun
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,8 +90,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -132,7 +101,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 05 - myhuo
   - 🇷🇺 俄罗斯 (Russia) 06 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 07 - myhuo
-  - 🇷🇺 俄罗斯 (Russia) 08 - myhuo
 rules:
 - MATCH,PROXIES

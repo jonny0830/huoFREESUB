@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇹🇯 TJ 01 - myhuo",
-      "server": "186.241.190.7",
+      "server": "186.241.190.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇯 TJ 02 - myhuo",
-      "server": "186.241.190.16",
+      "server": "186.241.190.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -48,8 +48,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇯 TJ 03 - myhuo",
-      "server": "186.241.190.8",
-      "server_port": 1270,
+      "server": "186.241.190.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -61,7 +61,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇯 TJ 04 - myhuo",
-      "server": "186.241.190.17",
+      "server": "186.241.190.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -85,6 +85,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 06 - myhuo",
+      "server": "186.241.190.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -93,7 +106,8 @@
         "🇹🇯 TJ 02 - myhuo",
         "🇹🇯 TJ 03 - myhuo",
         "🇹🇯 TJ 04 - myhuo",
-        "🇹🇯 TJ 05 - myhuo"
+        "🇹🇯 TJ 05 - myhuo",
+        "🇹🇯 TJ 06 - myhuo"
       ]
     },
     {
@@ -104,7 +118,8 @@
         "🇹🇯 TJ 02 - myhuo",
         "🇹🇯 TJ 03 - myhuo",
         "🇹🇯 TJ 04 - myhuo",
-        "🇹🇯 TJ 05 - myhuo"
+        "🇹🇯 TJ 05 - myhuo",
+        "🇹🇯 TJ 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

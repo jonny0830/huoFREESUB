@@ -4,15 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo",
-      "server": "pqhinet.lajichang.xyz",
-      "server_port": 2053,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 01 (移动家宽) - myhuo",
+      "server": "mybb.com",
+      "server_port": 443,
+      "uuid": "aebe5a70-0ca3-46ce-8208-8b5bab1346ce",
       "tls": {
         "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
+        "server_name": "rAyAn-007.nAsTaRaN.DpDnS.OrG",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560",
+        "headers": {
+          "Host": "rAyAn-007.nAsTaRaN.DpDnS.OrG"
+        }
       }
     },
     {
@@ -26,6 +37,18 @@
     {
       "type": "trojan",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
+      "server": "pqhinet.lajichang.xyz",
+      "server_port": 2053,
+      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -37,7 +60,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo",
+      "tag": "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -47,7 +70,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -61,20 +84,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo",
+        "🇺🇸 美国 (United States) 01 (移动家宽) - myhuo",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
-        "🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo",
+        "🇺🇸 美国 (United States) 01 (移动家宽) - myhuo",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
-        "🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
