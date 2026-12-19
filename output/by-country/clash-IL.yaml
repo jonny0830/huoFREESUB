@@ -25,14 +25,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱 以色列 (Israel) 03 - myhuo
-  server: 169.150.248.97
+  server: 79.176.255.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇱 以色列 (Israel) 04 - myhuo
-  server: 79.176.255.18
+  server: 169.150.248.97
   port: 19999
   udp: true
   type: ss
@@ -62,6 +62,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇱 以色列 (Israel) 07 - myhuo
+  server: 129.159.156.109
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +81,7 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 04 - myhuo
   - 🇮🇱 以色列 (Israel) 05 - myhuo
   - 🇮🇱 以色列 (Israel) 06 - myhuo
+  - 🇮🇱 以色列 (Israel) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +93,6 @@ proxy-groups:
   - 🇮🇱 以色列 (Israel) 04 - myhuo
   - 🇮🇱 以色列 (Israel) 05 - myhuo
   - 🇮🇱 以色列 (Israel) 06 - myhuo
+  - 🇮🇱 以色列 (Israel) 07 - myhuo
 rules:
 - MATCH,PROXIES

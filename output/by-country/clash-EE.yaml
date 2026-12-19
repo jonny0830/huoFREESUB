@@ -12,13 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo
-  server: 5.253.176.70
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
   server: 158.173.197.7
   port: 52014
   udp: true
@@ -30,9 +23,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
-  server: 158.173.197.6
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo
+  server: 158.173.197.15
   port: 11371
   udp: true
   type: vmess
@@ -42,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   server: 158.173.197.16
   port: 52014
   udp: true
@@ -55,8 +48,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
-  server: 158.173.197.15
+- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
+  server: 158.173.197.6
   port: 11371
   udp: true
   type: vmess
@@ -66,6 +59,24 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  server: 196.198.111.197
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo
+  - 🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo
 rules:
 - MATCH,PROXIES
