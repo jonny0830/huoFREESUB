@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 01 - myhuo",
-      "server": "141.164.37.134",
+      "server": "158.247.233.85",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 02 - myhuo",
-      "server": "158.247.233.85",
+      "server": "141.164.37.134",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,6 +30,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 04 - myhuo",
+      "server": "49.254.204.134",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 05 - myhuo",
       "server": "49.254.204.133",
       "server_port": 1774,
       "method": "aes-256-cfb",
@@ -37,40 +45,21 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 05 - myhuo",
-      "server": "158.247.233.85",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇰🇷 韩国 (South Korea) 06 - myhuo",
-      "server": "132.226.226.189",
-      "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
-      "tls": {
-        "enabled": true,
-        "server_name": "132.226.226.189%2ckr%2ckr",
-        "insecure": true
-      }
+      "server": "129.154.61.196",
+      "server_port": 800,
+      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+      "security": "auto"
     },
     {
       "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 07 - myhuo",
-      "server": "141.164.54.56",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "161.118.136.62",
+      "server_port": 23620,
+      "uuid": "6843fee4-fb63-4e90-bda9-039e68aa0c43",
       "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+      "transport": {
+        "type": "ws"
       }
     },
     {
@@ -89,6 +78,19 @@
     {
       "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 09 - myhuo",
+      "server": "158.247.233.85",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 10 - myhuo",
       "server": "141.164.34.105",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -101,26 +103,15 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 10 - myhuo",
-      "server": "158.247.225.206",
-      "server_port": 1270,
+      "tag": "🇰🇷 韩国 (South Korea) 11 - myhuo",
+      "server": "141.164.54.56",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 11 - myhuo",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/"
       }
     },
     {
@@ -135,7 +126,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -145,8 +136,44 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇰🇷 韩国 (South Korea) 13 - myhuo",
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 14 - myhuo",
+      "server": "158.247.225.206",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 15 - myhuo",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 16 - myhuo",
       "server": "141.164.34.105",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -156,7 +183,7 @@
         "server_name": "adfstat.yandex.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -167,27 +194,19 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 14 - myhuo",
-      "server": "161.118.136.62",
-      "server_port": 23620,
-      "uuid": "6843fee4-fb63-4e90-bda9-039e68aa0c43",
+      "tag": "🇰🇷 韩国 (South Korea) 17 - myhuo",
+      "server": "132.145.80.230",
+      "server_port": 80,
+      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/"
+        "path": "/cctv13.m3u8"
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 15 - myhuo",
-      "server": "129.154.61.196",
-      "server_port": 800,
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
-      "security": "auto"
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 16 - myhuo",
+      "tag": "🇰🇷 韩国 (South Korea) 18 - myhuo",
       "server": "8.220.198.29",
       "server_port": 443,
       "uuid": "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7",
@@ -203,6 +222,27 @@
           "enabled": true,
           "public_key": "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4",
           "short_id": "ad9e6079"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 19 - myhuo",
+      "server": "47.80.19.173",
+      "server_port": 2053,
+      "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms",
+          "short_id": "3c4041d3"
         }
       }
     },
@@ -226,7 +266,10 @@
         "🇰🇷 韩国 (South Korea) 13 - myhuo",
         "🇰🇷 韩国 (South Korea) 14 - myhuo",
         "🇰🇷 韩国 (South Korea) 15 - myhuo",
-        "🇰🇷 韩国 (South Korea) 16 - myhuo"
+        "🇰🇷 韩国 (South Korea) 16 - myhuo",
+        "🇰🇷 韩国 (South Korea) 17 - myhuo",
+        "🇰🇷 韩国 (South Korea) 18 - myhuo",
+        "🇰🇷 韩国 (South Korea) 19 - myhuo"
       ]
     },
     {
@@ -248,7 +291,10 @@
         "🇰🇷 韩国 (South Korea) 13 - myhuo",
         "🇰🇷 韩国 (South Korea) 14 - myhuo",
         "🇰🇷 韩国 (South Korea) 15 - myhuo",
-        "🇰🇷 韩国 (South Korea) 16 - myhuo"
+        "🇰🇷 韩国 (South Korea) 16 - myhuo",
+        "🇰🇷 韩国 (South Korea) 17 - myhuo",
+        "🇰🇷 韩国 (South Korea) 18 - myhuo",
+        "🇰🇷 韩国 (South Korea) 19 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

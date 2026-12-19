@@ -6,34 +6,63 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - myhuo",
-      "server": "lay-prairie-corporation-lines.trycloudflare.com",
-      "server_port": 443,
-      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
-      "tls": {
-        "enabled": true,
-        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "server": "104.26.12.31",
+      "server_port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
       "transport": {
         "type": "ws",
-        "path": "/AXiiovrXQp"
+        "path": "/",
+        "headers": {
+          "Host": "free.nadun.store"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - myhuo",
-      "server": "172.64.229.129",
-      "server_port": 2052,
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "server": "104.26.12.31",
+      "server_port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
       "transport": {
         "type": "ws",
-        "path": "/rain1226",
+        "path": "/",
         "headers": {
-          "Host": "eu02.123450908.xyz"
+          "Host": "free.nadun.store"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 03 - myhuo",
+      "server": "172.64.229.21",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 04 - myhuo",
+      "server": "172.67.187.145",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -43,7 +72,9 @@
       "outbounds": [
         "auto",
         "🌐 其他地区 (Other) 01 - myhuo",
-        "🌐 其他地区 (Other) 02 - myhuo"
+        "🌐 其他地区 (Other) 02 - myhuo",
+        "🌐 其他地区 (Other) 03 - myhuo",
+        "🌐 其他地区 (Other) 04 - myhuo"
       ]
     },
     {
@@ -51,7 +82,9 @@
       "tag": "auto",
       "outbounds": [
         "🌐 其他地区 (Other) 01 - myhuo",
-        "🌐 其他地区 (Other) 02 - myhuo"
+        "🌐 其他地区 (Other) 02 - myhuo",
+        "🌐 其他地区 (Other) 03 - myhuo",
+        "🌐 其他地区 (Other) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
