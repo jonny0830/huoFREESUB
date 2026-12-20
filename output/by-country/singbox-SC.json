@@ -15,7 +15,11 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ]
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
       },
       "transport": {
         "type": "grpc"
@@ -33,7 +37,7 @@
         "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -45,7 +49,7 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - myhuo",
-      "server": "da1c91t.es2.hopnode.icu",
+      "server": "109.66.98.32",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "flow": "xtls-rprx-vision",

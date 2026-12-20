@@ -30,7 +30,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
     },
     {
       "type": "vless",
@@ -69,13 +69,39 @@
         "reality": {
           "enabled": true,
           "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-          "short_id": "00000000"
+          "short_id": ""
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
+      "server": "cdn.dobrotogether.fun",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
       "server": "185.86.145.118",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
@@ -97,43 +123,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-      "server": "smallyak.com",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "smallyak.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-      "server": "cdn.dobrotogether.fun",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
+        "server_name": "xinnusvpn.duckdns.org",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/session-ws",
+        "path": "/wsnl",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "xinnusvpn.duckdns.org"
         }
       }
     },
