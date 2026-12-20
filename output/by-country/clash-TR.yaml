@@ -5,20 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  server: 168.222.66.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 168.222.66.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
+- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 168.222.66.15
   port: 11371
   udp: true
@@ -29,7 +22,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
+  server: 38.17.64.196
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: random
 - name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
+  server: 168.222.66.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷 土耳其 (Turkey) 06 - myhuo
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -41,27 +61,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
-  server: 79.182.72.146
-  port: 443
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 07 - myhuo
+  server: 168.222.66.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 06 - myhuo
-  server: trtn.fusetea.ir
-  port: 4050
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +84,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
   - 🇹🇷 土耳其 (Turkey) 06 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +96,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
   - 🇹🇷 土耳其 (Turkey) 06 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 07 - myhuo
 rules:
 - MATCH,PROXIES

@@ -5,47 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - myhuo
-  server: 188.114.96.3
+  server: nl2-cf.manicoder.ir
   port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: nl2-cf.manicoder.ir
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
+  client-fingerprint: chrome
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /qqBV1VN6xIWqXkG0XXU4h
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - myhuo
-  server: 188.114.99.137
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: nl2-cf.manicoder.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - myhuo
-  - 🌐 其他地区 (Other) 02 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - myhuo
-  - 🌐 其他地区 (Other) 02 - myhuo
 rules:
 - MATCH,PROXIES
