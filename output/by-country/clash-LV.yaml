@@ -25,28 +25,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - myhuo
-  server: 87.82.206.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
-  server: 87.82.206.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   server: 87.82.206.7
   port: 52014
   udp: true
@@ -58,8 +36,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
+  client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   server: 87.82.206.6
   port: 11371
   udp: true
@@ -70,25 +48,46 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
+  server: 87.82.206.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
+  server: 87.82.206.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
   server: 185.135.86.175
   port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: HAVAdE3nXhqA5nHp
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  server: 45.38.143.210
-  port: 30584
-  udp: true
-  type: vless
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  tls: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-    short-id: 67ece882d65d0f1a
-  servername: m.vk.com
-  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select

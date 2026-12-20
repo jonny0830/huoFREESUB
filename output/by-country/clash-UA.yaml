@@ -37,8 +37,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
+  server: 178.94.237.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - myhuo
   server: 87.76.154.28
   port: 57231
   udp: true
@@ -54,6 +67,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +78,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 06 - myhuo
 rules:
 - MATCH,PROXIES

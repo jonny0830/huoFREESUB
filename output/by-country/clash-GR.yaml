@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - myhuo
-  server: 82.47.179.24
-  port: 11371
+  server: 85.90.197.220
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇬🇷 希腊 (Greece) 02 - myhuo
-  server: 82.47.179.16
+  server: 82.47.179.25
   port: 52014
   udp: true
   type: vless
@@ -29,7 +31,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇬🇷 希腊 (Greece) 03 - myhuo
-  server: 82.47.179.25
+  server: 82.47.179.16
   port: 52014
   udp: true
   type: vless
@@ -52,7 +54,7 @@ proxies:
     public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
     short-id: 11fabcaec9235f38
   servername: make-academy.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
