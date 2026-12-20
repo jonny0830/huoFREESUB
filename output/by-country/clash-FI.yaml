@@ -5,31 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - myhuo
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
   server: 107.149.35.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 107.149.35.15
-  port: 11371
+- name: 🇫🇮 芬兰 (Finland) 02 - myhuo
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -41,8 +30,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
   server: 107.149.35.6
   port: 11371
   udp: true
@@ -53,7 +42,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 05 - myhuo
   server: 95.216.27.15
   port: 8444
   udp: true
@@ -63,7 +52,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -76,6 +65,17 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

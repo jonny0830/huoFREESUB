@@ -13,25 +13,25 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - myhuo
   server: 213.183.63.60
+  port: 9049
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: PRBf4BS2HvJqtWxY
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - myhuo
+  server: 82.22.99.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - myhuo
+  server: 213.183.63.60
   port: 9066
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 2KUaE2a8NWTvuCZ3
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 - myhuo
-  server: 213.183.63.60
-  port: 9061
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 - myhuo
-  server: 213.183.63.60
-  port: 9028
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9eeJ2fwnZA5Fxgz8
 - name: 🇧🇬 保加利亚 (Bulgaria) 05 - myhuo
   server: 213.183.63.60
   port: 9085
@@ -41,40 +41,51 @@ proxies:
   password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 06 - myhuo
   server: 213.183.63.60
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇧🇬 保加利亚 (Bulgaria) 07 - myhuo
-  server: 213.183.63.60
-  port: 9049
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: PRBf4BS2HvJqtWxY
-- name: 🇧🇬 保加利亚 (Bulgaria) 08 - myhuo
-  server: 213.183.63.60
   port: 9064
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: cp8pRSUAyLhTfVWH
-- name: 🇧🇬 保加利亚 (Bulgaria) 09 - myhuo
-  server: 82.22.99.18
-  port: 19999
+- name: 🇧🇬 保加利亚 (Bulgaria) 07 - myhuo
+  server: 213.183.63.60
+  port: 9061
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇧🇬 保加利亚 (Bulgaria) 10 - myhuo
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇧🇬 保加利亚 (Bulgaria) 08 - myhuo
   server: 213.183.63.60
   port: 9029
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: dU3DSNS8wYPXzEKw
+- name: 🇧🇬 保加利亚 (Bulgaria) 09 - myhuo
+  server: 213.183.63.60
+  port: 9030
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇧🇬 保加利亚 (Bulgaria) 10 - myhuo
+  server: 213.183.63.60
+  port: 9028
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 9eeJ2fwnZA5Fxgz8
 - name: 🇧🇬 保加利亚 (Bulgaria) 11 - myhuo
+  server: 82.22.99.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 12 - myhuo
   server: 82.22.99.7
   port: 52014
   udp: true
@@ -87,28 +98,43 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 12 - myhuo
-  server: 82.22.99.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇧🇬 保加利亚 (Bulgaria) 13 - myhuo
-  server: 82.22.99.15
-  port: 11371
+  server: 195.123.226.21
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 14 - myhuo
+  server: p1real4.greewebservices.ir
+  port: 1260
+  udp: true
+  type: vless
+  uuid: 47cac3ca-595a-4175-b77c-494e7b65fb37
+  tls: true
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: 9b60d3
+  servername: play.googleapis.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 15 - myhuo
+  server: p1real5.greewebservices.ir
+  port: 1270
+  udp: true
+  type: vless
+  uuid: 47cac3ca-595a-4175-b77c-494e7b65fb37
+  tls: true
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: 9b60d3
+  servername: play.googleapis.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,6 +153,8 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 11 - myhuo
   - 🇧🇬 保加利亚 (Bulgaria) 12 - myhuo
   - 🇧🇬 保加利亚 (Bulgaria) 13 - myhuo
+  - 🇧🇬 保加利亚 (Bulgaria) 14 - myhuo
+  - 🇧🇬 保加利亚 (Bulgaria) 15 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -145,5 +173,7 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 11 - myhuo
   - 🇧🇬 保加利亚 (Bulgaria) 12 - myhuo
   - 🇧🇬 保加利亚 (Bulgaria) 13 - myhuo
+  - 🇧🇬 保加利亚 (Bulgaria) 14 - myhuo
+  - 🇧🇬 保加利亚 (Bulgaria) 15 - myhuo
 rules:
 - MATCH,PROXIES

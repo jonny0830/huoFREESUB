@@ -4,14 +4,19 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
-  server: dog-tw.kunlun01dns.com
-  port: 21037
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
+  server: 87.82.61.106
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
@@ -27,49 +32,21 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  server: zhilegelian2.bpca2026.top
-  port: 443
-  udp: true
-  type: trojan
-  password: 426c7116-e852-419a-96da-2a431e965134
-  sni: zhilegelian2.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-- name: 🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo
-  server: 87.82.61.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - myhuo
 rules:
 - MATCH,PROXIES
