@@ -4,83 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-      "server": "172.66.47.45",
-      "server_port": 2083,
-      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
-      "tls": {
-        "enabled": true,
-        "server_name": "wk1.f1w.de5.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "wk1.f1w.de5.net"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
+      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽) - myhuo",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo",
-      "server": "f01.fzvip1.com",
-      "server_port": 27120,
-      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "f01.fzvip1.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo",
-      "server": "f01.fzvip1.com",
-      "server_port": 27190,
-      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "f01.fzvip1.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo",
+      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - myhuo",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -90,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -100,30 +33,43 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo",
-        "🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo",
-        "🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo",
-        "🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo"
+        "🇻🇳 越南 (Vietnam) 01 (家宽) - myhuo",
+        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - myhuo",
-        "🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo",
-        "🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo",
-        "🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo",
-        "🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo"
+        "🇻🇳 越南 (Vietnam) 01 (家宽) - myhuo",
+        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
