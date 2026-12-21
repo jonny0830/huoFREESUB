@@ -4,7 +4,60 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
+- name: 🇺🇸 美国 (United States) 01 (家宽) - myhuo
+  server: 172.66.47.45
+  port: 2083
+  udp: true
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  servername: wk1.f1w.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wk1.f1w.de5.net
+- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  type: trojan
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  sni: f01.fzvip1.com
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+- name: 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  type: trojan
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  sni: f01.fzvip1.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -16,37 +69,30 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+  - 🇺🇸 美国 (United States) 01 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - myhuo
+  - 🇰🇷 韩国 (South Korea) 06 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 07 (家宽) R64 - myhuo
 rules:
 - MATCH,PROXIES
