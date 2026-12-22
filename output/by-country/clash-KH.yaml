@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 柬埔寨 (Cambodia) 01 - myhuo
-  server: 164.37.216.9
+  server: 164.37.216.18
   port: 19999
   udp: true
   type: ss
@@ -24,6 +24,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇰🇭 柬埔寨 (Cambodia) 03 - myhuo
+  server: 164.37.216.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇰🇭 柬埔寨 (Cambodia) 01 - myhuo
   - 🇰🇭 柬埔寨 (Cambodia) 02 - myhuo
+  - 🇰🇭 柬埔寨 (Cambodia) 03 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇰🇭 柬埔寨 (Cambodia) 01 - myhuo
   - 🇰🇭 柬埔寨 (Cambodia) 02 - myhuo
+  - 🇰🇭 柬埔寨 (Cambodia) 03 - myhuo
 rules:
 - MATCH,PROXIES
