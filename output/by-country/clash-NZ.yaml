@@ -16,42 +16,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇿 新西兰 (New Zealand) 02 - myhuo
-  server: 151.241.36.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 03 - myhuo
   server: 151.241.36.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇿 新西兰 (New Zealand) 03 - myhuo
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇿 新西兰 (New Zealand) 04 - myhuo
-  server: 151.241.36.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 05 - myhuo
-  server: 151.241.36.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 06 - myhuo
   server: 151.241.36.8
   port: 1270
   udp: true
@@ -62,6 +40,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇿 新西兰 (New Zealand) 05 - myhuo
+  server: 151.241.36.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇿 新西兰 (New Zealand) 06 - myhuo
+  server: 151.241.36.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇿 新西兰 (New Zealand) 07 - myhuo
+  server: 151.241.36.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +86,7 @@ proxy-groups:
   - 🇳🇿 新西兰 (New Zealand) 04 - myhuo
   - 🇳🇿 新西兰 (New Zealand) 05 - myhuo
   - 🇳🇿 新西兰 (New Zealand) 06 - myhuo
+  - 🇳🇿 新西兰 (New Zealand) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +98,6 @@ proxy-groups:
   - 🇳🇿 新西兰 (New Zealand) 04 - myhuo
   - 🇳🇿 新西兰 (New Zealand) 05 - myhuo
   - 🇳🇿 新西兰 (New Zealand) 06 - myhuo
+  - 🇳🇿 新西兰 (New Zealand) 07 - myhuo
 rules:
 - MATCH,PROXIES
