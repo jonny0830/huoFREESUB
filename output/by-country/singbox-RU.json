@@ -35,6 +35,139 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
+      "server": "194.26.229.207",
+      "server_port": 2200,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "rzd.ru"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
+      "server": "168.113.187.116",
+      "server_port": 443,
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "files.vpvi.store",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
+      "server": "185.86.145.118",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "smallyak.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
+      "server": "smallyak.com",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
+      "server": "cdn.dobrotogether.fun",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - myhuo",
       "server": "159.194.229.179",
       "server_port": 443,
       "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
@@ -54,65 +187,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
-      "server": "9a7c6ct.msk5.hopnode.icu",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-      "server": "cdn.dobrotogether.fun",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.dobrotogether.fun"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -122,7 +196,11 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 10 - myhuo"
       ]
     },
     {
@@ -134,7 +212,11 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
+        "🇷🇺 俄罗斯 (Russia) 10 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

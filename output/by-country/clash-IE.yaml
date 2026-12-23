@@ -5,35 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - myhuo
-  server: 18.134.64.125
-  port: 46547
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: YirA2MtX0yPRLa3WA1i73R
-- name: 🇮🇪 爱尔兰 (Ireland) 02 - myhuo
   server: 151.245.149.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
-  server: 151.245.149.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
-  server: 151.245.149.15
-  port: 11371
+- name: 🇮🇪 爱尔兰 (Ireland) 02 - myhuo
+  server: 149.34.243.244
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,7 +22,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
+  server: 99.80.253.204
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  tls: true
+  servername: aws59-8a46.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
   server: 151.245.149.8
   port: 1270
   udp: true
@@ -53,6 +46,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
+  server: aws13-e282.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
 - name: 🇮🇪 爱尔兰 (Ireland) 06 - myhuo
   server: 151.245.149.17
   port: 1270
@@ -65,16 +71,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 07 - myhuo
-  server: 149.34.243.244
-  port: 1270
+  server: 151.245.149.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
