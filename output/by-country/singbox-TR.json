@@ -20,24 +20,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - myhuo",
-      "server": "168.222.66.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "168.222.66.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -54,16 +46,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 05 - myhuo",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "168.222.66.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -100,21 +100,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 08 - myhuo",
-      "server": "153.52.92.229",
-      "server_port": 11652,
-      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "SwagMeli",
-        "headers": {
-          "Host": "SwagMeli"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -125,8 +110,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - myhuo",
         "🇹🇷 土耳其 (Turkey) 05 - myhuo",
         "🇹🇷 土耳其 (Turkey) 06 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 07 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 08 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 07 - myhuo"
       ]
     },
     {
@@ -139,8 +123,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - myhuo",
         "🇹🇷 土耳其 (Turkey) 05 - myhuo",
         "🇹🇷 土耳其 (Turkey) 06 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 07 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 08 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 07 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

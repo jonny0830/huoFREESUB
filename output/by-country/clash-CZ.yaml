@@ -19,18 +19,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 (Czech) 03 - myhuo
-  server: 189.74.118.19
-  port: 443
+  server: 91.146.124.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: api.visteno.site
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
 - name: 🇨🇿 捷克 (Czech) 04 - myhuo
   server: 91.146.124.16
   port: 52014
@@ -44,17 +42,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 (Czech) 05 - myhuo
-  server: 91.146.124.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +51,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - myhuo
   - 🇨🇿 捷克 (Czech) 03 - myhuo
   - 🇨🇿 捷克 (Czech) 04 - myhuo
-  - 🇨🇿 捷克 (Czech) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,6 +60,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - myhuo
   - 🇨🇿 捷克 (Czech) 03 - myhuo
   - 🇨🇿 捷克 (Czech) 04 - myhuo
-  - 🇨🇿 捷克 (Czech) 05 - myhuo
 rules:
 - MATCH,PROXIES
