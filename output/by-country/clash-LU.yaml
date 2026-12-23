@@ -25,6 +25,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - myhuo
+  server: 158.173.198.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - myhuo
+  server: 158.173.198.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - myhuo
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -36,8 +58,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 - myhuo
+  client-fingerprint: random
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 - myhuo
   server: 158.173.198.8
   port: 1270
   udp: true
@@ -48,40 +70,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 05 - myhuo
-  server: 158.173.198.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - myhuo
-  server: 158.173.198.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 07 - myhuo
-  server: 158.173.198.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 08 - myhuo
   server: 172.67.159.162
   port: 443
   udp: true
@@ -107,7 +96,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 05 - myhuo
   - 🇱🇺 卢森堡 (Luxembourg) 06 - myhuo
   - 🇱🇺 卢森堡 (Luxembourg) 07 - myhuo
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,6 +108,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 05 - myhuo
   - 🇱🇺 卢森堡 (Luxembourg) 06 - myhuo
   - 🇱🇺 卢森堡 (Luxembourg) 07 - myhuo
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - myhuo
 rules:
 - MATCH,PROXIES

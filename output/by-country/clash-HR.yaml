@@ -5,35 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 (Croatia) 01 - myhuo
-  server: 82.47.142.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇷 克罗地亚 (Croatia) 02 - myhuo
   server: 79.127.144.65
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇷 克罗地亚 (Croatia) 03 - myhuo
-  server: 82.47.142.7
-  port: 52014
+- name: 🇭🇷 克罗地亚 (Croatia) 02 - myhuo
+  server: 82.47.142.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇷 克罗地亚 (Croatia) 04 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 03 - myhuo
   server: 82.47.142.6
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 (Croatia) 04 - myhuo
+  server: 82.47.142.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,7 +54,20 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇭🇷 克罗地亚 (Croatia) 06 - myhuo
-  server: 82.47.142.8
+  server: 82.47.142.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇭🇷 克罗地亚 (Croatia) 07 - myhuo
+  server: 82.47.142.17
   port: 1270
   udp: true
   type: vmess
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇭🇷 克罗地亚 (Croatia) 04 - myhuo
   - 🇭🇷 克罗地亚 (Croatia) 05 - myhuo
   - 🇭🇷 克罗地亚 (Croatia) 06 - myhuo
+  - 🇭🇷 克罗地亚 (Croatia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇭🇷 克罗地亚 (Croatia) 04 - myhuo
   - 🇭🇷 克罗地亚 (Croatia) 05 - myhuo
   - 🇭🇷 克罗地亚 (Croatia) 06 - myhuo
+  - 🇭🇷 克罗地亚 (Croatia) 07 - myhuo
 rules:
 - MATCH,PROXIES
