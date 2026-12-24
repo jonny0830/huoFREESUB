@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇩 印尼 (Indonesia) 03 - myhuo
   server: 87.229.48.8
   port: 1270
@@ -46,6 +46,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 05 - myhuo
+  server: sclass-01.catcat321.com
+  port: 20173
+  udp: true
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: hk.catxstar.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +63,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - myhuo
   - 🇮🇩 印尼 (Indonesia) 03 - myhuo
   - 🇮🇩 印尼 (Indonesia) 04 - myhuo
+  - 🇮🇩 印尼 (Indonesia) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +73,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - myhuo
   - 🇮🇩 印尼 (Indonesia) 03 - myhuo
   - 🇮🇩 印尼 (Indonesia) 04 - myhuo
+  - 🇮🇩 印尼 (Indonesia) 05 - myhuo
 rules:
 - MATCH,PROXIES

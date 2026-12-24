@@ -12,6 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - myhuo
+  server: 151.245.149.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
   server: 151.245.149.17
   port: 1270
   udp: true
@@ -22,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - myhuo
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
   server: 149.34.243.244
   port: 1270
   udp: true
@@ -33,33 +46,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - myhuo
-  server: aws32-6220.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
-  tls: true
-  servername: aws32-6220.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - myhuo
-  server: aws13-e282.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  tls: true
-  servername: aws13-e282.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - myhuo
   server: 151.245.149.8
   port: 1270
   udp: true
@@ -70,7 +57,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - myhuo
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - myhuo
   server: 99.80.253.204
   port: 443
   udp: true
@@ -83,19 +70,32 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-- name: 🇮🇪 爱尔兰 (Ireland) 08 - myhuo
-  server: 13.43.127.179
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - myhuo
+  server: aws32-6220.ir-learn.com
   port: 443
   udp: true
   type: vless
-  uuid: 3485b061-a6ce-4e8a-b5ed-f272a69abc9e
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
   tls: true
-  servername: aws85-91fd.ir-learn.com
+  servername: aws32-6220.ir-learn.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+- name: 🇮🇪 爱尔兰 (Ireland) 08 - myhuo
+  server: 18.171.108.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
 - name: 🇮🇪 爱尔兰 (Ireland) 09 - myhuo
   server: 151.245.149.7
   port: 52014

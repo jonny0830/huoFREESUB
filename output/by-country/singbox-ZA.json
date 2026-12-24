@@ -30,8 +30,8 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 04 - myhuo",
-      "server": "217.217.207.15",
-      "server_port": 11371,
+      "server": "217.217.207.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -56,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 06 - myhuo",
-      "server": "217.217.207.17",
-      "server_port": 1270,
+      "server": "217.217.207.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -67,15 +67,24 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 07 - myhuo",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
+      "server": "129.232.175.90",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
+        "server_name": "adfstat.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
