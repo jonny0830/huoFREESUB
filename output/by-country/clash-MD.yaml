@@ -19,19 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇩 摩尔多瓦 (Moldova) 03 - myhuo
-  server: 158.173.196.71
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇲🇩 摩尔多瓦 (Moldova) 04 - myhuo
   server: 158.173.196.80
   port: 52014
   udp: true
@@ -44,31 +31,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇩 摩尔多瓦 (Moldova) 05 - myhuo
-  server: 158.173.196.79
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - myhuo
-  server: 45.86.86.145
-  port: 7443
+- name: 🇲🇩 摩尔多瓦 (Moldova) 04 - myhuo
+  server: 158.173.196.71
+  port: 52014
   udp: true
   type: vless
-  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ
-    short-id: 49ca80eadf19f50d
-  servername: pilot.shtora-vpn.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇲🇩 摩尔多瓦 (Moldova) 07 - myhuo
+- name: 🇲🇩 摩尔多瓦 (Moldova) 05 - myhuo
   server: 158.173.196.70
   port: 11371
   udp: true
@@ -79,6 +55,54 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - myhuo
+  server: 158.173.196.79
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 07 - myhuo
+  server: 158.173.196.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 08 - myhuo
+  server: pilot.shtora-vpn.com
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ
+    short-id: 49ca80eadf19f50d
+  servername: pilot.shtora-vpn.com
+  client-fingerprint: firefox
+- name: 🇲🇩 摩尔多瓦 (Moldova) 09 - myhuo
+  server: 45.86.86.145
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2gkg3dTcOiOFpVKt5a6oAvC5cz4CCXlCT8IE-ypIQFI
+    short-id: ddb048ccc547a794
+  servername: md.shtora-vpn.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,6 +115,8 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - myhuo
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - myhuo
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - myhuo
+  - 🇲🇩 摩尔多瓦 (Moldova) 08 - myhuo
+  - 🇲🇩 摩尔多瓦 (Moldova) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -103,5 +129,7 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - myhuo
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - myhuo
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - myhuo
+  - 🇲🇩 摩尔多瓦 (Moldova) 08 - myhuo
+  - 🇲🇩 摩尔多瓦 (Moldova) 09 - myhuo
 rules:
 - MATCH,PROXIES
