@@ -5,19 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - myhuo
-  server: 149.88.107.42
-  port: 19999
+  server: 104.17.157.168
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇸🇬 新加坡 (Singapore) 02 - myhuo
-  server: 149.88.107.47
-  port: 19999
+  server: 172.66.193.56
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇸🇬 新加坡 (Singapore) 03 - myhuo
   server: 158.173.142.209
   port: 19999
@@ -26,6 +42,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 04 - myhuo
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 05 - myhuo
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -33,50 +56,21 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 05 - myhuo
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 06 - myhuo
-  server: 158.173.142.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 07 - myhuo
-  server: 149.88.106.83
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 08 - myhuo
-  server: 149.88.23.207
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 09 - myhuo
   server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 10 - myhuo
-  server: 149.88.107.53
+- name: 🇸🇬 新加坡 (Singapore) 07 - myhuo
+  server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 11 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 08 - myhuo
   server: 195.133.135.238
   port: 10086
   udp: true
@@ -84,42 +78,66 @@ proxies:
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 12 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 09 - myhuo
   server: 149.88.106.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 13 - myhuo
-  server: 129.150.59.74
-  port: 14384
+- name: 🇸🇬 新加坡 (Singapore) 10 - myhuo
+  server: 149.88.107.47
+  port: 19999
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 11 - myhuo
+  server: 91.124.168.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 12 - myhuo
+  server: 149.88.106.83
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 13 - myhuo
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 14 - myhuo
-  server: 178.83.114.52
-  port: 52014
+  server: 149.88.107.53
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 15 - myhuo
+  server: 154.31.112.237
+  port: 26418
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: bb7ece87-1ef1-4d49-8847-7e8736bb77a8
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 15 - myhuo
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 - name: 🇸🇬 新加坡 (Singapore) 16 - myhuo
-  server: 178.83.114.88
+  server: 149.88.106.72
   port: 52014
   udp: true
   type: vless
@@ -132,81 +150,13 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 17 - myhuo
-  server: 178.83.114.79
-  port: 52014
+  server: 129.150.59.74
+  port: 14384
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
 - name: 🇸🇬 新加坡 (Singapore) 18 - myhuo
-  server: 178.83.114.43
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 19 - myhuo
-  server: 178.83.114.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 20 - myhuo
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 21 - myhuo
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 22 - myhuo
-  server: 149.88.107.38
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 23 - myhuo
-  server: 158.173.142.208
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 24 - myhuo
   server: 178.83.114.34
   port: 52014
   udp: true
@@ -219,8 +169,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 25 - myhuo
-  server: 149.88.107.35
+- name: 🇸🇬 新加坡 (Singapore) 19 - myhuo
+  server: 178.83.114.106
   port: 52014
   udp: true
   type: vless
@@ -232,7 +182,64 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 26 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 20 - myhuo
+  server: 91.124.168.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 21 - myhuo
+  server: 149.88.106.68
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 22 - myhuo
+  server: 178.83.114.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 23 - myhuo
+  server: 178.83.114.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 24 - myhuo
+  server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 25 - myhuo
   server: 45.135.228.80
   port: 443
   udp: true
@@ -240,7 +247,46 @@ proxies:
   password: UX82473651
   sni: faithful-lemming.otter826.click
   skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 26 - myhuo
+  server: 178.83.114.79
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 27 - myhuo
+  server: 154.31.112.237
+  port: 26418
+  udp: true
+  type: vless
+  uuid: d9ccfc03-5cc9-4393-86c5-59e0ae681cf0
+  tls: true
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 28 - myhuo
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 29 - myhuo
   server: 178.83.114.35
   port: 1270
   udp: true
@@ -251,43 +297,22 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 28 - myhuo
-  server: 66.42.62.253
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-- name: 🇸🇬 新加坡 (Singapore) 29 - myhuo
-  server: 163.128.98.245
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 30 - myhuo
+  server: 149.88.106.76
+  port: 52014
   udp: true
   type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 30 - myhuo
-  server: 178.83.114.51
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇸🇬 新加坡 (Singapore) 31 - myhuo
-  server: 178.83.114.98
-  port: 1270
+  server: 178.83.114.42
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -297,27 +322,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 32 - myhuo
-  server: 178.83.114.71
-  port: 1270
+  server: 68.183.227.236
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 33 - myhuo
-  server: 178.83.114.87
-  port: 11371
+  server: 68.183.235.122
+  port: 8080
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 34 - myhuo
   server: 178.83.114.115
   port: 52014
@@ -332,6 +349,24 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 35 - myhuo
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 36 - myhuo
+  server: 178.83.114.89
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 37 - myhuo
   server: 142.249.63.51
   port: 443
   udp: true
@@ -344,93 +379,7 @@ proxies:
     short-id: 75f8e8aa8cebf3d9
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 36 - myhuo
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 37 - myhuo
-  server: 178.83.114.105
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇸🇬 新加坡 (Singapore) 38 - myhuo
-  server: 178.83.114.25
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 39 - myhuo
-  server: 178.83.114.107
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 40 - myhuo
-  server: 149.88.107.51
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 41 - myhuo
-  server: 178.83.114.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 42 - myhuo
-  server: 178.83.114.96
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 43 - myhuo
-  server: 178.83.114.80
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 44 - myhuo
   server: 178.83.114.15
   port: 11371
   udp: true
@@ -441,102 +390,79 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 39 - myhuo
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇸🇬 新加坡 (Singapore) 40 - myhuo
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 41 - myhuo
+  server: 178.83.114.96
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 42 - myhuo
+  server: 178.83.114.116
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 43 - myhuo
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 44 - myhuo
+  server: 66.42.62.253
+  port: 443
+  udp: true
+  type: hysteria2
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
 - name: 🇸🇬 新加坡 (Singapore) 45 - myhuo
-  server: 128.1.186.132
-  port: 8080
+  server: 149.88.107.37
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 46 - myhuo
-  server: 178.83.114.114
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 47 - myhuo
-  server: 178.83.114.60
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 48 - myhuo
-  server: 178.83.114.44
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 49 - myhuo
-  server: 178.83.114.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 50 - myhuo
-  server: 149.88.106.76
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 51 - myhuo
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 52 - myhuo
-  server: 178.83.114.78
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 53 - myhuo
-  server: 178.83.114.89
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 54 - myhuo
   server: 163.128.98.104
   port: 443
   udp: true
@@ -549,21 +475,205 @@ proxies:
     short-id: 147ee475565ba91c
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 55 - myhuo
-  server: 163.128.99.186
+- name: 🇸🇬 新加坡 (Singapore) 47 - myhuo
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 48 - myhuo
+  server: 178.83.114.60
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 49 - myhuo
+  server: 178.83.114.87
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 50 - myhuo
+  server: 178.83.114.107
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 51 - myhuo
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 52 - myhuo
+  server: 91.124.168.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 53 - myhuo
+  server: 178.83.114.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 54 - myhuo
+  server: 203.27.106.51
   port: 443
   udp: true
   type: vless
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
+  tls: true
+  reality-opts:
+    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
+    short-id: 61c7ad85793e9bb4
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 55 - myhuo
+  server: 178.83.114.71
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 56 - myhuo
+  server: 178.83.114.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 57 - myhuo
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 58 - myhuo
+  server: 178.83.114.53
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 59 - myhuo
+  server: 178.83.114.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 60 - myhuo
+  server: 149.88.107.35
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  servername: www.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 61 - myhuo
+  server: www.pcmag.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 56 - myhuo
-  server: 178.83.114.61
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 新加坡 (Singapore) 62 - myhuo
+  server: 178.83.114.105
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 63 - myhuo
+  server: 178.83.114.80
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 64 - myhuo
+  server: 162.159.237.72
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 新加坡 (Singapore) 65 - myhuo
+  server: 178.83.114.52
   port: 52014
   udp: true
   type: vless
@@ -575,16 +685,99 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 57 - myhuo
-  server: 172.104.58.226
+- name: 🇸🇬 新加坡 (Singapore) 66 - myhuo
+  server: 178.83.114.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 67 - myhuo
+  server: 163.128.99.186
   port: 443
   udp: true
   type: vless
-  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  flow: xtls-rprx-vision
   tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 68 - myhuo
+  server: 178.83.114.98
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 58 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 69 - myhuo
+  server: 158.173.142.208
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 70 - myhuo
+  server: 178.83.114.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 71 - myhuo
+  server: 178.83.114.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 72 - myhuo
+  server: 158.173.142.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 73 - myhuo
+  server: 178.83.114.88
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 74 - myhuo
   server: 149.88.107.54
   port: 52014
   udp: true
@@ -597,16 +790,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 59 - myhuo
-  server: 86.38.247.109
-  port: 2087
+- name: 🇸🇬 新加坡 (Singapore) 75 - myhuo
+  server: 5.34.177.164
+  port: 443
   udp: true
-  type: trojan
-  password: sshs8_6481354771
-  sni: ul-singapore1.09vpn.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 60 - myhuo
-  server: 178.83.114.24
+  type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
+    short-id: b2efed6d157e7bb0
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 76 - myhuo
+  server: 178.83.114.78
   port: 11371
   udp: true
   type: vmess
@@ -616,38 +814,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 61 - myhuo
-  server: 128.1.186.73
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 62 - myhuo
-  server: 178.83.114.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 63 - myhuo
-  server: 66.90.116.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 64 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 77 - myhuo
   server: 149.88.107.38
   port: 1270
   udp: true
@@ -658,8 +825,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 65 - myhuo
-  server: 178.83.114.33
+- name: 🇸🇬 新加坡 (Singapore) 78 - myhuo
+  server: 178.83.114.51
   port: 11371
   udp: true
   type: vmess
@@ -669,63 +836,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 66 - myhuo
-  server: 178.83.114.53
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 67 - myhuo
-  server: 149.88.106.68
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 68 - myhuo
-  server: 66.90.116.144
-  port: 443
-  udp: true
-  type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  sni: app.streamru30.net
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 69 - myhuo
-  server: 149.88.106.72
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 70 - myhuo
-  server: 178.83.114.69
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 71 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 79 - myhuo
   server: 66.90.116.135
   port: 443
   udp: true
@@ -738,25 +849,33 @@ proxies:
     short-id: 3694f3a8e358a29d
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 72 - myhuo
-  server: 68.183.235.122
-  port: 8080
+- name: 🇸🇬 新加坡 (Singapore) 80 - myhuo
+  server: 178.83.114.43
+  port: 52014
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 73 - myhuo
-  server: 178.83.114.42
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 74 - myhuo
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 81 - myhuo
+  server: 149.88.107.38
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 82 - myhuo
   server: 140.245.113.33
   port: 443
   udp: true
@@ -769,7 +888,45 @@ proxies:
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
   client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 75 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 83 - myhuo
+  server: 178.83.114.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 84 - myhuo
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 9c7501fb-4e23-44d8-9a9e-973807ae4f35
+  tls: true
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 85 - myhuo
+  server: 178.83.114.114
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 86 - myhuo
   server: 31.56.184.37
   port: 37447
   udp: true
@@ -777,7 +934,114 @@ proxies:
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   sni: sin.wolfrzb.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 76 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 87 - myhuo
+  server: 66.90.116.144
+  port: 443
+  udp: true
+  type: hysteria2
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  sni: app.streamru30.net
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 88 - myhuo
+  server: 149.88.107.42
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 89 - myhuo
+  server: freenettunneling.sahanwickraramasinghe.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 90 - myhuo
+  server: 168.138.161.153
+  port: 16435
+  udp: true
+  type: hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 91 - myhuo
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: d94fe65a-bdfb-46af-9d90-d54096aa9f4f
+  tls: true
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 92 - myhuo
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: b9024b95-9128-4e39-a4ec-1025088ed9f7
+  tls: true
+  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 93 - myhuo
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: c7440b4c-99be-408a-a26d-a947eef94f7f
+  tls: true
+  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 94 - myhuo
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: 6a13fa6a-5c5f-4afe-82f7-9d550531239e
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 95 - myhuo
+  server: 104.17.31.117
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 新加坡 (Singapore) 96 - myhuo
   server: 149.88.107.38
   port: 8443
   udp: true
@@ -790,36 +1054,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 77 - myhuo
-  server: 172.66.40.229
-  port: 2096
-  udp: true
-  type: vless
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🇸🇬 新加坡 (Singapore) 78 - myhuo
-  server: 149.88.106.76
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 79 - myhuo
-  server: 146.235.18.14
+- name: 🇸🇬 新加坡 (Singapore) 97 - myhuo
+  server: sg.075661.xyz
   port: 47776
   udp: true
   type: vless
@@ -830,16 +1066,23 @@ proxies:
     public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
     short-id: d819a4be9016
   servername: yahoo.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 80 - myhuo
-  server: 168.138.161.153
-  port: 16435
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 98 - myhuo
+  server: bestcf.030101.xyz
+  port: 443
   udp: true
-  type: hysteria2
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: zaobasg.890718.xyz
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 81 - myhuo
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇸🇬 新加坡 (Singapore) 99 - myhuo
   server: 149.88.106.81
   port: 8443
   udp: true
@@ -852,46 +1095,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 82 - myhuo
-  server: 178.83.114.116
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 83 - myhuo
-  server: 149.88.107.40
-  port: 8443
+- name: 🇸🇬 新加坡 (Singapore) 100 - myhuo
+  server: 172.66.40.229
+  port: 2096
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 84 - myhuo
-  server: 104.17.70.206
-  port: 8443
-  udp: true
-  type: vless
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
   tls: true
   servername: freenettunneling.sahanwickraramasinghe.tech
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🇸🇬 新加坡 (Singapore) 85 - myhuo
+- name: 🇸🇬 新加坡 (Singapore) 101 - myhuo
   server: 188.114.98.0
   port: 443
   udp: true
@@ -906,6 +1124,25 @@ proxies:
     path: /cdnws
     headers:
       Host: orc.a56.me
+- name: 🇸🇬 新加坡 (Singapore) 102 - myhuo
+  server: 43.156.36.253
+  port: 443
+  udp: true
+  type: trojan
+  password: WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0
+  sni: 43.156.36.253
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 103 - myhuo
+  server: 104.17.3.81
+  port: 80
+  udp: true
+  type: vless
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
 proxy-groups:
 - name: PROXIES
   type: select
@@ -996,6 +1233,24 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 83 - myhuo
   - 🇸🇬 新加坡 (Singapore) 84 - myhuo
   - 🇸🇬 新加坡 (Singapore) 85 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 86 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 87 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 88 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 89 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 90 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 91 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 92 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 93 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 94 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 95 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 96 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 97 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 98 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 99 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 100 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 101 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 102 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 103 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1086,5 +1341,23 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 83 - myhuo
   - 🇸🇬 新加坡 (Singapore) 84 - myhuo
   - 🇸🇬 新加坡 (Singapore) 85 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 86 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 87 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 88 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 89 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 90 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 91 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 92 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 93 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 94 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 95 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 96 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 97 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 98 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 99 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 100 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 101 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 102 - myhuo
+  - 🇸🇬 新加坡 (Singapore) 103 - myhuo
 rules:
 - MATCH,PROXIES

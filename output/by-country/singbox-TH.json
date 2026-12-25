@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 01 - myhuo",
+      "server": "82.110.49.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 02 - myhuo",
       "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -26,7 +39,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02 - myhuo",
+      "tag": "🇹🇭 泰国 (Thailand) 03 - myhuo",
       "server": "82.110.49.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,48 +52,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 03 - myhuo",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
-      "transport": {
-        "type": "ws",
-        "path": "/ggf",
-        "headers": {
-          "Host": "dz1wsoabehhmc.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 04 - myhuo",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 05 - myhuo",
-      "server": "82.110.49.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 06 - myhuo",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -101,7 +73,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 07 - myhuo",
+      "tag": "🇹🇭 泰国 (Thailand) 05 - myhuo",
+      "server": "119.59.98.52",
+      "server_port": 443,
+      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
+          "short_id": "a6d88500078b6e0e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 06 - myhuo",
       "server": "13.249.74.88",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -110,6 +102,20 @@
         "path": "/put",
         "headers": {
           "Host": "ds6fb3q8fg3nh.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - myhuo",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     },
@@ -128,8 +134,22 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 09 - myhuo",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+      "transport": {
+        "type": "ws",
+        "path": "/ggf",
+        "headers": {
+          "Host": "dz1wsoabehhmc.cloudfront.net"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 10 - myhuo",
       "server": "8.213.195.38",
       "server_port": 31674,
       "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
@@ -152,7 +172,8 @@
         "🇹🇭 泰国 (Thailand) 06 - myhuo",
         "🇹🇭 泰国 (Thailand) 07 - myhuo",
         "🇹🇭 泰国 (Thailand) 08 - myhuo",
-        "🇹🇭 泰国 (Thailand) 09 - myhuo"
+        "🇹🇭 泰国 (Thailand) 09 - myhuo",
+        "🇹🇭 泰国 (Thailand) 10 - myhuo"
       ]
     },
     {
@@ -167,7 +188,8 @@
         "🇹🇭 泰国 (Thailand) 06 - myhuo",
         "🇹🇭 泰国 (Thailand) 07 - myhuo",
         "🇹🇭 泰国 (Thailand) 08 - myhuo",
-        "🇹🇭 泰国 (Thailand) 09 - myhuo"
+        "🇹🇭 泰国 (Thailand) 09 - myhuo",
+        "🇹🇭 泰国 (Thailand) 10 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

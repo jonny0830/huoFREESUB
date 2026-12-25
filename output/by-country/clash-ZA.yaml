@@ -26,6 +26,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇿🇦 南非 (South Africa) 04 - myhuo
+  server: 102.209.116.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇿🇦 南非 (South Africa) 05 - myhuo
   server: 217.217.207.16
   port: 52014
   udp: true
@@ -38,31 +51,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇿🇦 南非 (South Africa) 05 - myhuo
-  server: 217.217.207.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
 - name: 🇿🇦 南非 (South Africa) 06 - myhuo
-  server: 217.217.207.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 07 - myhuo
   server: 217.217.207.17
   port: 1270
   udp: true
@@ -73,8 +62,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇿🇦 南非 (South Africa) 07 - myhuo
+  server: 217.217.207.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 08 - myhuo
-  server: 217.217.207.6
+  server: 217.217.207.15
   port: 11371
   udp: true
   type: vmess
@@ -85,6 +85,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 09 - myhuo
+  server: 217.217.207.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇿🇦 南非 (South Africa) 10 - myhuo
   server: 129.232.175.90
   port: 8443
   udp: true
@@ -111,6 +122,7 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 07 - myhuo
   - 🇿🇦 南非 (South Africa) 08 - myhuo
   - 🇿🇦 南非 (South Africa) 09 - myhuo
+  - 🇿🇦 南非 (South Africa) 10 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,5 +137,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 07 - myhuo
   - 🇿🇦 南非 (South Africa) 08 - myhuo
   - 🇿🇦 南非 (South Africa) 09 - myhuo
+  - 🇿🇦 南非 (South Africa) 10 - myhuo
 rules:
 - MATCH,PROXIES
