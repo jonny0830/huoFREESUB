@@ -16,22 +16,9 @@ proxies:
     public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
     short-id: 7f3a9c1e5b8d2460
   servername: de1.seliora.ru
-  client-fingerprint: chrome
+  client-fingerprint: ''
 - name: 🇦🇪 阿联酋 (UAE) 02 - myhuo
-  server: 178.20.46.61
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-    short-id: be6f7f3b9e3a816c
-  servername: spbu.ru
-  client-fingerprint: qq
-- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
-  server: uae.unixzone.us
+  server: 84.235.244.108
   port: 22573
   udp: true
   type: vless
@@ -39,7 +26,9 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
   server: 31.58.191.140
   port: 8443
   udp: true
@@ -51,6 +40,28 @@ proxies:
     short-id: 75add29ad308a69f
   servername: aws.amazon.com
   client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇦🇪 阿联酋 (UAE) 05 - myhuo
+  server: 95.174.68.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
+    short-id: c074ddac9d44e25d
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,6 +71,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - myhuo
   - 🇦🇪 阿联酋 (UAE) 03 - myhuo
   - 🇦🇪 阿联酋 (UAE) 04 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,5 +81,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - myhuo
   - 🇦🇪 阿联酋 (UAE) 03 - myhuo
   - 🇦🇪 阿联酋 (UAE) 04 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 05 - myhuo
 rules:
 - MATCH,PROXIES

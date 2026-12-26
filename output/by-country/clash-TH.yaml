@@ -53,6 +53,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - myhuo
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
+- name: 🇹🇭 泰国 (Thailand) 06 - myhuo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -64,25 +75,17 @@ proxies:
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇭 泰国 (Thailand) 06 - myhuo
-  server: hy0.kipfel.dev
-  port: 33000
-  udp: true
-  type: hysteria2
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy0.kipfel.dev
-  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 07 - myhuo
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /yay
+    path: /hag
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 08 - myhuo
   server: aisplay.ais.co.th
   port: 80
@@ -95,17 +98,6 @@ proxies:
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 09 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 10 - myhuo
   server: 13.249.74.88
   port: 80
   udp: true
@@ -116,17 +108,6 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 11 - myhuo
-  server: 8.213.195.38
-  port: 31674
-  udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,8 +122,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 07 - myhuo
   - 🇹🇭 泰国 (Thailand) 08 - myhuo
   - 🇹🇭 泰国 (Thailand) 09 - myhuo
-  - 🇹🇭 泰国 (Thailand) 10 - myhuo
-  - 🇹🇭 泰国 (Thailand) 11 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -157,7 +136,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 07 - myhuo
   - 🇹🇭 泰国 (Thailand) 08 - myhuo
   - 🇹🇭 泰国 (Thailand) 09 - myhuo
-  - 🇹🇭 泰国 (Thailand) 10 - myhuo
-  - 🇹🇭 泰国 (Thailand) 11 - myhuo
 rules:
 - MATCH,PROXIES

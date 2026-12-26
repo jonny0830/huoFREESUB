@@ -1,0 +1,52 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo",
+      "server": "82.41.188.192",
+      "server_port": 443,
+      "uuid": "71200edc-e9b3-427c-bb41-e0fee2e09e99",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "291376t.by3.yarrowly.pics",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PEXapkVQZ3gC9Clh17uVr5ONfRHbkWir6Rti-nI5gwc",
+          "short_id": "9837aeed12902f31"
+        }
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
