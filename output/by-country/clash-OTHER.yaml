@@ -5,29 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - myhuo
-  server: eu02.123450908.xyz
-  port: 2052
+  server: 104.17.136.107
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - myhuo
-  server: 104.18.37.116
-  port: 80
+  server: 104.25.0.1
+  port: 8443
   udp: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - myhuo
-  server: 188.114.99.137
+  server: 172.66.203.67
   port: 443
   udp: true
   type: vmess
@@ -43,23 +52,100 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 04 - myhuo
-  server: 188.114.99.137
+  server: 104.18.0.181
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 05 - myhuo
+  server: 104.18.0.181
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 06 - myhuo
+  server: 104.18.0.181
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 07 - myhuo
+  server: 104.17.3.81
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 08 - myhuo
+  server: 104.17.3.81
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 09 - myhuo
+  server: 104.17.3.81
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 10 - myhuo
+  server: 172.64.150.43
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 11 - myhuo
+  server: 104.26.0.1
   port: 443
   udp: true
   type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
-  servername: guanwang.awsno.com
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /hls/cctv5phd.m3u8
+    path: /ws
     headers:
-      Host: guanwang.awsno.com
-- name: 🌐 其他地区 (Other) 05 - myhuo
-  server: 104.17.147.222
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 12 - myhuo
+  server: 104.16.0.1
   port: 80
   udp: true
   type: vmess
@@ -71,6 +157,21 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 13 - myhuo
+  server: 162.159.249.219
+  port: 443
+  udp: true
+  type: vless
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  tls: true
+  servername: shazam.wbciran.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /u7HtaBd
+    headers:
+      Host: shazam.wbciran.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +182,14 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - myhuo
   - 🌐 其他地区 (Other) 04 - myhuo
   - 🌐 其他地区 (Other) 05 - myhuo
+  - 🌐 其他地区 (Other) 06 - myhuo
+  - 🌐 其他地区 (Other) 07 - myhuo
+  - 🌐 其他地区 (Other) 08 - myhuo
+  - 🌐 其他地区 (Other) 09 - myhuo
+  - 🌐 其他地区 (Other) 10 - myhuo
+  - 🌐 其他地区 (Other) 11 - myhuo
+  - 🌐 其他地区 (Other) 12 - myhuo
+  - 🌐 其他地区 (Other) 13 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +200,13 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - myhuo
   - 🌐 其他地区 (Other) 04 - myhuo
   - 🌐 其他地区 (Other) 05 - myhuo
+  - 🌐 其他地区 (Other) 06 - myhuo
+  - 🌐 其他地区 (Other) 07 - myhuo
+  - 🌐 其他地区 (Other) 08 - myhuo
+  - 🌐 其他地区 (Other) 09 - myhuo
+  - 🌐 其他地区 (Other) 10 - myhuo
+  - 🌐 其他地区 (Other) 11 - myhuo
+  - 🌐 其他地区 (Other) 12 - myhuo
+  - 🌐 其他地区 (Other) 13 - myhuo
 rules:
 - MATCH,PROXIES
