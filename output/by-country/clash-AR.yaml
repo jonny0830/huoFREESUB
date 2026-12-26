@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇷 阿根廷 (Argentina) 02 - myhuo
-  server: 89.40.166.18
+  server: 149.22.83.129
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇷 阿根廷 (Argentina) 03 - myhuo
-  server: 149.22.83.129
+  server: 89.40.166.18
   port: 19999
   udp: true
   type: ss
@@ -37,8 +37,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇦🇷 阿根廷 (Argentina) 05 - myhuo
+  server: 89.40.166.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇦🇷 阿根廷 (Argentina) 06 - myhuo
   server: 89.40.166.6
   port: 11371
   udp: true
@@ -59,6 +72,7 @@ proxy-groups:
   - 🇦🇷 阿根廷 (Argentina) 03 - myhuo
   - 🇦🇷 阿根廷 (Argentina) 04 - myhuo
   - 🇦🇷 阿根廷 (Argentina) 05 - myhuo
+  - 🇦🇷 阿根廷 (Argentina) 06 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,5 +83,6 @@ proxy-groups:
   - 🇦🇷 阿根廷 (Argentina) 03 - myhuo
   - 🇦🇷 阿根廷 (Argentina) 04 - myhuo
   - 🇦🇷 阿根廷 (Argentina) 05 - myhuo
+  - 🇦🇷 阿根廷 (Argentina) 06 - myhuo
 rules:
 - MATCH,PROXIES

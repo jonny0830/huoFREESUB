@@ -5,36 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - myhuo
+  server: 222.167.237.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
-- name: 🇷🇺 俄罗斯 (Russia) 02 - myhuo
-  server: 84.75.64.108
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
+  server: 168.113.187.116
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
-    short-id: 44c5c40fa91e2b97
-  servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 03 - myhuo
-  server: 194.26.229.207
-  port: 2200
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
+  servername: files.vpvi.store
+  skip-cert-verify: false
+  client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 04 - myhuo
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   udp: true
   type: vless
@@ -42,7 +44,7 @@ proxies:
   tls: true
   servername: cdn.dobrotogether.fun
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /session-ws
@@ -57,7 +59,7 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl

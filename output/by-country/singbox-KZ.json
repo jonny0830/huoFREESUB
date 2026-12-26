@@ -4,8 +4,52 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
+      "server": "2.27.130.64",
+      "server_port": 443,
+      "uuid": "2a33b816-991a-4a10-8dd4-d570758dc484",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz.pink-service.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
+          "short_id": "86b80f1e713a33ad"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
       "server": "3h-kazakhstan1.09vpn.com",
       "server_port": 80,
       "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
@@ -20,40 +64,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-      "server": "5.180.52.135",
-      "server_port": 443,
-      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
+      "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
       "tls": {
         "enabled": true,
-        "server_name": "kz1.yndx-game.com",
+        "server_name": "3h-kazakhstan1.09vpn.com",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
-      "server": "89.44.193.52",
-      "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhongya.glnyhlgc.com",
-        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/7788/secret"
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
       }
     },
     {
@@ -63,7 +92,8 @@
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo"
       ]
     },
     {
@@ -72,7 +102,8 @@
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

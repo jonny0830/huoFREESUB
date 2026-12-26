@@ -12,8 +12,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - myhuo
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -23,16 +23,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - myhuo
-  server: 87.82.206.8
-  port: 1270
+  server: 87.82.206.16
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   server: 87.82.206.6
   port: 11371
@@ -45,24 +47,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
-  server: 87.82.206.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
-  server: 185.135.86.175
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
   server: 87.82.206.7
   port: 52014
   udp: true
@@ -74,62 +58,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  server: 185.135.86.175
-  port: 9094
+  client-fingerprint: ''
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
+  server: 87.82.206.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
-- name: 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  server: 87.82.206.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  server: 185.135.86.175
-  port: 9033
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
-  server: 185.135.86.175
-  port: 9036
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇱🇻 拉脱维亚 (Latvia) 13 - myhuo
-  server: 185.135.86.175
-  port: 9034
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
-- name: 🇱🇻 拉脱维亚 (Latvia) 14 - myhuo
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,14 +81,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 13 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 14 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -160,13 +92,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 05 - myhuo
   - 🇱🇻 拉脱维亚 (Latvia) 06 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 09 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 10 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 11 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 12 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 13 - myhuo
-  - 🇱🇻 拉脱维亚 (Latvia) 14 - myhuo
 rules:
 - MATCH,PROXIES

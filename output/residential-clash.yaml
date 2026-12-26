@@ -5,20 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
-  server: 87.82.61.108
-  port: 19999
+  server: 87.82.61.106
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - myhuo
+  server: 126.25.69.241
+  port: 2082
   udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
+  type: vmess
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: www.bing.com
 - name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
@@ -32,7 +43,7 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
+  - 🇯🇵 日本 (Japan) 02 (家宽) - myhuo
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 - name: AUTO
   type: url-test
@@ -40,7 +51,7 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - myhuo
+  - 🇯🇵 日本 (Japan) 02 (家宽) - myhuo
   - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
