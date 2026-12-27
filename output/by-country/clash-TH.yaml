@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - myhuo
-  server: 82.110.49.7
+  server: 82.110.49.16
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 03 - myhuo
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   udp: true
   type: vmess
@@ -47,41 +47,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - myhuo
-  server: 82.110.49.16
-  port: 52014
+  server: 103.27.202.82
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
+    short-id: 4cb9141a44121f49
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - name: 🇹🇭 泰国 (Thailand) 06 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - myhuo
-  server: 13.249.74.88
-  port: 80
-  udp: true
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - myhuo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -92,7 +70,7 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 09 - myhuo
+- name: 🇹🇭 泰国 (Thailand) 07 - myhuo
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -103,6 +81,28 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 08 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 10 - myhuo
   server: 8.213.195.38
   port: 31674

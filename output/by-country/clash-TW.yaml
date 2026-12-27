@@ -5,19 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
-  server: 136.176.200.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   server: 136.176.200.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   server: 136.176.200.17
   port: 1270
@@ -30,60 +34,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: 136.176.200.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  server: 136.176.200.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
-  server: 136.176.200.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
-  server: 136.176.200.7
-  port: 52014
+  server: 156.245.236.104
+  port: 59317
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
-  server: 103.115.109.49
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
   server: 151.242.189.247
   port: 2443
   udp: true
@@ -91,42 +50,6 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   sni: tw2.freeguard.org
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 10 - myhuo
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 11 - myhuo
-  server: 130.94.36.68
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: 5d8f27f6f68c50ed
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 12 - myhuo
-  server: cloudflare-ip.mofashi.ltd
-  port: 443
-  udp: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -137,13 +60,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 10 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 11 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 12 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -154,12 +70,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 10 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 11 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 12 - myhuo
 rules:
 - MATCH,PROXIES

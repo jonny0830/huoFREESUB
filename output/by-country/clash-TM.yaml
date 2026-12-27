@@ -67,17 +67,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 07 - myhuo
-  server: 212.60.154.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇲 TM 08 - myhuo
   server: 212.60.154.8
   port: 1270
   udp: true
@@ -100,7 +89,6 @@ proxy-groups:
   - 🇹🇲 TM 05 - myhuo
   - 🇹🇲 TM 06 - myhuo
   - 🇹🇲 TM 07 - myhuo
-  - 🇹🇲 TM 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,6 +101,5 @@ proxy-groups:
   - 🇹🇲 TM 05 - myhuo
   - 🇹🇲 TM 06 - myhuo
   - 🇹🇲 TM 07 - myhuo
-  - 🇹🇲 TM 08 - myhuo
 rules:
 - MATCH,PROXIES
