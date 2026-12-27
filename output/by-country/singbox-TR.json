@@ -22,8 +22,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - myhuo",
-      "server": "168.222.66.17",
-      "server_port": 1270,
+      "server": "168.222.66.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - myhuo",
-      "server": "168.222.66.15",
-      "server_port": 11371,
+      "server": "168.222.66.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -90,21 +90,46 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 07 - myhuo",
-      "server": "38.17.64.196",
+      "server": "bg.puflino.com",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "uuid": "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9",
       "tls": {
         "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
+        "server_name": "bg.guildharbor.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 08 - myhuo",
+      "server": "104.17.148.22",
+      "server_port": 8443,
+      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr63.msi-tech.ir",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
           "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tr63.msi-tech.ir"
         }
       }
     },
@@ -119,7 +144,8 @@
         "🇹🇷 土耳其 (Turkey) 04 - myhuo",
         "🇹🇷 土耳其 (Turkey) 05 - myhuo",
         "🇹🇷 土耳其 (Turkey) 06 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 07 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 07 - myhuo",
+        "🇹🇷 土耳其 (Turkey) 08 - myhuo"
       ]
     },
     {
@@ -132,7 +158,8 @@
         "🇹🇷 土耳其 (Turkey) 04 - myhuo",
         "🇹🇷 土耳其 (Turkey) 05 - myhuo",
         "🇹🇷 土耳其 (Turkey) 06 - myhuo",
-        "🇹🇷 土耳其 (Turkey) 07 - myhuo"
+        "🇹🇷 土耳其 (Turkey) 07 - myhuo",
+        "🇹🇷 土耳其 (Turkey) 08 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

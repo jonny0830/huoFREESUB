@@ -16,17 +16,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
-  server: 2.27.130.64
+  server: 5.180.52.135
   port: 443
   udp: true
   type: vless
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
-    short-id: 86b80f1e713a33ad
-  servername: kz.pink-service.ru
+  servername: kz1.yndx-game.com
+  skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
   server: 38.107.234.57
@@ -40,47 +38,6 @@ proxies:
   ws-opts:
     path: /vmess/
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
-  server: 3h-kazakhstan1.09vpn.com
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
-  server: 94.183.203.83
-  port: 28444
-  udp: true
-  type: vless
-  uuid: 4c018719-1e11-4611-85e2-be014c49c0e1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU
-    short-id: 373928dc545b3236
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
-  server: 89.44.193.52
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: zhongya.glnyhlgc.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /7788/secret
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
   server: 38.107.234.57
   port: 8443
   udp: true
@@ -93,17 +50,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
-  server: 5.180.52.135
-  port: 443
-  udp: true
-  type: vless
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  flow: xtls-rprx-vision
-  tls: true
-  servername: kz1.yndx-game.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,10 +59,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -126,9 +68,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
 rules:
 - MATCH,PROXIES

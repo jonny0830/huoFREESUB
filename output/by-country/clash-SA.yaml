@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇭 BH 01 - myhuo
-  server: 38.54.2.249
+- name: 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
+  server: 185.253.118.245
   port: 443
   udp: true
   type: vless
-  uuid: 0c2f6be2-2152-412f-8919-fb6d5ebecb33
+  uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI
-    short-id: 77c67b671efb02c2
+    public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+    short-id: cd62f7ddf72a2dcc
   servername: www.ubuntu.com
-  client-fingerprint: firefox
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇭 BH 01 - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇭 BH 01 - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 rules:
 - MATCH,PROXIES

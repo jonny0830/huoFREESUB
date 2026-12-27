@@ -19,8 +19,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -30,8 +30,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -67,18 +67,30 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 07 - myhuo
-  server: 38.17.64.196
+  server: bg.puflino.com
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
   tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
+  servername: bg.guildharbor.net
+  skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 08 - myhuo
+  server: 104.17.148.22
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  tls: true
+  servername: tr63.msi-tech.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tr63.msi-tech.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,6 +103,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
   - 🇹🇷 土耳其 (Turkey) 06 - myhuo
   - 🇹🇷 土耳其 (Turkey) 07 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -103,5 +116,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
   - 🇹🇷 土耳其 (Turkey) 06 - myhuo
   - 🇹🇷 土耳其 (Turkey) 07 - myhuo
+  - 🇹🇷 土耳其 (Turkey) 08 - myhuo
 rules:
 - MATCH,PROXIES
