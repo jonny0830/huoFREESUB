@@ -12,17 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 136.176.200.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   server: 136.176.200.17
   port: 1270
   udp: true
@@ -33,16 +22,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   server: 151.242.189.247
   port: 2443
   udp: true
@@ -58,8 +38,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,7 +46,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
 rules:
 - MATCH,PROXIES

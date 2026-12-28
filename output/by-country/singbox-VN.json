@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇻🇳 越南 (Vietnam) 01 - myhuo",
-      "server": "171.244.3.121",
+      "server": "171.244.3.5",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -40,13 +40,43 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇻🇳 越南 (Vietnam) 04 - myhuo",
+      "server": "kir3.crackerbinam.org",
+      "server_port": 56026,
+      "uuid": "a1f0cbb8-c74a-4c27-b881-7b14d96aece1",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls",
+          "short_id": "99676967e6867063"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 05 - myhuo",
+      "server": "171.244.3.121",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 - myhuo",
         "🇻🇳 越南 (Vietnam) 02 - myhuo",
-        "🇻🇳 越南 (Vietnam) 03 - myhuo"
+        "🇻🇳 越南 (Vietnam) 03 - myhuo",
+        "🇻🇳 越南 (Vietnam) 04 - myhuo",
+        "🇻🇳 越南 (Vietnam) 05 - myhuo"
       ]
     },
     {
@@ -55,7 +85,9 @@
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 - myhuo",
         "🇻🇳 越南 (Vietnam) 02 - myhuo",
-        "🇻🇳 越南 (Vietnam) 03 - myhuo"
+        "🇻🇳 越南 (Vietnam) 03 - myhuo",
+        "🇻🇳 越南 (Vietnam) 04 - myhuo",
+        "🇻🇳 越南 (Vietnam) 05 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
