@@ -12,8 +12,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
+      "server": "136.176.125.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
       "server": "136.176.125.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +47,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
       "server": "136.176.125.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,23 +59,77 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
       "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo",
+      "server": "3h-kazakhstan1.09vpn.com",
       "server_port": 80,
       "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "38.107.234.57"
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/7788/secret"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo",
+      "server": "2.27.130.64",
+      "server_port": 443,
+      "uuid": "2a33b816-991a-4a10-8dd4-d570758dc484",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz.pink-service.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
+          "short_id": "86b80f1e713a33ad"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - myhuo",
       "server": "5.180.52.135",
       "server_port": 443,
       "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
@@ -71,13 +138,9 @@
         "enabled": true,
         "server_name": "kz1.yndx-game.com",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -90,7 +153,11 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - myhuo"
       ]
     },
     {
@@ -101,7 +168,11 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

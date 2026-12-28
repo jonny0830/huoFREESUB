@@ -5,54 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - myhuo
-  server: 168.222.66.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 168.222.66.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
-  server: 38.17.65.157
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4be71a5d-e218-4eff-9c03-314744957519
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-  servername: tr01.importmsk.org
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 06 - myhuo
+- name: 🇹🇷 土耳其 (Turkey) 02 - myhuo
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -65,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 07 - myhuo
+- name: 🇹🇷 土耳其 (Turkey) 03 - myhuo
   server: 168.222.66.7
   port: 52014
   udp: true
@@ -78,6 +37,24 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 04 - myhuo
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 05 - myhuo
+  server: 168.222.66.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,8 +65,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 06 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,7 +75,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - myhuo
   - 🇹🇷 土耳其 (Turkey) 04 - myhuo
   - 🇹🇷 土耳其 (Turkey) 05 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 06 - myhuo
-  - 🇹🇷 土耳其 (Turkey) 07 - myhuo
 rules:
 - MATCH,PROXIES

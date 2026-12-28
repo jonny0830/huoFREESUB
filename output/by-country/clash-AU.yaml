@@ -19,28 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 03 - myhuo
-  server: 158.173.18.208
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 04 - myhuo
-  server: 158.173.18.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇦🇺 澳大利亚 (Australia) 05 - myhuo
   server: 51.161.204.242
   port: 443
   udp: true
@@ -53,7 +31,7 @@ proxies:
     short-id: d432fe14bbdc17f6
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇦🇺 澳大利亚 (Australia) 06 - myhuo
+- name: 🇦🇺 澳大利亚 (Australia) 04 - myhuo
   server: 152.67.115.203
   port: 443
   udp: true
@@ -63,7 +41,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 850a3fb1cd33a28f12d837578ae1a2e7
-- name: 🇦🇺 澳大利亚 (Australia) 07 - myhuo
+- name: 🇦🇺 澳大利亚 (Australia) 05 - myhuo
   server: 203.57.51.177
   port: 8443
   udp: true
@@ -72,6 +50,17 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇦🇺 澳大利亚 (Australia) 06 - myhuo
+  server: 158.173.18.208
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,7 +72,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 05 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 06 - myhuo
-  - 🇦🇺 澳大利亚 (Australia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,6 +83,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 04 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 05 - myhuo
   - 🇦🇺 澳大利亚 (Australia) 06 - myhuo
-  - 🇦🇺 澳大利亚 (Australia) 07 - myhuo
 rules:
 - MATCH,PROXIES

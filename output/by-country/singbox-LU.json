@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - myhuo",
-      "server": "158.173.198.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - myhuo",
       "server": "158.173.198.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,8 +13,16 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - myhuo",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - myhuo",
       "server": "92.223.88.176",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - myhuo",
+      "server": "158.173.198.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -39,7 +39,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -49,8 +49,47 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - myhuo",
+      "server": "158.173.198.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - myhuo",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - myhuo",
+      "server": "158.173.198.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 08 - myhuo",
       "server": "158.173.198.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -71,33 +110,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - myhuo",
-      "server": "158.173.198.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - myhuo",
-      "server": "158.173.198.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 08 - myhuo",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo",
       "server": "158.173.198.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -106,38 +119,6 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo",
-      "server": "158.173.198.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 10 - myhuo",
-      "server": "172.67.159.162",
-      "server_port": 443,
-      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
-      "tls": {
-        "enabled": true,
-        "server_name": "abibas.nl.eu.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/l33tLhx0SFASG4l9FERJ1g",
-        "headers": {
-          "Host": "abibas.nl.eu.org"
-        }
       }
     },
     {
@@ -153,8 +134,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 06 - myhuo",
         "🇱🇺 卢森堡 (Luxembourg) 07 - myhuo",
         "🇱🇺 卢森堡 (Luxembourg) 08 - myhuo",
-        "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo",
-        "🇱🇺 卢森堡 (Luxembourg) 10 - myhuo"
+        "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo"
       ]
     },
     {
@@ -169,8 +149,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 06 - myhuo",
         "🇱🇺 卢森堡 (Luxembourg) 07 - myhuo",
         "🇱🇺 卢森堡 (Luxembourg) 08 - myhuo",
-        "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo",
-        "🇱🇺 卢森堡 (Luxembourg) 10 - myhuo"
+        "🇱🇺 卢森堡 (Luxembourg) 09 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
