@@ -12,19 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - myhuo
-  server: 82.110.49.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇭 泰国 (Thailand) 03 - myhuo
   server: 82.110.49.16
   port: 52014
   udp: true
@@ -37,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 04 - myhuo
+- name: 🇹🇭 泰国 (Thailand) 03 - myhuo
   server: 82.110.49.6
   port: 11371
   udp: true
@@ -48,6 +35,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 04 - myhuo
+  server: 82.110.49.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 05 - myhuo
   server: 82.110.49.15
   port: 11371
@@ -71,17 +71,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 07 - myhuo
-  server: 8.213.195.38
-  port: 31674
-  udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
-- name: 🇹🇭 泰国 (Thailand) 08 - myhuo
   server: 117.18.125.227
   port: 33000
   udp: true
@@ -89,53 +78,7 @@ proxies:
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: maps.google.com
   skip-cert-verify: true
-- name: 🇹🇭 泰国 (Thailand) 09 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 10 - myhuo
-  server: 103.27.202.82
-  port: 443
-  udp: true
-  type: vless
-  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
-    short-id: 4cb9141a44121f49
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇹🇭 泰国 (Thailand) 11 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 12 - myhuo
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 13 - myhuo
+- name: 🇹🇭 泰国 (Thailand) 08 - myhuo
   server: 119.59.98.52
   port: 443
   udp: true
@@ -146,7 +89,40 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇹🇭 泰国 (Thailand) 09 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 10 - myhuo
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 11 - myhuo
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -163,8 +139,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 09 - myhuo
   - 🇹🇭 泰国 (Thailand) 10 - myhuo
   - 🇹🇭 泰国 (Thailand) 11 - myhuo
-  - 🇹🇭 泰国 (Thailand) 12 - myhuo
-  - 🇹🇭 泰国 (Thailand) 13 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -181,7 +155,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 09 - myhuo
   - 🇹🇭 泰国 (Thailand) 10 - myhuo
   - 🇹🇭 泰国 (Thailand) 11 - myhuo
-  - 🇹🇭 泰国 (Thailand) 12 - myhuo
-  - 🇹🇭 泰国 (Thailand) 13 - myhuo
 rules:
 - MATCH,PROXIES

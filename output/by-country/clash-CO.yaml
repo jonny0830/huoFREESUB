@@ -19,18 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇴 哥伦比亚 (Colombia) 03 - myhuo
-  server: 78.105.114.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇴 哥伦比亚 (Colombia) 04 - myhuo
-  server: 78.105.114.16
+  server: 78.105.114.7
   port: 52014
   udp: true
   type: vless
@@ -41,7 +30,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇨🇴 哥伦比亚 (Colombia) 04 - myhuo
+  server: 78.105.114.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇨🇴 哥伦比亚 (Colombia) 05 - myhuo
   server: 78.105.114.15
   port: 11371
@@ -54,7 +54,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇨🇴 哥伦比亚 (Colombia) 06 - myhuo
-  server: 78.105.114.7
+  server: 78.105.114.16
   port: 52014
   udp: true
   type: vless
@@ -66,6 +66,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
+- name: 🇨🇴 哥伦比亚 (Colombia) 07 - myhuo
+  server: 78.105.114.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 04 - myhuo
   - 🇨🇴 哥伦比亚 (Colombia) 05 - myhuo
   - 🇨🇴 哥伦比亚 (Colombia) 06 - myhuo
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 04 - myhuo
   - 🇨🇴 哥伦比亚 (Colombia) 05 - myhuo
   - 🇨🇴 哥伦比亚 (Colombia) 06 - myhuo
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - myhuo
 rules:
 - MATCH,PROXIES
