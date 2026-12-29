@@ -25,28 +25,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇮🇩 印尼 (Indonesia) 03 - myhuo
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 04 - myhuo
-  server: 87.229.48.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 05 - myhuo
   server: 87.229.48.6
   port: 11371
   udp: true
@@ -57,7 +35,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 06 - myhuo
+- name: 🇮🇩 印尼 (Indonesia) 04 - myhuo
   server: 87.229.48.7
   port: 52014
   udp: true
@@ -70,7 +48,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇮🇩 印尼 (Indonesia) 07 - myhuo
+- name: 🇮🇩 印尼 (Indonesia) 05 - myhuo
   server: 87.229.48.15
   port: 11371
   udp: true
@@ -80,6 +58,36 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 06 - myhuo
+  server: 87.229.48.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 07 - myhuo
+  server: 87.229.48.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 08 - myhuo
+  server: 172.235.244.154
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
@@ -93,6 +101,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - myhuo
   - 🇮🇩 印尼 (Indonesia) 06 - myhuo
   - 🇮🇩 印尼 (Indonesia) 07 - myhuo
+  - 🇮🇩 印尼 (Indonesia) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,5 +114,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - myhuo
   - 🇮🇩 印尼 (Indonesia) 06 - myhuo
   - 🇮🇩 印尼 (Indonesia) 07 - myhuo
+  - 🇮🇩 印尼 (Indonesia) 08 - myhuo
 rules:
 - MATCH,PROXIES

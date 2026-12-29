@@ -18,6 +18,29 @@ proxies:
   servername: de1.seliora.ru
   client-fingerprint: ''
 - name: 🇦🇪 阿联酋 (UAE) 02 - myhuo
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  tls: true
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 04 - myhuo
   server: 95.174.68.18
   port: 443
   udp: true
@@ -30,17 +53,6 @@ proxies:
     short-id: c074ddac9d44e25d
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 03 - myhuo
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +61,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - myhuo
   - 🇦🇪 阿联酋 (UAE) 02 - myhuo
   - 🇦🇪 阿联酋 (UAE) 03 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +70,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - myhuo
   - 🇦🇪 阿联酋 (UAE) 02 - myhuo
   - 🇦🇪 阿联酋 (UAE) 03 - myhuo
+  - 🇦🇪 阿联酋 (UAE) 04 - myhuo
 rules:
 - MATCH,PROXIES

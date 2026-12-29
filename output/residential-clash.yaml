@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
-  server: de2.lalibobi.online
+  server: 157.173.18.91
   port: 443
   udp: true
   type: vless
@@ -35,6 +35,8 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: www.bing.com
 - name: 🇵🇱 波兰 (Poland) 04 (移动家宽) - myhuo
   server: 91.108.249.147
   port: 8080
@@ -48,14 +50,27 @@ proxies:
     short-id: 4cc13b9ea2272f0e
   servername: igra.njservice.ru
   client-fingerprint: chrome
-- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+  server: 103.225.22.54
+  port: 56780
+  udp: true
+  type: vmess
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -72,8 +87,9 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
   - 🇯🇵 日本 (Japan) 03 (家宽) - myhuo
   - 🇵🇱 波兰 (Poland) 04 (移动家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,7 +99,8 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
   - 🇯🇵 日本 (Japan) 03 (家宽) - myhuo
   - 🇵🇱 波兰 (Poland) 04 (移动家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 rules:
 - MATCH,PROXIES
