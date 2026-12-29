@@ -12,6 +12,13 @@ proxies:
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - name: 🇻🇳 越南 (Vietnam) 02 - myhuo
   server: 171.244.3.5
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇻🇳 越南 (Vietnam) 03 - myhuo
+  server: 171.244.3.5
   port: 52014
   udp: true
   type: vless
@@ -23,6 +30,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇻🇳 越南 (Vietnam) 04 - myhuo
+  server: 103.163.24.22
+  port: 56026
+  udp: true
+  type: vless
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  tls: true
+  reality-opts:
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+    short-id: 99676967e6867063
+  servername: www.cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +49,8 @@ proxy-groups:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 - myhuo
   - 🇻🇳 越南 (Vietnam) 02 - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 - myhuo
+  - 🇻🇳 越南 (Vietnam) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -37,5 +58,7 @@ proxy-groups:
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 - myhuo
   - 🇻🇳 越南 (Vietnam) 02 - myhuo
+  - 🇻🇳 越南 (Vietnam) 03 - myhuo
+  - 🇻🇳 越南 (Vietnam) 04 - myhuo
 rules:
 - MATCH,PROXIES

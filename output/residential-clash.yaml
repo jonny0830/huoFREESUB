@@ -4,7 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  server: de2.lalibobi.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  servername: rheinmode.rtxownerez.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 03 (家宽) - myhuo
   server: 126.25.69.241
   port: 2082
   udp: true
@@ -15,7 +41,7 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
   server: 103.225.22.54
   port: 56780
   udp: true
@@ -28,27 +54,14 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
+- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 04 (家宽) - myhuo
-  server: 157.173.16.220
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 05 (移动家宽) - myhuo
+- name: 🇵🇱 波兰 (Poland) 06 (移动家宽) - myhuo
   server: 91.108.249.147
   port: 8080
   udp: true
@@ -61,40 +74,37 @@ proxies:
     short-id: 4cc13b9ea2272f0e
   servername: igra.njservice.ru
   client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 06 (家宽) - myhuo
-  server: 87.82.61.106
-  port: 52014
+- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 04 (家宽) - myhuo
-  - 🇵🇱 波兰 (Poland) 05 (移动家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 06 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  - 🇯🇵 日本 (Japan) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
+  - 🇵🇱 波兰 (Poland) 06 (移动家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - myhuo
-  - 🇩🇪 德国 (Germany) 04 (家宽) - myhuo
-  - 🇵🇱 波兰 (Poland) 05 (移动家宽) - myhuo
-  - 🇬🇧 英国 (United Kingdom) 06 (家宽) - myhuo
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
+  - 🇩🇪 德国 (Germany) 02 (家宽) - myhuo
+  - 🇯🇵 日本 (Japan) 03 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
+  - 🇵🇱 波兰 (Poland) 06 (移动家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

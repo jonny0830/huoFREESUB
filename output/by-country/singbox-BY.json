@@ -5,23 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01 - myhuo",
-      "server": "157.90.163.56",
+      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo",
+      "server": "80.71.159.84",
       "server_port": 443,
-      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
+      "uuid": "b7ce5ab4-979a-4914-a223-55ffb05db2f9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nam.node-37.ir",
-        "insecure": false,
+        "server_name": "dev.stream-book.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "nam.node-37.ir"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs",
+          "short_id": "0d44312db16a14db"
         }
       }
     },
@@ -30,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - myhuo"
+        "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - myhuo"
+        "🇧🇾 白俄罗斯 (Belarus) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
