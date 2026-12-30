@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
-      "server": "136.176.200.17",
-      "server_port": 1270,
+      "server": "136.176.200.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -46,15 +46,16 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
-      "server": "vpn-tw-002.fastervpn.world",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "server": "136.176.200.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1",
-        "insecure": true
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -79,6 +80,39 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
+      "server": "vpn-tw-002.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "t.me",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - myhuo",
+      "server": "130.94.36.68",
+      "server_port": 443,
+      "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
+          "short_id": "5d8f27f6f68c50ed"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -87,7 +121,9 @@
         "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 07 - myhuo"
       ]
     },
     {
@@ -98,7 +134,9 @@
         "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 07 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

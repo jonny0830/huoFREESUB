@@ -12,26 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - myhuo
-  server: 107.149.35.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
-  server: 107.149.35.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
   server: 107.149.35.7
   port: 52014
   udp: true
@@ -44,7 +24,56 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - myhuo
+  server: 107.149.35.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇮 芬兰 (Finland) 04 - myhuo
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 05 - myhuo
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
+  server: 107.149.35.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
+  server: 107.149.35.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
   server: 107.149.35.17
   port: 1270
   udp: true
@@ -55,7 +84,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
   server: 77.83.247.149
   port: 443
   udp: true
@@ -68,29 +97,7 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - myhuo
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 08 - myhuo
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 09 - myhuo
+- name: 🇫🇮 芬兰 (Finland) 10 - myhuo
   server: 66.151.34.234
   port: 443
   udp: true
@@ -102,8 +109,8 @@ proxies:
     short-id: '92'
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 10 - myhuo
-  server: 144.31.150.19
+- name: 🇫🇮 芬兰 (Finland) 11 - myhuo
+  server: fi-outgress.cdn.msemse.ru
   port: 443
   udp: true
   type: vless
@@ -114,8 +121,8 @@ proxies:
     public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 11 - myhuo
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 12 - myhuo
   server: s.vnexjet.ir
   port: 9443
   udp: true
@@ -141,6 +148,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 09 - myhuo
   - 🇫🇮 芬兰 (Finland) 10 - myhuo
   - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -157,5 +165,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 09 - myhuo
   - 🇫🇮 芬兰 (Finland) 10 - myhuo
   - 🇫🇮 芬兰 (Finland) 11 - myhuo
+  - 🇫🇮 芬兰 (Finland) 12 - myhuo
 rules:
 - MATCH,PROXIES

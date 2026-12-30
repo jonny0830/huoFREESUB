@@ -12,8 +12,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 136.176.200.17
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -36,13 +36,16 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: vpn-tw-002.fastervpn.world
-  port: 443
+  server: 136.176.200.17
+  port: 1270
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
   server: 35.229.169.241
   port: 443
@@ -56,6 +59,27 @@ proxies:
     short-id: 4f7bc5f8990f34c1
   servername: www.intel.com
   client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
+  server: 130.94.36.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: 5d8f27f6f68c50ed
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,6 +90,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -76,5 +102,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
 rules:
 - MATCH,PROXIES
