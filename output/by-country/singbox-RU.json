@@ -12,25 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - myhuo",
-      "server": "136.176.124.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vmess",
@@ -46,12 +33,27 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
     },
     {
       "type": "vless",
@@ -86,56 +88,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-      "server": "95.129.236.176",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.playremote.stream",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
         }
       }
     },
@@ -149,9 +102,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
       ]
     },
     {
@@ -163,9 +114,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 04 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
