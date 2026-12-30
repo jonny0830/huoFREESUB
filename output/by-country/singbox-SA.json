@@ -6,6 +6,27 @@
     {
       "type": "vless",
       "tag": "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo",
+      "server": "185.253.118.245",
+      "server_port": 443,
+      "uuid": "a08a6704-b6c0-4893-bdf2-da13f935e58f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw",
+          "short_id": "cd62f7ddf72a2dcc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 02 - myhuo",
       "server": "130.94.57.31",
       "server_port": 443,
       "uuid": "418e46e0-288d-46d2-9d81-fcc8474ab52c",
@@ -29,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo",
+        "🇸🇦 沙特 (Saudi Arabia) 02 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - myhuo",
+        "🇸🇦 沙特 (Saudi Arabia) 02 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - myhuo
-  server: 149.102.239.195
+  server: 172.111.130.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - myhuo
-  server: 172.111.130.9
+  server: 149.102.239.195
   port: 19999
   udp: true
   type: ss
@@ -30,41 +30,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇴 罗马尼亚 (Romania) 04 - myhuo
-  server: 172.111.130.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 05 - myhuo
-  server: 85.90.196.146
-  port: 443
-  udp: true
-  type: vless
-  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
-    short-id: 01312a10bde874ca
-  servername: www.ubuntu.com
-  client-fingerprint: ''
-- name: 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
-  server: 172.111.130.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 07 - myhuo
   server: 172.111.130.7
   port: 52014
   udp: true
@@ -77,7 +42,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇷🇴 罗马尼亚 (Romania) 08 - myhuo
+- name: 🇷🇴 罗马尼亚 (Romania) 05 - myhuo
   server: 172.111.130.16
   port: 52014
   udp: true
@@ -90,6 +55,52 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
+  server: 172.111.130.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 07 - myhuo
+  server: 172.111.130.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 08 - myhuo
+  server: 46.28.67.55
+  port: 443
+  udp: true
+  type: vless
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
+    short-id: d06d78e974491b6e
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇷🇴 罗马尼亚 (Romania) 09 - myhuo
+  server: 46.28.67.55
+  port: 443
+  udp: true
+  type: vless
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +114,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 07 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 08 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,5 +128,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 06 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 07 - myhuo
   - 🇷🇴 罗马尼亚 (Romania) 08 - myhuo
+  - 🇷🇴 罗马尼亚 (Romania) 09 - myhuo
 rules:
 - MATCH,PROXIES

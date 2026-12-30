@@ -56,6 +56,27 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
+      "server": "84.75.64.108",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bcd707t.es21.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
+          "short_id": "44c5c40fa91e2b97"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
       "server": "81.163.22.114",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -71,31 +92,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
-      "server": "185.130.115.122",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
+      "server": "95.129.236.176",
       "server_port": 443,
-      "uuid": "cacf23fd-33ba-47f7-ad31-15dfd6d64ae7",
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "ru.reddotcorp.org",
+        "server_name": "cdn.playremote.stream",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-      "server": "194.26.229.207",
-      "server_port": 4100,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      },
       "transport": {
         "type": "ws",
-        "path": "/v1",
+        "path": "/session-ws",
         "headers": {
-          "Host": "live.ok.ru"
+          "Host": "cdn.playremote.stream"
         }
       }
     },
@@ -123,53 +140,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-      "server": "95.129.236.176",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.playremote.stream",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.playremote.stream"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - myhuo",
-      "server": "84.75.64.108",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bcd707t.es21.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -181,9 +151,7 @@
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 10 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 08 - myhuo"
       ]
     },
     {
@@ -197,9 +165,7 @@
         "🇷🇺 俄罗斯 (Russia) 05 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 06 - myhuo",
         "🇷🇺 俄罗斯 (Russia) 07 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 08 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 09 - myhuo",
-        "🇷🇺 俄罗斯 (Russia) 10 - myhuo"
+        "🇷🇺 俄罗斯 (Russia) 08 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
