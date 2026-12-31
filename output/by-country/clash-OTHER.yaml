@@ -4,30 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
-  server: 126.25.69.241
-  port: 2082
+- name: 🌐 其他地区 (Other) 01 - myhuo
+  server: 104.21.7.133
+  port: 443
   udp: true
   type: vmess
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    path: /ws
     headers:
-      Host: www.bing.com
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
+  - 🌐 其他地区 (Other) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - myhuo
+  - 🌐 其他地区 (Other) 01 - myhuo
 rules:
 - MATCH,PROXIES

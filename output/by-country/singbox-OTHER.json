@@ -5,16 +5,21 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - myhuo",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "tag": "🌐 其他地区 (Other) 01 - myhuo",
+      "server": "104.21.7.133",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
       "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "path": "/ws",
         "headers": {
-          "Host": "www.bing.com"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -23,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - myhuo"
+        "🌐 其他地区 (Other) 01 - myhuo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - myhuo"
+        "🌐 其他地区 (Other) 01 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

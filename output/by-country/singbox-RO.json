@@ -14,39 +14,31 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 - myhuo",
+      "server": "149.102.239.195",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
       "server": "172.111.130.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - myhuo",
-      "server": "85.90.196.146",
-      "server_port": 443,
-      "uuid": "e9c74198-8649-48c3-af41-6b9463d2f8c9",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - myhuo",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI",
-          "short_id": "01312a10bde874ca"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - myhuo",
-      "server": "149.102.239.195",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -62,8 +54,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 06 - myhuo",
+      "server": "172.111.130.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 07 - myhuo",
       "server": "172.111.130.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -83,29 +88,78 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 07 - myhuo",
-      "server": "172.111.130.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - myhuo",
+      "server": "82.117.87.103",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "de9-ru.node.aleque-cdn.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/entry/aleque/de9",
+        "headers": {
+          "Host": "de9-ru.node.aleque-cdn.net"
+        }
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - myhuo",
-      "server": "172.111.130.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - myhuo",
+      "server": "178.236.254.198",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "nl4-ru.node.aleque-cdn.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/entry/aleque/nl4",
+        "headers": {
+          "Host": "nl4-ru.node.aleque-cdn.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 10 - myhuo",
+      "server": "85.90.196.146",
+      "server_port": 443,
+      "uuid": "e9c74198-8649-48c3-af41-6b9463d2f8c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI",
+          "short_id": "01312a10bde874ca"
+        }
       }
     },
     {
@@ -120,7 +174,9 @@
         "🇷🇴 罗马尼亚 (Romania) 05 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 06 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 07 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 08 - myhuo"
+        "🇷🇴 罗马尼亚 (Romania) 08 - myhuo",
+        "🇷🇴 罗马尼亚 (Romania) 09 - myhuo",
+        "🇷🇴 罗马尼亚 (Romania) 10 - myhuo"
       ]
     },
     {
@@ -134,7 +190,9 @@
         "🇷🇴 罗马尼亚 (Romania) 05 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 06 - myhuo",
         "🇷🇴 罗马尼亚 (Romania) 07 - myhuo",
-        "🇷🇴 罗马尼亚 (Romania) 08 - myhuo"
+        "🇷🇴 罗马尼亚 (Romania) 08 - myhuo",
+        "🇷🇴 罗马尼亚 (Romania) 09 - myhuo",
+        "🇷🇴 罗马尼亚 (Romania) 10 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
