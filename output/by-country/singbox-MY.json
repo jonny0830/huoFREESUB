@@ -20,8 +20,60 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 03 - myhuo",
+      "server": "151.244.14.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - myhuo",
+      "server": "openai.com",
+      "server_port": 443,
+      "uuid": "d985d8b3-0000-4000-8000-db8cd8b12dd8",
+      "tls": {
+        "enabled": true,
+        "server_name": "turbo-sky-260.boomshakalalalallalalalalala.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/مسیر-اشتراک?proxyip=proxyip.cmliussss.net",
+        "headers": {
+          "Host": "turbo-sky-260.boomshakalalalallalalalalala.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - myhuo",
+      "server": "151.244.14.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - myhuo",
+      "server": "151.244.14.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 07 - myhuo",
       "server": "152.233.3.33",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -33,16 +85,21 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - myhuo",
-      "server": "151.244.14.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 08 - myhuo",
+      "server": "151.244.14.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - myhuo",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 09 - myhuo",
       "server": "209.92.170.222",
       "server_port": 443,
       "uuid": "ed7aa612-07d5-42e6-b578-c229aac1585c",
@@ -62,32 +119,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - myhuo",
-      "server": "151.244.14.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 07 - myhuo",
-      "server": "151.244.14.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -98,7 +129,9 @@
         "🇲🇾 马来西亚 (Malaysia) 04 - myhuo",
         "🇲🇾 马来西亚 (Malaysia) 05 - myhuo",
         "🇲🇾 马来西亚 (Malaysia) 06 - myhuo",
-        "🇲🇾 马来西亚 (Malaysia) 07 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 07 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 08 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 09 - myhuo"
       ]
     },
     {
@@ -111,7 +144,9 @@
         "🇲🇾 马来西亚 (Malaysia) 04 - myhuo",
         "🇲🇾 马来西亚 (Malaysia) 05 - myhuo",
         "🇲🇾 马来西亚 (Malaysia) 06 - myhuo",
-        "🇲🇾 马来西亚 (Malaysia) 07 - myhuo"
+        "🇲🇾 马来西亚 (Malaysia) 07 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 08 - myhuo",
+        "🇲🇾 马来西亚 (Malaysia) 09 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
