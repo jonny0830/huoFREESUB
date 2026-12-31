@@ -18,6 +18,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇩 印尼 (Indonesia) 02 - myhuo
+  server: 87.229.48.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 03 - myhuo
   server: 87.229.48.15
   port: 11371
   udp: true
@@ -28,30 +41,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 03 - myhuo
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 04 - myhuo
-  server: 103.77.106.197
-  port: 443
+  server: 172.235.244.154
+  port: 2443
   udp: true
-  type: vless
-  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
-    short-id: d89f9c220834f97d
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
+  skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 05 - myhuo
   server: 3.168.50.167
   port: 443
@@ -68,12 +65,15 @@ proxies:
     headers:
       Host: d1jcauqygny66c.cloudfront.net
 - name: 🇮🇩 印尼 (Indonesia) 06 - myhuo
-  server: 172.235.244.154
-  port: 2443
+  server: 87.229.48.17
+  port: 1270
   udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ja.freeguard.org
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES

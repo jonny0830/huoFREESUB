@@ -5,37 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - myhuo
-  server: 155.117.141.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇳 印度 (India) 02 - myhuo
-  server: 155.117.141.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 03 - myhuo
-  server: 155.117.141.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 04 - myhuo
   server: 217.217.250.170
   port: 443
   udp: true
@@ -47,6 +16,32 @@ proxies:
     public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
     short-id: 79ce32eef8138ae8
   servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 02 - myhuo
+  server: 155.117.141.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇳 印度 (India) 03 - myhuo
+  server: 155.117.141.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇳 印度 (India) 04 - myhuo
+  server: 194.61.31.126
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 3c523f54-704e-42b8-84e6-3bc23c1158d4
+  tls: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 05 - myhuo
   server: 107.181.139.171
@@ -62,18 +57,55 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 06 - myhuo
-  server: 194.61.31.126
-  port: 2053
+  server: 155.117.141.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 07 - myhuo
+  server: 178.212.35.198
+  port: 443
   udp: true
   type: vless
-  uuid: 3c523f54-704e-42b8-84e6-3bc23c1158d4
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
   reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 07 - myhuo
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 08 - myhuo
+  server: 155.117.141.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 09 - myhuo
+  server: 155.117.141.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 10 - myhuo
   server: 152.67.8.205
   port: 80
   udp: true
@@ -84,6 +116,30 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇮🇳 印度 (India) 11 - myhuo
+  server: 103.227.210.196
+  port: 443
+  udp: true
+  type: vless
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 12 - myhuo
+  server: 155.117.141.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +152,11 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
   - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
+  - 🇮🇳 印度 (India) 09 - myhuo
+  - 🇮🇳 印度 (India) 10 - myhuo
+  - 🇮🇳 印度 (India) 11 - myhuo
+  - 🇮🇳 印度 (India) 12 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +169,10 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - myhuo
   - 🇮🇳 印度 (India) 06 - myhuo
   - 🇮🇳 印度 (India) 07 - myhuo
+  - 🇮🇳 印度 (India) 08 - myhuo
+  - 🇮🇳 印度 (India) 09 - myhuo
+  - 🇮🇳 印度 (India) 10 - myhuo
+  - 🇮🇳 印度 (India) 11 - myhuo
+  - 🇮🇳 印度 (India) 12 - myhuo
 rules:
 - MATCH,PROXIES

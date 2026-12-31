@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇶 AQ 01 - myhuo
-  server: 2.27.26.150
+- name: 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
+  server: 130.94.57.31
   port: 443
   udp: true
   type: vless
-  uuid: 708ac540-7d10-4476-9cda-8c09535b937a
+  uuid: 418e46e0-288d-46d2-9d81-fcc8474ab52c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
-    short-id: 90f9d05bf95cb335
-  servername: aq-1.global-cdn.org
-  client-fingerprint: firefox
+    public-key: c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc
+    short-id: e268aaad66c7383e
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇶 AQ 01 - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇶 AQ 01 - myhuo
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - myhuo
 rules:
 - MATCH,PROXIES

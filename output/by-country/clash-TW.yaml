@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - myhuo
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   udp: true
   type: vmess
@@ -23,27 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
-  server: 136.176.200.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: 151.242.189.2
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
-  flow: xtls-rprx-vision
-  tls: true
-  servername: vps.gwaa.cc
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
   server: 35.236.181.93
   port: 443
   udp: true
@@ -56,15 +35,47 @@ proxies:
     short-id: af7c64
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
-  server: vpn-tw-002.fastervpn.world
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
+  server: 151.242.189.2
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  flow: xtls-rprx-vision
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
+  server: 160.187.100.109
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
+  sni: 127.0.0.1
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  server: 136.176.200.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
   server: 130.94.36.68
   port: 443
   udp: true
@@ -77,7 +88,7 @@ proxies:
     short-id: 5d8f27f6f68c50ed
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
   server: 35.229.169.241
   port: 443
   udp: true
@@ -103,6 +114,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,5 +128,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 09 - myhuo
 rules:
 - MATCH,PROXIES
