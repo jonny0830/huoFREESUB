@@ -5,33 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - myhuo
-  server: 178.93.231.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
-  server: 178.93.231.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
-  server: 178.93.231.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
   server: 178.93.231.16
   port: 52014
   udp: true
@@ -44,7 +17,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
+- name: 🇺🇦 乌克兰 (Ukraine) 02 - myhuo
+  server: 178.93.231.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - myhuo
+  server: 178.93.231.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - myhuo
   server: 178.93.231.8
   port: 1270
   udp: true
@@ -55,6 +42,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - myhuo
+  server: 178.93.231.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇺🇦 乌克兰 (Ukraine) 06 - myhuo
   server: 178.93.231.6
   port: 11371
@@ -74,6 +74,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 08 - myhuo
+  server: 143.244.46.241
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 09 - myhuo
   server: 178.94.237.6
   port: 11371
   udp: true
@@ -84,7 +91,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 09 - myhuo
+- name: 🇺🇦 乌克兰 (Ukraine) 10 - myhuo
   server: 178.94.237.16
   port: 52014
   udp: true
@@ -97,7 +104,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇺🇦 乌克兰 (Ukraine) 10 - myhuo
+- name: 🇺🇦 乌克兰 (Ukraine) 11 - myhuo
   server: 178.94.237.8
   port: 1270
   udp: true
@@ -108,14 +115,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 11 - myhuo
-  server: 143.244.46.241
-  port: 19999
+- name: 🇺🇦 乌克兰 (Ukraine) 12 - myhuo
+  server: 194.15.115.25
+  port: 8444
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 12 - myhuo
+  cipher: chacha20-ietf-poly1305
+  password: tunnel-ghugfds
+- name: 🇺🇦 乌克兰 (Ukraine) 13 - myhuo
   server: 217.12.210.29
   port: 443
   udp: true
@@ -145,6 +152,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 10 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 11 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 12 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 13 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -162,5 +170,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 10 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 11 - myhuo
   - 🇺🇦 乌克兰 (Ukraine) 12 - myhuo
+  - 🇺🇦 乌克兰 (Ukraine) 13 - myhuo
 rules:
 - MATCH,PROXIES

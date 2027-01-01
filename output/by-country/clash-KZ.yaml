@@ -12,6 +12,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - myhuo
+  server: 136.176.125.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
+  server: 136.176.125.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
   server: 136.176.125.7
   port: 52014
   udp: true
@@ -24,19 +46,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - myhuo
-  server: 136.176.125.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
-  server: 38.107.234.57
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
+  server: 3h-kazakhstan1.09vpn.com
   port: 80
   udp: true
   type: vmess
@@ -48,7 +59,7 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
   server: 38.107.234.57
   port: 8443
   udp: true
@@ -60,7 +71,22 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
+  server: 3h-kazakhstan1.09vpn.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
   server: 5.180.52.135
   port: 443
   udp: true
@@ -82,6 +108,8 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,5 +121,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - myhuo
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - myhuo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - myhuo
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - myhuo
 rules:
 - MATCH,PROXIES

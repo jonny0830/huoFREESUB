@@ -41,17 +41,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇺 匈牙利 (Hungary) 04 - myhuo
-  server: 87.229.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,7 +49,6 @@ proxy-groups:
   - 🇭🇺 匈牙利 (Hungary) 01 - myhuo
   - 🇭🇺 匈牙利 (Hungary) 02 - myhuo
   - 🇭🇺 匈牙利 (Hungary) 03 - myhuo
-  - 🇭🇺 匈牙利 (Hungary) 04 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,6 +57,5 @@ proxy-groups:
   - 🇭🇺 匈牙利 (Hungary) 01 - myhuo
   - 🇭🇺 匈牙利 (Hungary) 02 - myhuo
   - 🇭🇺 匈牙利 (Hungary) 03 - myhuo
-  - 🇭🇺 匈牙利 (Hungary) 04 - myhuo
 rules:
 - MATCH,PROXIES
