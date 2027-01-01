@@ -43,15 +43,7 @@ proxies:
     short-id: 586d97f1697041
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
   server: 209.9.201.184
   port: 443
   udp: true
@@ -64,6 +56,14 @@ proxies:
     short-id: e9d638b375f67e5b
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,8 +72,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,7 +82,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - myhuo
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

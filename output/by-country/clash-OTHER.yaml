@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇪 阿联酋 (UAE) 01 - myhuo
-  server: 84.235.244.108
-  port: 22573
+- name: 🌐 其他地区 (Other) 01 - myhuo
+  server: eu02.123450908.xyz
+  port: 2052
   udp: true
   type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: uae.unixzone.us
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇪 阿联酋 (UAE) 01 - myhuo
+  - 🌐 其他地区 (Other) 01 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪 阿联酋 (UAE) 01 - myhuo
+  - 🌐 其他地区 (Other) 01 - myhuo
 rules:
 - MATCH,PROXIES
