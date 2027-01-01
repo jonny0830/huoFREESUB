@@ -12,17 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
-      "server": "151.242.189.2",
-      "server_port": 8443,
-      "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "vps.gwaa.cc",
-        "insecure": true
-      }
+      "server": "136.176.200.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -38,8 +33,42 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
+      "server": "136.176.200.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo",
+      "server": "154.9.247.40",
+      "server_port": 443,
+      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
+          "short_id": "67e88077ab331caa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
       "server": "35.236.181.93",
       "server_port": 443,
       "uuid": "e3c64d9b-ae65-4c95-b262-0821b77d0b69",
@@ -60,7 +89,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - myhuo",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - myhuo",
+      "server": "151.242.189.2",
+      "server_port": 8443,
+      "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps.gwaa.cc",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - myhuo",
       "server": "130.94.36.68",
       "server_port": 443,
       "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
@@ -80,27 +122,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo",
-      "server": "154.9.247.40",
-      "server_port": 443,
-      "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "short_id": "67e88077ab331caa"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -109,8 +130,10 @@
         "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 07 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 08 - myhuo"
       ]
     },
     {
@@ -121,8 +144,10 @@
         "🇹🇼 中国台湾 (Taiwan) 02 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 03 - myhuo",
         "🇹🇼 中国台湾 (Taiwan) 04 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 05 - myhuo",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo"
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 06 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 07 - myhuo",
+        "🇹🇼 中国台湾 (Taiwan) 08 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

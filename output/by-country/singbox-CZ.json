@@ -12,8 +12,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇿 捷克 (Czech) 02 - myhuo",
+      "server": "152.233.16.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇿 捷克 (Czech) 03 - myhuo",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 04 - myhuo",
       "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 03 - myhuo",
+      "tag": "🇨🇿 捷克 (Czech) 05 - myhuo",
       "server": "91.146.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -44,7 +65,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -54,24 +75,23 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇿 捷克 (Czech) 04 - myhuo",
-      "server": "152.233.16.130",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 05 - myhuo",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 06 - myhuo",
+      "server": "153.76.190.31",
+      "server_port": 2083,
+      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "speedtestmark.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws"
       }
     },
     {
@@ -83,7 +103,8 @@
         "🇨🇿 捷克 (Czech) 02 - myhuo",
         "🇨🇿 捷克 (Czech) 03 - myhuo",
         "🇨🇿 捷克 (Czech) 04 - myhuo",
-        "🇨🇿 捷克 (Czech) 05 - myhuo"
+        "🇨🇿 捷克 (Czech) 05 - myhuo",
+        "🇨🇿 捷克 (Czech) 06 - myhuo"
       ]
     },
     {
@@ -94,7 +115,8 @@
         "🇨🇿 捷克 (Czech) 02 - myhuo",
         "🇨🇿 捷克 (Czech) 03 - myhuo",
         "🇨🇿 捷克 (Czech) 04 - myhuo",
-        "🇨🇿 捷克 (Czech) 05 - myhuo"
+        "🇨🇿 捷克 (Czech) 05 - myhuo",
+        "🇨🇿 捷克 (Czech) 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,15 +12,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
-  server: 151.242.189.2
-  port: 8443
+  server: 136.176.200.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
-  flow: xtls-rprx-vision
-  tls: true
-  servername: vps.gwaa.cc
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   server: 136.176.200.17
   port: 1270
@@ -33,32 +30,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  server: 35.236.181.93
-  port: 443
+  server: 136.176.200.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
-    short-id: af7c64
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  server: 130.94.36.68
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: 5d8f27f6f68c50ed
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
   server: 154.9.247.40
   port: 443
   udp: true
@@ -71,6 +53,42 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  server: 35.236.181.93
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+    short-id: af7c64
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
+  server: 151.242.189.2
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  flow: xtls-rprx-vision
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
+  server: 130.94.36.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: 5d8f27f6f68c50ed
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,8 +98,10 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,7 +111,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 03 - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 05 - myhuo
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 06 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 07 - myhuo
+  - 🇹🇼 中国台湾 (Taiwan) 08 - myhuo
 rules:
 - MATCH,PROXIES

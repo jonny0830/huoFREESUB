@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - myhuo",
-      "server": "158.173.197.18",
+      "server": "158.173.197.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,22 +14,30 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - myhuo",
-      "server": "158.173.197.9",
+      "server": "158.173.197.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - myhuo",
-      "server": "158.173.197.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "141.0.187.119",
+      "server_port": 443,
+      "uuid": "491819d4-486e-4f7f-83d5-d3b7e3824186",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "grafana.wetkiss.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
+          "short_id": "d27809ab7c93561d"
+        }
       }
     },
     {
@@ -56,7 +64,7 @@
     {
       "type": "vmess",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - myhuo",
-      "server": "158.173.197.17",
+      "server": "158.173.197.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -69,6 +77,32 @@
     {
       "type": "vmess",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo",
+      "server": "158.173.197.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo",
+      "server": "158.173.197.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 08 - myhuo",
       "server": "158.173.197.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -81,28 +115,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo",
-      "server": "158.173.197.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 08 - myhuo",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo",
       "server": "141.0.187.228",
       "server_port": 2083,
       "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
@@ -121,16 +134,43 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo",
-      "server": "158.173.197.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 10 - myhuo",
+      "server": "141.0.187.216",
+      "server_port": 2083,
+      "uuid": "71b9b927-f2bd-4443-bd61-85518410be69",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "speedtestmark.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 11 - myhuo",
+      "server": "germanyhetz.onlineblog.ir",
+      "server_port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "host": "germanyhetz.onlineblog.ir"
       }
     },
     {
@@ -146,7 +186,9 @@
         "🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo",
         "🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo",
         "🇪🇪 爱沙尼亚 (Estonia) 08 - myhuo",
-        "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo"
+        "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 10 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 11 - myhuo"
       ]
     },
     {
@@ -161,7 +203,9 @@
         "🇪🇪 爱沙尼亚 (Estonia) 06 - myhuo",
         "🇪🇪 爱沙尼亚 (Estonia) 07 - myhuo",
         "🇪🇪 爱沙尼亚 (Estonia) 08 - myhuo",
-        "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo"
+        "🇪🇪 爱沙尼亚 (Estonia) 09 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 10 - myhuo",
+        "🇪🇪 爱沙尼亚 (Estonia) 11 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
