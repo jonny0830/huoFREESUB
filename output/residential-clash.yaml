@@ -12,19 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
-  server: 42.200.230.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
   server: 209.9.201.184
   port: 443
   udp: true
@@ -37,20 +24,7 @@ proxies:
     short-id: e9d638b375f67e5b
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  server: ercefigyhlynzpzaax.ffssslsonline.buzz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
-    short-id: 586d97f1697041
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
   server: 103.225.22.54
   port: 56780
   udp: true
@@ -63,13 +37,39 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
+  server: 1.165.0.22
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
   server: 123.31.38.177
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
+  server: 42.200.230.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 - name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
@@ -87,8 +87,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 - name: AUTO
   type: url-test
@@ -99,8 +99,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - myhuo
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - myhuo
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - myhuo
-  - 🇻🇳 越南 (Vietnam) 06 (家宽) - myhuo
+  - 🇻🇳 越南 (Vietnam) 05 (家宽) - myhuo
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - myhuo
   - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - myhuo
 rules:
 - MATCH,PROXIES

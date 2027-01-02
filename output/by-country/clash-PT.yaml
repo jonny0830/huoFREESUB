@@ -5,27 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 葡萄牙 (Portugal) 01 - myhuo
-  server: 185.222.203.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 02 - myhuo
   server: 185.231.233.146
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 03 - myhuo
-  server: 185.222.203.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 04 - myhuo
+- name: 🇵🇹 葡萄牙 (Portugal) 02 - myhuo
   server: 188.241.16.211
   port: 443
   udp: true
@@ -38,7 +24,7 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇵🇹 葡萄牙 (Portugal) 05 - myhuo
+- name: 🇵🇹 葡萄牙 (Portugal) 03 - myhuo
   server: 185.231.233.146
   port: 1270
   udp: true
@@ -49,29 +35,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 04 - myhuo
+  server: 185.222.203.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇹 葡萄牙 (Portugal) 05 - myhuo
+  server: 185.222.203.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 (Portugal) 06 - myhuo
-  server: 185.222.203.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 07 - myhuo
-  server: 185.222.203.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 08 - myhuo
   server: 185.222.203.7
   port: 52014
   udp: true
@@ -84,7 +62,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇹 葡萄牙 (Portugal) 09 - myhuo
+- name: 🇵🇹 葡萄牙 (Portugal) 07 - myhuo
+  server: 185.222.203.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 08 - myhuo
   server: 185.222.203.8
   port: 1270
   udp: true
@@ -95,6 +84,43 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 09 - myhuo
+  server: 185.222.203.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇵🇹 葡萄牙 (Portugal) 10 - myhuo
+  server: 185.222.203.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 11 - myhuo
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +135,8 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 07 - myhuo
   - 🇵🇹 葡萄牙 (Portugal) 08 - myhuo
   - 🇵🇹 葡萄牙 (Portugal) 09 - myhuo
+  - 🇵🇹 葡萄牙 (Portugal) 10 - myhuo
+  - 🇵🇹 葡萄牙 (Portugal) 11 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -123,5 +151,7 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 07 - myhuo
   - 🇵🇹 葡萄牙 (Portugal) 08 - myhuo
   - 🇵🇹 葡萄牙 (Portugal) 09 - myhuo
+  - 🇵🇹 葡萄牙 (Portugal) 10 - myhuo
+  - 🇵🇹 葡萄牙 (Portugal) 11 - myhuo
 rules:
 - MATCH,PROXIES
