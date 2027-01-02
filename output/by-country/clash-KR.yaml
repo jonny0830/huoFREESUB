@@ -5,34 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - myhuo
-  server: 141.164.54.56
+  server: 141.164.37.134
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇰🇷 韩国 (South Korea) 02 - myhuo
-  server: 158.247.233.85
-  port: 19999
+  server: 49.254.204.134
+  port: 1774
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-cfb
+  password: 1234!@#$
 - name: 🇰🇷 韩国 (South Korea) 03 - myhuo
-  server: 141.164.34.105
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
-  server: 158.247.239.153
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
   server: 129.154.61.196
   port: 800
   udp: true
@@ -40,33 +26,21 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   alterId: 0
   cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
-  server: 141.164.37.134
-  port: 19999
+- name: 🇰🇷 韩国 (South Korea) 04 - myhuo
+  server: 49.254.204.133
+  port: 1774
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇰🇷 韩国 (South Korea) 05 - myhuo
   server: 158.247.197.93
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇷 韩国 (South Korea) 08 - myhuo
-  server: 152.70.237.123
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bb102209-6292-9dd3-573c-c32970a3a585
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: colQlZcxxwvm0NUbvOfqw_Gi6Cw6xwjnvtdlyZwuQSc
-  servername: download.oracle.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 06 - myhuo
   server: 141.164.34.105
   port: 52014
   udp: true
@@ -79,89 +53,39 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 07 - myhuo
+  server: 158.247.239.153
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 08 - myhuo
+  server: 158.247.239.153
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 09 - myhuo
+  server: 158.247.233.85
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇰🇷 韩国 (South Korea) 10 - myhuo
-  server: 158.247.239.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
-  server: 141.164.37.134
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 12 - myhuo
-  server: 72.155.88.50
-  port: 443
-  udp: true
-  type: vless
-  uuid: 679ac476-f488-4491-983e-c916c0972bbc
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
-    short-id: b78b992ea8516674
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 13 - myhuo
-  server: 141.164.37.134
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 14 - myhuo
   server: 141.164.54.56
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 15 - myhuo
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 16 - myhuo
-  server: 64.176.226.66
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 17 - myhuo
-  server: 158.247.239.153
   port: 52014
   udp: true
   type: vless
@@ -173,8 +97,15 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 18 - myhuo
-  server: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 11 - myhuo
+  server: 141.164.34.105
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 12 - myhuo
+  server: 141.164.37.134
   port: 1270
   udp: true
   type: vmess
@@ -184,20 +115,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 19 - myhuo
-  server: 158.247.197.93
-  port: 52014
+- name: 🇰🇷 韩国 (South Korea) 13 - myhuo
+  server: 141.164.54.56
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 20 - myhuo
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 14 - myhuo
   server: 158.247.218.240
   port: 52014
   udp: true
@@ -210,28 +135,66 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 21 - myhuo
-  server: 140.238.2.81
-  port: 39892
+- name: 🇰🇷 韩国 (South Korea) 15 - myhuo
+  server: 158.247.197.93
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 16 - myhuo
+  server: 141.164.54.56
+  port: 11371
   udp: true
   type: vmess
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-    headers:
-      Host: www.bing.com
-- name: 🇰🇷 韩国 (South Korea) 22 - myhuo
-  server: 132.226.226.189
-  port: 50160
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 17 - myhuo
+  server: 158.247.239.153
+  port: 1270
   udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189%2ckr%2ckr
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 23 - myhuo
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 18 - myhuo
+  server: 141.164.37.134
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 19 - myhuo
+  server: 158.247.218.240
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 20 - myhuo
   server: 64.176.226.66
   port: 1270
   udp: true
@@ -242,8 +205,41 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 24 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 21 - myhuo
+  server: 158.247.225.206
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 22 - myhuo
   server: 158.247.233.85
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 23 - myhuo
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+- name: 🇰🇷 韩国 (South Korea) 24 - myhuo
+  server: 64.176.226.66
   port: 52014
   udp: true
   type: vless
@@ -256,17 +252,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇰🇷 韩国 (South Korea) 25 - myhuo
-  server: 158.247.233.85
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 26 - myhuo
   server: 108.165.140.148
   port: 8443
   udp: true
@@ -278,41 +263,8 @@ proxies:
     public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
     short-id: a0
   servername: w0n2t.anitama.net
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 27 - myhuo
-  server: 141.164.34.105
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 28 - myhuo
-  server: 141.164.54.56
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 29 - myhuo
-  server: 158.247.233.85
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 30 - myhuo
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 26 - myhuo
   server: 89.19.49.175
   port: 443
   udp: true
@@ -325,20 +277,18 @@ proxies:
     short-id: f0b83ca39040cf62
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 31 - myhuo
+- name: 🇰🇷 韩国 (South Korea) 27 - myhuo
   server: 141.164.54.56
-  port: 52014
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 32 - myhuo
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 28 - myhuo
   server: 141.164.34.105
   port: 8443
   udp: true
@@ -351,19 +301,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
   client-fingerprint: random
-- name: 🇰🇷 韩国 (South Korea) 33 - myhuo
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 'null'
 proxy-groups:
 - name: PROXIES
   type: select
@@ -397,11 +334,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 26 - myhuo
   - 🇰🇷 韩国 (South Korea) 27 - myhuo
   - 🇰🇷 韩国 (South Korea) 28 - myhuo
-  - 🇰🇷 韩国 (South Korea) 29 - myhuo
-  - 🇰🇷 韩国 (South Korea) 30 - myhuo
-  - 🇰🇷 韩国 (South Korea) 31 - myhuo
-  - 🇰🇷 韩国 (South Korea) 32 - myhuo
-  - 🇰🇷 韩国 (South Korea) 33 - myhuo
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -435,10 +367,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 26 - myhuo
   - 🇰🇷 韩国 (South Korea) 27 - myhuo
   - 🇰🇷 韩国 (South Korea) 28 - myhuo
-  - 🇰🇷 韩国 (South Korea) 29 - myhuo
-  - 🇰🇷 韩国 (South Korea) 30 - myhuo
-  - 🇰🇷 韩国 (South Korea) 31 - myhuo
-  - 🇰🇷 韩国 (South Korea) 32 - myhuo
-  - 🇰🇷 韩国 (South Korea) 33 - myhuo
 rules:
 - MATCH,PROXIES

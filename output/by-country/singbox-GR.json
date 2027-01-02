@@ -4,21 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇬🇷 希腊 (Greece) 01 - myhuo",
-      "server": "82.47.179.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 02 - myhuo",
+      "tag": "🇬🇷 希腊 (Greece) 01 - myhuo",
       "server": "85.90.197.220",
       "server_port": 443,
       "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
@@ -28,13 +15,26 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
           "short_id": "94acb54627612d43"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇷 希腊 (Greece) 02 - myhuo",
+      "server": "82.47.179.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -93,6 +93,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇷 希腊 (Greece) 06 - myhuo",
+      "server": "217.12.194.217",
+      "server_port": 443,
+      "uuid": "b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg",
+          "short_id": "f4f407b71158930d"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -101,7 +122,8 @@
         "🇬🇷 希腊 (Greece) 02 - myhuo",
         "🇬🇷 希腊 (Greece) 03 - myhuo",
         "🇬🇷 希腊 (Greece) 04 - myhuo",
-        "🇬🇷 希腊 (Greece) 05 - myhuo"
+        "🇬🇷 希腊 (Greece) 05 - myhuo",
+        "🇬🇷 希腊 (Greece) 06 - myhuo"
       ]
     },
     {
@@ -112,7 +134,8 @@
         "🇬🇷 希腊 (Greece) 02 - myhuo",
         "🇬🇷 希腊 (Greece) 03 - myhuo",
         "🇬🇷 希腊 (Greece) 04 - myhuo",
-        "🇬🇷 希腊 (Greece) 05 - myhuo"
+        "🇬🇷 希腊 (Greece) 05 - myhuo",
+        "🇬🇷 希腊 (Greece) 06 - myhuo"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
